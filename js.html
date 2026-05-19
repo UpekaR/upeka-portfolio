@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<!-- Basic page setup -->
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+		<!-- Page title -->
+		<title>JavaScript Demonstration</title>
+
+		<!-- External CSS -->
+		<link rel="stylesheet" href="style.css" />
+	</head>
+
+	<body>
+		<!-- Navigation -->
+		<header class="header">
+			<nav class="nav">
+				<ul class="nav-links">
+					<li><a href="index.html">Home</a></li>
+
+					<li><a href="exercises.html">Exercises</a></li>
+				</ul>
+
+				<!-- Dark mode button -->
+				<button id="themeToggle" class="theme-toggle">🌙</button>
+				<button id="menuBtn" class="menu-btn">☰</button>
+			</nav>
+		</header>
+
+		<!-- Main section -->
+		<section class="section" style="min-height: 75vh">
+			<!-- Small title -->
+			<p class="section-label">JavaScript Basics</p>
+
+			<!-- Main heading -->
+			<h1>JavaScript Concepts Made Simple</h1>
+
+			<!-- Description -->
+			<p class="hero-text">
+				This page explains some important JavaScript concepts using simple
+				real-life examples and demonstrations.
+			</p>
+
+			<br />
+
+			<!-- IF ELSE -->
+			<div class="content-box">
+				<div class="js-grid">
+					<!-- Left side -->
+					<div>
+						<h2>1. If Else Statement</h2>
+
+						<p>
+							The <strong>if else</strong> statement is used when a program
+							needs to make a decision.
+						</p>
+
+						<p>
+							Real life example:
+							<br />
+							If there is coffee → continue studying.
+							<br />
+							Else → emotional damage.
+						</p>
+
+						<p>
+							If the condition is true, one block of code runs. Otherwise
+							another block runs.
+						</p>
+
+						<br />
+
+						<p><strong>Output:</strong></p>
+
+						<p id="ifElseResult"></p>
+					</div>
+
+					<!-- Right side -->
+					<div class="image-center">
+						<img src="IfElse.jpg" alt="If Else Example" />
+					</div>
+				</div>
+			</div>
+
+			<br />
+			<hr />
+			<br />
+
+			<!-- FOR LOOP -->
+			<div class="content-box">
+				<div class="js-grid">
+					<!-- Left side -->
+					<div>
+						<h2>2. For Loop</h2>
+
+						<p>
+							A <strong>for loop</strong> is used when something needs to repeat
+							a fixed number of times.
+						</p>
+
+						<p>
+							Real life example:
+							<br />
+							Reading the same lecture slides again and again before
+							understanding anything.
+						</p>
+
+						<p>The loop continues until the condition becomes false.</p>
+
+						<br />
+
+						<p><strong>Output:</strong></p>
+
+						<p id="forLoopResult"></p>
+					</div>
+
+					<!-- Right side -->
+					<div class="image-center">
+						<img src="ForLoop.jpg" alt="For Loop Example" />
+					</div>
+				</div>
+			</div>
+
+			<br />
+			<hr />
+			<br />
+
+			<!-- WHILE LOOP -->
+			<div class="content-box">
+				<div class="js-grid">
+					<!-- Left side -->
+					<div>
+						<h2>3. While Loop</h2>
+
+						<p>
+							A <strong>while loop</strong> keeps running while the condition is
+							true.
+						</p>
+
+						<p>
+							Real life example:
+							<br />
+							Continue coding while motivation still exists.
+						</p>
+
+						<p>
+							Once the condition becomes false, the loop automatically stops.
+						</p>
+
+						<br />
+
+						<p><strong>Output:</strong></p>
+
+						<p id="whileLoopResult"></p>
+					</div>
+
+					<!-- Right side -->
+					<div class="image-center">
+						<img src="While.jpg" alt="While Loop Example" />
+					</div>
+				</div>
+			</div>
+
+			<br />
+			<hr />
+			<br />
+
+			<!-- DO WHILE -->
+			<div class="content-box">
+				<div class="js-grid">
+					<!-- Left side -->
+					<div>
+						<h2>4. Do While Loop</h2>
+
+						<p>
+							A <strong>do while loop</strong> is similar to a while loop, but
+							it always runs at least once.
+						</p>
+
+						<p>
+							Real life example:
+							<br />
+							At least attempt the assignment once before giving up completely.
+						</p>
+
+						<p>The code runs first, then the condition gets checked.</p>
+
+						<br />
+
+						<p><strong>Output:</strong></p>
+
+						<p id="doWhileResult"></p>
+					</div>
+
+					<!-- Right side -->
+					<div class="image-center">
+						<img src="DoWhile.jpg" alt="Do While Example" />
+					</div>
+				</div>
+			</div>
+
+			<br />
+			<hr />
+			<br />
+
+			<!-- BREAK -->
+			<div class="content-box">
+				<div class="js-grid">
+					<!-- Left side -->
+					<div>
+						<h2>5. Break Statement</h2>
+
+						<p>
+							The <strong>break</strong> statement is used to stop a loop
+							immediately.
+						</p>
+
+						<p>
+							Real life example:
+							<br />
+							Closing the laptop after debugging for hours and realizing the
+							missing semicolon caused everything.
+						</p>
+
+						<p>Once break is used, the loop completely ends.</p>
+
+						<br />
+
+						<p><strong>Output:</strong></p>
+
+						<p id="breakResult"></p>
+					</div>
+
+					<!-- Right side -->
+					<div class="image-center">
+						<img src="Break.jpg" alt="Break Statement Example" />
+					</div>
+				</div>
+			</div>
+
+			<br />
+			<hr />
+			<br />
+
+			<!-- CONTINUE -->
+			<div class="content-box">
+				<div class="js-grid">
+					<!-- Left side -->
+					<div>
+						<h2>6. Continue Statement</h2>
+
+						<p>
+							The <strong>continue</strong> statement skips the current loop
+							step and moves to the next one.
+						</p>
+
+						<p>
+							Real life example:
+							<br />
+							Ignoring unnecessary drama and continuing life normally.
+						</p>
+
+						<p>
+							The loop itself does not stop completely. It only skips one
+							iteration.
+						</p>
+
+						<br />
+
+						<p><strong>Output:</strong></p>
+
+						<p id="continueResult"></p>
+					</div>
+
+					<!-- Right side -->
+					<div class="image-center">
+						<img src="Continue.jpg" alt="Continue Statement Example" />
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Footer -->
+		<footer class="footer">
+			<p>
+				&copy; 2026 Upeka Rathnayaka &nbsp; | &nbsp; JavaScript Demonstration
+				Page
+			</p>
+		</footer>
+
+		<!-- JavaScript -->
+		<script>
+			// IF ELSE example
+			let coffee = true;
+
+			if (coffee) {
+				document.getElementById("ifElseResult").innerHTML =
+					"Coffee detected. Student continues studying.";
+			} else {
+				document.getElementById("ifElseResult").innerHTML =
+					"No coffee found. System shutting down.";
+			}
+
+			// FOR LOOP example
+			let forText = "";
+
+			for (let i = 1; i <= 5; i++) {
+				forText += "Revision round " + i + "<br>";
+			}
+
+			document.getElementById("forLoopResult").innerHTML = forText;
+
+			// WHILE LOOP example
+			let energy = 5;
+			let whileText = "";
+
+			while (energy > 0) {
+				whileText += "Coding... Energy level: " + energy + "<br>";
+
+				energy--;
+			}
+
+			document.getElementById("whileLoopResult").innerHTML = whileText;
+
+			// DO WHILE example
+			let attempts = 1;
+			let doWhileText = "";
+
+			do {
+				doWhileText += "Assignment attempt " + attempts + "<br>";
+
+				attempts++;
+			} while (attempts <= 3);
+
+			document.getElementById("doWhileResult").innerHTML = doWhileText;
+
+			// BREAK example
+			let breakText = "";
+
+			for (let i = 1; i <= 10; i++) {
+				if (i === 6) {
+					break;
+				}
+
+				breakText += i + " ";
+			}
+
+			document.getElementById("breakResult").innerHTML = breakText;
+
+			// CONTINUE example
+			let continueText = "";
+
+			for (let i = 1; i <= 10; i++) {
+				if (i === 5) {
+					continue;
+				}
+
+				continueText += i + " ";
+			}
+
+			document.getElementById("continueResult").innerHTML = continueText;
+		</script>
+
+		<!-- External JavaScript -->
+		<script src="script.js"></script>
+	</body>
+</html>

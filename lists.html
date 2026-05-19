@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<!-- Basic page setup -->
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+		<!-- Page title -->
+		<title>Lists Demonstration</title>
+
+		<!-- External CSS -->
+		<link rel="stylesheet" href="style.css" />
+	</head>
+
+	<body>
+		<!-- Navigation -->
+		<header class="header">
+			<nav class="nav">
+				<ul class="nav-links">
+					<li><a href="index.html">Home</a></li>
+
+					<li><a href="exercises.html">Exercises</a></li>
+				</ul>
+
+				<!-- Dark mode button -->
+				<button id="themeToggle" class="theme-toggle">🌙</button>
+                <button id="menuBtn" class="menu-btn">☰</button>
+			</nav>
+		</header>
+
+		<!-- Main section -->
+		<section class="section">
+			<!-- Small label -->
+			<p class="section-label">HTML Lists</p>
+
+			<!-- Main heading -->
+			<h1>Lists Demonstration</h1>
+			<br />
+
+			<!-- Introduction -->
+			<p class="hero-text">
+				This page demonstrates different types of HTML lists including unordered
+				lists, ordered lists, and definition lists.
+			</p>
+
+			<br />
+
+			<div class="project-grid">
+				<!-- Unordered List -->
+				<article class="project-card">
+					<h2>Unordered List</h2>
+
+					<p>
+						Example of a bulleted list using the
+						<code>&lt;ul&gt;</code> tag.
+					</p>
+					<br />
+
+					<ul>
+						<li>HTML</li>
+						<li>CSS</li>
+						<li>JavaScript</li>
+						<li>Cybersecurity</li>
+					</ul>
+				</article>
+
+				<!-- Ordered List -->
+				<article class="project-card">
+					<h2>Ordered List</h2>
+
+					<p>
+						Example of a numbered list using the
+						<code>&lt;ol&gt;</code> tag.
+					</p>
+					<br />
+
+					<ol>
+						<li>Plan the project</li>
+						<li>Write the code</li>
+						<li>Test the website</li>
+						<li>Publish to GitHub</li>
+					</ol>
+				</article>
+
+				<!-- Definition List -->
+				<article class="project-card">
+					<h2>Definition List</h2>
+
+					<ul>
+						<li>dl - definition list</li>
+						<li>dt - definition term</li>
+						<li>dd - definition description</li>
+					</ul>
+					<br />
+					<p>
+						Example of a definition list using
+						<code>&lt;dl&gt;</code>, <code>&lt;dt&gt;</code>, and
+						<code>&lt;dd&gt;</code>.
+					</p>
+					<br />
+
+					<dl>
+						<dt><strong>HTML</strong></dt>
+
+						<dd>HyperText Markup Language used to structure web pages.</dd>
+
+						<br />
+
+						<dt><strong>CSS</strong></dt>
+
+						<dd>Cascading Style Sheets used for styling web pages.</dd>
+
+						<br />
+
+						<dt><strong>JavaScript</strong></dt>
+
+						<dd>Programming language used to create interactive web pages.</dd>
+					</dl>
+				</article>
+			</div>
+		</section>
+
+		<!-- Footer -->
+		<footer class="footer">
+			<p>
+				&copy; 2026 Upeka Rathnayaka &nbsp; | &nbsp; Lists Demonstration Page
+			</p>
+		</footer>
+
+		<!-- External JavaScript -->
+		<script src="script.js"></script>
+	</body>
+</html>

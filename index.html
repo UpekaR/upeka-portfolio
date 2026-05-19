@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Upeka Rathnayaka | Portfolio</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+
+	<body>
+		<!-- Header -->
+		<header class="header">
+			<nav class="nav">
+				<!--<a href="#home" class="logo">Upeka.</a>Logo removed-->
+
+				<ul class="nav-links" id="navLinks">
+					<li><a href="#about">About</a></li>
+					<li><a href="#skills">Skills</a></li>
+					<li><a href="#projects">Projects</a></li>
+					<li><a href="#research">Research</a></li>
+					<li><a href="#contact">Contact</a></li>
+					<li><a href="exercises.html">Exercises</a></li>
+				</ul>
+
+				<div class="nav-buttons">
+					<button id="themeToggle" class="theme-toggle">🌙</button>
+					<button id="menuBtn" class="menu-btn">☰</button>
+				</div>
+			</nav>
+		</header>
+
+		<!-- Hero -->
+		<section id="home" class="hero">
+			<div class="hero-content">
+				<p class="eyebrow">
+					Computer Science • Cybersecurity • Web Development
+				</p>
+
+				<h1>Hi, I’m Upeka</h1>
+
+				<h2 id="typingText"></h2>
+
+				<p class="hero-text">
+					I build clean, secure and practical digital systems with a focus on
+					cybersecurity, web development, and research-driven solutions.
+				</p>
+
+				<div class="hero-actions">
+					<a href="#projects" class="btn btn-dark">View Projects</a>
+					<a href="#contact" class="btn btn-light">Contact Me</a>
+				</div>
+			</div>
+
+			<div class="hero-visual">
+				<img src="profile.jpeg" alt="Upeka Rathnayaka" class="profile-photo" />
+
+				<div class="focus-card">
+					<p>Current Focus</p>
+					<h3>Cybersecurity + AI</h3>
+					<span
+						>Threat detection, SIEM systems, browser security, and intelligent
+						web tools.</span
+					>
+				</div>
+			</div>
+		</section>
+
+		<!-- About -->
+		<section id="about" class="section reveal">
+			<p class="section-label">About</p>
+			<h2>A little about me</h2>
+
+			<div class="content-box">
+				<p>
+					I am a Computer Science student based in Latvia, originally from Sri
+					Lanka. My work combines cybersecurity, web development, and academic
+					research.
+				</p>
+
+				<p>
+					I enjoy building practical systems that are useful, understandable,
+					and connected to real-world problems.
+				</p>
+			</div>
+		</section>
+
+		<!-- Skills -->
+		<section id="skills" class="section reveal">
+			<p class="section-label">Skills</p>
+			<h2>Technologies I work with</h2>
+
+			<div class="skills-grid">
+				<div>HTML</div>
+				<div>CSS</div>
+				<div>JavaScript</div>
+				<div>React</div>
+				<div>Python</div>
+				<div>C++</div>
+				<div>PHP</div>
+				<div>Cybersecurity</div>
+				<div>GitHub</div>
+				<div>WordPress</div>
+			</div>
+		</section>
+
+		<!-- Projects -->
+		<section id="projects" class="section reveal">
+			<p class="section-label">Projects</p>
+			<h2>Featured work</h2>
+
+			<div class="project-grid">
+				<article class="project-card">
+					<span>Cybersecurity</span>
+					<h3>TrustTilt+</h3>
+					<p>
+						A browser security extension that analyzes website risk and helps
+						users understand suspicious URLs.
+					</p>
+					<small>JavaScript • Browser Extension • Security</small>
+				</article>
+
+				<article class="project-card">
+					<span>Thesis</span>
+					<h3>Hybrid AI SIEM</h3>
+					<p>
+						A cybersecurity thesis project combining rule-based detection with
+						machine learning-based log anomaly detection.
+					</p>
+					<small>Python • Machine Learning • SIEM</small>
+				</article>
+
+				<article class="project-card">
+					<span>Frontend</span>
+					<h3>Portfolio Website</h3>
+					<p>
+						A responsive portfolio built with HTML, CSS, and JavaScript,
+						including theme switching and form validation.
+					</p>
+					<small>HTML • CSS • JavaScript</small>
+				</article>
+			</div>
+		</section>
+
+		<!-- Research -->
+		<section id="research" class="section reveal">
+			<p class="section-label">Research</p>
+			<h2>Academic research</h2>
+
+			<div class="content-box">
+				<h3>Synergetic Systems Algorithmization</h3>
+				<p>
+					Student co-research work focused on system effectiveness, ROI-based
+					diagnostic models, and structured analysis of organizational systems.
+				</p>
+			</div>
+		</section>
+
+		<!-- Contact -->
+		<section id="contact" class="section reveal">
+			<p class="section-label">Contact</p>
+			<h2>Let’s connect</h2>
+
+			<form id="contactForm" class="contact-form">
+				<input type="text" id="name" placeholder="Your name" />
+				<input type="email" id="email" placeholder="Your email" />
+				<textarea id="message" placeholder="Your message"></textarea>
+
+				<button type="submit" class="btn btn-dark">Send Message</button>
+				<p id="formStatus"></p>
+			</form>
+		</section>
+
+		<footer class="footer">
+			<p>© 2026 Upeka Rathnayaka. Built with HTML, CSS and JavaScript.</p>
+		</footer>
+
+		<script src="script.js"></script>
+	</body>
+</html>
