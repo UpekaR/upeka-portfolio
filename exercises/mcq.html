@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+		<title>Web Technologies Quiz | Upeka Rathnayaka</title>
+
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+
+		<link
+			href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+			rel="stylesheet"
+		/>
+
+		<link rel="stylesheet" href="../css/style.css" />
+		<link rel="stylesheet" href="../css/exercise-demo.css" />
+
+		<script src="../js/script.js" defer></script>
+		<script src="../js/quiz-demo.js" defer></script>
+	</head>
+
+	<body>
+		<!-- NAVIGATION -->
+
+		<header class="header">
+			<nav class="demo-nav container">
+				<a href="../index.html" class="logo"> upeka<span>.</span> </a>
+
+				<div class="demo-nav-links">
+					<a href="../index.html">Home</a>
+
+					<a href="exercises.html">Exercises</a>
+
+					<button
+						id="themeToggle"
+						class="icon-btn"
+						aria-label="Switch colour theme"
+					>
+						☾
+					</button>
+				</div>
+			</nav>
+		</header>
+
+		<main class="demo-page container">
+			<!-- BREADCRUMB -->
+
+			<div class="demo-breadcrumb">
+				<a href="../index.html">Home</a>
+				<span>/</span>
+
+				<a href="exercises.html">Coding Exercises</a>
+				<span>/</span>
+
+				<span>MCQ</span>
+			</div>
+
+			<!-- HERO -->
+
+			<section class="demo-hero">
+				<p class="eyebrow">
+					<span class="status-dot"></span>
+					WEB TECHNOLOGIES / HTML-06
+				</p>
+
+				<h1>Web Technologies Quiz<span>.</span></h1>
+
+				<p class="demo-intro">
+					Test your basic knowledge about HTML and web technologies through
+					twelve multiple-choice questions.
+				</p>
+
+				<div class="tags">
+					<span>HTML</span>
+					<span>JavaScript</span>
+					<span>MCQ</span>
+					<span>Coursework</span>
+				</div>
+			</section>
+
+			<!-- QUIZ OVERVIEW -->
+
+			<section class="quiz-overview">
+				<div>
+					<p class="quiz-kicker">KNOWLEDGE CHECK</p>
+
+					<h2>How much do you know?</h2>
+
+					<p>
+						Select one answer for each question and submit to see your score.
+					</p>
+				</div>
+
+				<div class="quiz-overview-stats">
+					<div>
+						<strong>12</strong>
+						<span>Questions</span>
+					</div>
+
+					<div>
+						<strong>03</strong>
+						<span>Options each</span>
+					</div>
+
+					<div>
+						<strong>12</strong>
+						<span>Maximum score</span>
+					</div>
+				</div>
+			</section>
+
+			<!-- QUIZ PROGRESS -->
+
+			<div class="quiz-progress">
+				<div class="quiz-progress-heading">
+					<strong>Your progress</strong>
+
+					<span id="quizProgressText"> 0 of 12 answered </span>
+				</div>
+
+				<progress
+					id="quizProgress"
+					value="0"
+					max="12"
+					aria-label="Quiz progress"
+				></progress>
+			</div>
+
+			<!-- QUIZ FORM -->
+
+			<form id="quizForm" class="quiz-form">
+				<!-- QUESTION 1 -->
+
+				<fieldset class="quiz-question">
+					<legend>01. What is the primary role of web technologies?</legend>
+
+					<label class="quiz-option">
+						<input type="radio" name="q1" value="a" />
+						<span>To design and develop websites</span>
+					</label>
+
+					<label class="quiz-option">
+						<input type="radio" name="q1" value="b" />
+						<span>To ensure the security of the web</span>
+					</label>
+
+					<label class="quiz-option">
+						<input type="radio" name="q1" value="c" />
+						<span>To optimize web page loading speed</span>
+					</label>
+				</fieldset>
+
+				<!-- QUESTION 2 -->
+
+				<fieldset class="quiz-question">
+					<legend>
+						02. Which language is used for structuring web content?
+					</legend>
+
+					<label class="quiz-option">
+						<input type="radio" name="q2" value="a" />
+						<span>CSS</span>
+					</label>
+
+					<label class="quiz-option">
+						<input type="radio" name="q2" value="b" />
+						<span>HTML</span>
+					</label>
+
+					<label class="quiz-option">
+						<input type="radio" name="q2" value="c" />
+						<span>JavaScript</span>
+					</label>
+				</fieldset>
+
+				<!-- QUESTION 3 -->
+
+				<fieldset class="quiz-question">
+					<legend>03. What does HTML stand for?</legend>
+
+					<label class="quiz-option">
+						<input type="radio" name="q3" value="a" />
+						<span>Hyper Transfer Markup Language</span>
+					</label>
+
+					<label class="quiz-option">
+						<input type="radio" name="q3" value="b" />
+						<span>Hypertext Markup Language</span>
+					</label>
+
+					<label class="quiz-option">
+						<input type="radio" name="q3" value="c" />
+						<span>Hyperlink and Text Markup Language</span>
+					</label>
+				</fieldset>
+
+				<!-- QUESTION 4 -->
+
+				<fieldset class="quiz-question">
+					<legend>
+						04. Which HTML tag represents the root of an HTML document?
+					</legend>
+
+					<label class="quiz-option">
+						<input type="radio" name="q4" value="a" />
+						<span>&lt;header&gt;</span>
+					</label>
+
+					<label class="quiz-option">
+						<input type="radio" name="q4" value="b" />
+						<span>&lt;body&gt;</span>
+					</label>
+
+					<label class="quiz-option">
+						<input type="radio" name="q4" value="c" />
+						<span>&lt;html&gt;</span>
+					</label>
+				</fieldset>
+
+				<!-- QUESTION 5 -->
+
+				<fieldset class="quiz-question">
+					<legend>05. Which tag is used to create a hyperlink in HTML?</legend>
+
+					<label class="quiz-option">
+						<input type="radio" name="q5" value="a" />
+						<span>&lt;link&gt;</span>
+					</label>
+
+					<label class="quiz-option">
+						<input type="radio" name="q5" value="b" />
+						<span>&lt;a&gt;</span>
+					</label>
+
+					<label class="quiz-option">
+						<input type="radio" name="q5" value="c" />
+						<span>&lt;href&gt;</span>
+					</label>
+				</fieldset>
+
+				<!-- QUESTION 6 -->
+
+				<fieldset class="quiz-question">
+					<legend>06. What does the &lt;br&gt; tag do in HTML?</legend>
+
+					<label class="quiz-option">
+						<input type="radio" name="q6" value="a" />
+						<span>Adds a horizontal line</span>
+					</label>
+
+					<label class="quiz-option">
+						<input type="radio" name="q6" value="b" />
+						<span>Breaks the line and starts a new line</span>
+					</label>
+
+					<label class="quiz-option">
+						<input type="radio" name="q6" value="c" />
+						<span>Creates a bullet point list</span>
+					</label>
+				</fieldset>
+
+				<!-- QUESTION 7 -->
+
+				<fieldset class="quiz-question">
+					<legend>
+						07. Which HTML tag is used for creating an ordered list?
+					</legend>
+
+					<label class="quiz-option">
+						<input type="radio" name="q7" value="a" />
+						<span>&lt;ol&gt;</span>
+					</label>
+
+					<label class="quiz-option">
+						<input type="radio" name="q7" value="b" />
+						<span>&lt;ul&gt;</span>
+					</label>
+
+					<label class="quiz-option">
+						<input type="radio" name="q7" value="c" />
+						<span>&lt;li&gt;</span>
+					</label>
+				</fieldset>
+
+				<!-- QUESTION 8 -->
+
+				<fieldset class="quiz-question">
+					<legend>
+						08. Which tag is used to add an image to an HTML document?
+					</legend>
+
+					<label class="quiz-option">
+						<input type="radio" name="q8" value="a" />
+						<span>&lt;img&gt;</span>
+					</label>
+
+					<label class="quiz-option">
+						<input type="radio" name="q8" value="b" />
+						<span>&lt;src&gt;</span>
+					</label>
+
+					<label class="quiz-option">
+						<input type="radio" name="q8" value="c" />
+						<span>&lt;image&gt;</span>
+					</label>
+				</fieldset>
+
+				<!-- QUESTION 9 -->
+
+				<fieldset class="quiz-question">
+					<legend>
+						09. What is the purpose of &lt;meta charset="UTF-8"&gt; in HTML?
+					</legend>
+
+					<label class="quiz-option">
+						<input type="radio" name="q9" value="a" />
+						<span>Defines the character encoding for the document</span>
+					</label>
+
+					<label class="quiz-option">
+						<input type="radio" name="q9" value="b" />
+						<span>Adds a metadata description of the webpage</span>
+					</label>
+
+					<label class="quiz-option">
+						<input type="radio" name="q9" value="c" />
+						<span>Specifies the background color of the webpage</span>
+					</label>
+				</fieldset>
+
+				<!-- QUESTION 10 -->
+
+				<fieldset class="quiz-question">
+					<legend>10. Which HTML element is used for creating a table?</legend>
+
+					<label class="quiz-option">
+						<input type="radio" name="q10" value="a" />
+						<span>&lt;table&gt;</span>
+					</label>
+
+					<label class="quiz-option">
+						<input type="radio" name="q10" value="b" />
+						<span>&lt;tabular&gt;</span>
+					</label>
+
+					<label class="quiz-option">
+						<input type="radio" name="q10" value="c" />
+						<span>&lt;tr&gt;</span>
+					</label>
+				</fieldset>
+
+				<!-- QUESTION 11 -->
+
+				<fieldset class="quiz-question">
+					<legend>11. Which HTML tag is used to define an HTML form?</legend>
+
+					<label class="quiz-option">
+						<input type="radio" name="q11" value="a" />
+						<span>&lt;input&gt;</span>
+					</label>
+
+					<label class="quiz-option">
+						<input type="radio" name="q11" value="b" />
+						<span>&lt;form&gt;</span>
+					</label>
+
+					<label class="quiz-option">
+						<input type="radio" name="q11" value="c" />
+						<span>&lt;button&gt;</span>
+					</label>
+				</fieldset>
+
+				<!-- QUESTION 12 -->
+
+				<fieldset class="quiz-question">
+					<legend>
+						12. What does HTML5 introduce for playing video and audio in web
+						pages?
+					</legend>
+
+					<label class="quiz-option">
+						<input type="radio" name="q12" value="a" />
+						<span>&lt;media&gt;</span>
+					</label>
+
+					<label class="quiz-option">
+						<input type="radio" name="q12" value="b" />
+						<span>&lt;video&gt; and &lt;audio&gt; elements</span>
+					</label>
+
+					<label class="quiz-option">
+						<input type="radio" name="q12" value="c" />
+						<span>&lt;playback&gt;</span>
+					</label>
+				</fieldset>
+
+				<!-- QUIZ ACTIONS -->
+
+				<div class="quiz-actions">
+					<button type="submit" class="btn btn-primary">
+						Submit answers →
+					</button>
+
+					<button type="reset" class="btn btn-secondary">Reset quiz</button>
+
+					<a href="solution.html" class="btn btn-secondary"> View answers </a>
+				</div>
+
+				<!-- QUIZ RESULT -->
+
+				<section
+					id="quizResult"
+					class="quiz-result"
+					aria-live="polite"
+					tabindex="-1"
+					hidden
+				>
+					<p class="quiz-kicker">YOUR RESULT</p>
+
+					<h2 id="quizScore">0 / 12</h2>
+
+					<p id="quizMessage"></p>
+
+					<p id="quizBreakdown"></p>
+				</section>
+			</form>
+
+			<!-- EXERCISE NAVIGATION -->
+
+			<div class="demo-bottom-nav">
+				<a href="frames.html" class="btn btn-secondary"> ← Previous: Frames </a>
+
+				<a href="exercises.html" class="btn btn-secondary"> All exercises </a>
+
+				<a href="js.html" class="btn btn-primary"> Next: JavaScript → </a>
+			</div>
+		</main>
+
+		<!-- FOOTER -->
+
+		<footer class="footer">
+			<div class="container footer-content">
+				<div>
+					<a href="../index.html" class="logo"> upeka<span>.</span> </a>
+
+					<p>Built with curiosity, coffee and code.</p>
+				</div>
+
+				<p>
+					© <span id="currentYear">2026</span>
+					Upeka Rathnayaka.
+				</p>
+
+				<a href="#" class="text-link">Back to top ↑</a>
+			</div>
+		</footer>
+	</body>
+</html>

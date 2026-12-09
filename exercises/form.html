@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+		<title>Forms Demonstration | Upeka Rathnayaka</title>
+
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+
+		<link
+			href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+			rel="stylesheet"
+		/>
+
+		<link rel="stylesheet" href="../css/style.css" />
+		<link rel="stylesheet" href="../css/exercise-demo.css" />
+
+		<script src="../js/script.js" defer></script>
+		<script src="../js/exercise-demo.js" defer></script>
+	</head>
+
+	<body>
+		<!-- NAVIGATION -->
+
+		<header class="header">
+			<nav class="demo-nav container">
+				<a href="../index.html" class="logo"> upeka<span>.</span> </a>
+
+				<div class="demo-nav-links">
+					<a href="../index.html">Home</a>
+
+					<a href="exercises.html">Exercises</a>
+
+					<button
+						id="themeToggle"
+						class="icon-btn"
+						aria-label="Switch colour theme"
+					>
+						☾
+					</button>
+				</div>
+			</nav>
+		</header>
+
+		<main class="demo-page container">
+			<!-- BREADCRUMB -->
+
+			<div class="demo-breadcrumb">
+				<a href="../index.html">Home</a>
+
+				<span>/</span>
+
+				<a href="exercises.html">Coding Exercises</a>
+
+				<span>/</span>
+
+				<span>HTML Forms</span>
+			</div>
+
+			<!-- PAGE INTRODUCTION -->
+
+			<section class="demo-hero">
+				<p class="eyebrow">
+					<span class="status-dot"></span>
+					WEB TECHNOLOGIES / HTML-04
+				</p>
+
+				<h1>Forms Demonstration<span>.</span></h1>
+
+				<p class="demo-intro">
+					Exploring HTML form elements, user input, selection controls and
+					interactive data collection.
+				</p>
+
+				<div class="tags">
+					<span>HTML5</span>
+					<span>Forms</span>
+					<span>User Input</span>
+					<span>Coursework</span>
+				</div>
+			</section>
+
+			<!-- EXERCISE CONTENT -->
+
+			<div class="demo-layout">
+				<section class="demo-panel">
+					<div class="demo-panel-heading">
+						<p class="eyebrow">01 / LIVE DEMONSTRATION</p>
+
+						<h2>Simple Student Form</h2>
+
+						<p>Experiment with different HTML form elements.</p>
+					</div>
+
+					<form id="studentForm" class="demo-form">
+						<!-- TEXT INPUT -->
+
+						<div class="demo-field">
+							<label for="fullName">Full Name</label>
+
+							<input
+								type="text"
+								id="fullName"
+								name="fullName"
+								placeholder="Enter your name"
+								required
+							/>
+						</div>
+
+						<!-- PASSWORD INPUT -->
+
+						<div class="demo-field">
+							<label for="password">Password</label>
+
+							<input
+								type="password"
+								id="password"
+								name="password"
+								placeholder="Enter a sample password"
+								autocomplete="off"
+							/>
+
+							<small> Use a fictional password for this demonstration. </small>
+						</div>
+
+						<!-- RADIO BUTTONS -->
+
+						<fieldset class="demo-fieldset">
+							<legend>Favourite Subject</legend>
+
+							<label class="demo-option">
+								<input type="radio" name="subject" value="Web Technologies" />
+
+								<span>Web Technologies</span>
+							</label>
+
+							<label class="demo-option">
+								<input type="radio" name="subject" value="Programming" />
+
+								<span>Programming</span>
+							</label>
+
+							<label class="demo-option">
+								<input type="radio" name="subject" value="Cybersecurity" />
+
+								<span>Cybersecurity</span>
+							</label>
+						</fieldset>
+
+						<!-- CHECKBOXES -->
+
+						<fieldset class="demo-fieldset">
+							<legend>Things You Use While Studying</legend>
+
+							<label class="demo-option">
+								<input type="checkbox" name="studyTools" value="Coffee" />
+
+								<span>Coffee</span>
+							</label>
+
+							<label class="demo-option">
+								<input type="checkbox" name="studyTools" value="Music" />
+
+								<span>Music</span>
+							</label>
+
+							<label class="demo-option">
+								<input type="checkbox" name="studyTools" value="YouTube" />
+
+								<span>YouTube</span>
+							</label>
+						</fieldset>
+
+						<!-- DROPDOWN MENU -->
+
+						<div class="demo-field">
+							<label for="codingTime"> Preferred Coding Time </label>
+
+							<select id="codingTime" name="codingTime">
+								<option value="Morning">Morning</option>
+
+								<option value="Afternoon">Afternoon</option>
+
+								<option value="Night">Night</option>
+							</select>
+						</div>
+
+						<!-- FILE INPUT -->
+
+						<div class="demo-field">
+							<label for="studentFile">Upload File</label>
+
+							<input type="file" id="studentFile" name="studentFile" />
+
+							<small> Files are selected locally and are not uploaded. </small>
+						</div>
+
+						<!-- TEXTAREA -->
+
+						<div class="demo-field">
+							<label for="comments">Comments</label>
+
+							<textarea
+								id="comments"
+								name="comments"
+								rows="5"
+								placeholder="Write something here..."
+							></textarea>
+						</div>
+
+						<!-- BUTTONS -->
+
+						<div class="demo-form-actions">
+							<button type="submit" class="btn btn-primary">
+								Submit Form →
+							</button>
+
+							<button type="reset" class="btn btn-secondary">Reset</button>
+						</div>
+
+						<!-- FORM FEEDBACK -->
+
+						<div id="formResult" class="demo-result" role="status" hidden>
+							<strong>Form submitted successfully!</strong>
+
+							<p>
+								The demonstration is complete. No information has been sent to a
+								server.
+							</p>
+						</div>
+					</form>
+				</section>
+
+				<!-- SIDEBAR -->
+
+				<aside class="demo-sidebar">
+					<div class="demo-info-card">
+						<p class="eyebrow">ABOUT THIS EXERCISE</p>
+
+						<h3>HTML Forms</h3>
+
+						<p>
+							HTML forms allow websites to collect information through different
+							types of interactive input elements.
+						</p>
+
+						<div class="demo-divider"></div>
+
+						<h4>Concepts covered</h4>
+
+						<ul class="demo-check-list">
+							<li>Text input fields</li>
+
+							<li>Password fields</li>
+
+							<li>Radio buttons</li>
+
+							<li>Checkboxes</li>
+
+							<li>Dropdown menus</li>
+
+							<li>File selection</li>
+
+							<li>Text areas</li>
+
+							<li>Submit and reset buttons</li>
+
+							<li>Basic form validation</li>
+						</ul>
+					</div>
+
+					<div class="demo-code-card">
+						<p class="demo-code-label">HTML / EXAMPLE</p>
+
+						<pre><code>&lt;form&gt;
+
+  &lt;label for="name"&gt;
+    Full Name
+  &lt;/label&gt;
+
+  &lt;input
+    type="text"
+    id="name"
+    required
+  &gt;
+
+  &lt;button type="submit"&gt;
+    Submit
+  &lt;/button&gt;
+
+&lt;/form&gt;</code></pre>
+					</div>
+
+					<div class="demo-info-card">
+						<p class="eyebrow">EXERCISE DETAILS</p>
+
+						<dl class="demo-details">
+							<dt>Category</dt>
+							<dd>HTML & CSS</dd>
+
+							<dt>Exercise ID</dt>
+							<dd>HTML-04</dd>
+
+							<dt>Type</dt>
+							<dd>Interactive demonstration</dd>
+
+							<dt>Course</dt>
+							<dd>Web Technologies</dd>
+						</dl>
+					</div>
+				</aside>
+			</div>
+
+			<!-- EXERCISE NAVIGATION -->
+
+			<div class="demo-bottom-nav">
+				<a href="exercises.html" class="btn btn-secondary"> ← All exercises </a>
+
+				<a href="frames.html" class="btn btn-primary"> Next: Frames → </a>
+			</div>
+		</main>
+
+		<!-- FOOTER -->
+
+		<footer class="footer">
+			<div class="container footer-content">
+				<div>
+					<a href="../index.html" class="logo"> upeka<span>.</span> </a>
+
+					<p>Built with curiosity, coffee and code.</p>
+				</div>
+
+				<p>
+					© <span id="currentYear">2026</span>
+					Upeka Rathnayaka.
+				</p>
+
+				<a href="#" class="text-link">Back to top ↑</a>
+			</div>
+		</footer>
+	</body>
+</html>

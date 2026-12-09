@@ -3,177 +3,576 @@
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<title>Upeka Rathnayaka | Portfolio</title>
-		<link rel="stylesheet" href="style.css" />
+
+		<meta
+			name="description"
+			content="Upeka Rathnayaka — Software development, cybersecurity, artificial intelligence, research and open-source contributions."
+		/>
+
+		<title>Upeka Rathnayaka | Beyond the Code</title>
+
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+			rel="stylesheet"
+		/>
+
+		<link rel="stylesheet" href="css/style.css" />
+		<link rel="stylesheet" href="css/home.css" />
+		<script src="js/script.js" defer></script>
 	</head>
 
 	<body>
-		<!-- Header -->
 		<header class="header">
-			<nav class="nav">
-				<!--<a href="#home" class="logo">Upeka.</a>Logo removed-->
+			<nav class="nav container">
+				<a href="index.html" class="logo">upeka<span>.</span></a>
 
 				<ul class="nav-links" id="navLinks">
-					<li><a href="#about">About</a></li>
-					<li><a href="#skills">Skills</a></li>
-					<li><a href="#projects">Projects</a></li>
-					<li><a href="#research">Research</a></li>
-					<li><a href="#contact">Contact</a></li>
-					<li><a href="exercises.html">Exercises</a></li>
+					<li>
+						<a href="pages/about.html">About</a>
+					</li>
+
+					<li>
+						<a href="pages/experience.html">Experience</a>
+					</li>
+
+					<!-- Portfolio Dropdown -->
+
+					<li class="nav-dropdown">
+						<details>
+							<summary>Portfolio</summary>
+
+							<ul class="dropdown-menu">
+								<li>
+									<a href="pages/projects.html">
+										<strong>Software Engineering</strong>
+										<span>Applications & programming</span>
+									</a>
+								</li>
+
+								<li>
+									<a href="pages/cybersecurity.html">
+										<strong>Cybersecurity & AI</strong>
+										<span>Security & intelligent systems</span>
+									</a>
+								</li>
+
+								<li>
+									<a href="pages/research.html">
+										<strong>Research & Thesis</strong>
+										<span>Academic research & innovation</span>
+									</a>
+								</li>
+
+								<li>
+									<a href="pages/opensource.html">
+										<strong>Open Source</strong>
+										<span>WordPress & contributions</span>
+									</a>
+								</li>
+							</ul>
+						</details>
+					</li>
+
+					<li>
+						<a href="pages/learning.html">Learning</a>
+					</li>
+
+					<!-- Academic Dropdown -->
+
+					<li class="nav-dropdown">
+						<details>
+							<summary>Academic</summary>
+
+							<ul class="dropdown-menu">
+								<li>
+									<a href="pages/academic.html">
+										<strong>University Coursework</strong>
+										<span>Academic assignments & evidence</span>
+									</a>
+								</li>
+
+								<li>
+									<a href="exercises/exercises.html">
+										<strong>Coding Exercises</strong>
+										<span>Practical programming work</span>
+									</a>
+								</li>
+
+								<li>
+									<a href="pages/presentations.html">
+										<strong>Presentations & Recordings</strong>
+										<span>Technical presentations & videos</span>
+									</a>
+								</li>
+							</ul>
+						</details>
+					</li>
+
+					<li>
+						<a href="pages/blog.html">Journal</a>
+					</li>
+
+					<li>
+						<a href="pages/contact.html">Contact</a>
+					</li>
 				</ul>
 
-				<div class="nav-buttons">
-					<button id="themeToggle" class="theme-toggle">🌙</button>
-					<button id="menuBtn" class="menu-btn">☰</button>
+				<div class="nav-actions">
+					<button
+						id="themeToggle"
+						class="icon-btn"
+						aria-label="Switch colour theme"
+					>
+						☾
+					</button>
+
+					<button
+						id="menuBtn"
+						class="icon-btn menu-btn"
+						aria-label="Toggle navigation"
+						aria-controls="navLinks"
+						aria-expanded="false"
+					>
+						☰
+					</button>
 				</div>
 			</nav>
 		</header>
 
-		<!-- Hero -->
-		<section id="home" class="hero">
-			<div class="hero-content">
-				<p class="eyebrow">
-					Computer Science • Cybersecurity • Web Development
-				</p>
+		<main>
+			<!-- HERO -->
 
-				<h1>Hi, I’m Upeka</h1>
+			<!-- HERO -->
 
-				<h2 id="typingText"></h2>
+			<section class="hero container">
+				<div class="hero-content">
+					<p class="eyebrow">
+						<span class="status-dot"></span>
+						Based in Riga, Latvia
+					</p>
 
-				<p class="hero-text">
-					I build clean, secure and practical digital systems with a focus on
-					cybersecurity, web development, and research-driven solutions.
-				</p>
+					<h1>Hi, I'm Upeka<span>.</span></h1>
 
-				<div class="hero-actions">
-					<a href="#projects" class="btn btn-dark">View Projects</a>
-					<a href="#contact" class="btn btn-light">Contact Me</a>
+					<h2 id="typingText">Curious by nature. A builder by choice.</h2>
+
+					<p class="hero-description">
+						Exploring the intersection of software engineering, cybersecurity,
+						artificial intelligence and research. Building things, asking
+						questions and constantly discovering what comes next.
+					</p>
+
+					<div class="actions">
+						<a href="#explore" class="btn btn-primary"> Explore My World ↗ </a>
+
+						<a href="pages/about.html#cv" class="btn btn-secondary">
+							Curriculum Vitae ↓
+						</a>
+					</div>
+
+					<div class="social-links">
+						<a
+							href="https://github.com/UpekaR"
+							target="_blank"
+							rel="noopener noreferrer"
+						>
+							GitHub ↗
+						</a>
+
+						<a
+							href="https://upekarathnayaka.tech/"
+							target="_blank"
+							rel="noopener noreferrer"
+						>
+							Personal Website ↗
+						</a>
+					</div>
 				</div>
-			</div>
 
-			<div class="hero-visual">
-				<img src="profile.jpeg" alt="Upeka Rathnayaka" class="profile-photo" />
+				<div class="hero-visual">
+					<img
+						src="assets/images/profile.jpeg"
+						alt="Upeka Rathnayaka"
+						class="profile-photo"
+					/>
 
-				<div class="focus-card">
-					<p>Current Focus</p>
-					<h3>Cybersecurity + AI</h3>
-					<span
-						>Threat detection, SIEM systems, browser security, and intelligent
-						web tools.</span
+					<div class="focus-card">
+						<p class="eyebrow">
+							<span class="status-dot"></span>
+							Currently Exploring
+						</p>
+
+						<h3>Cybersecurity . AI</h3>
+
+						<p>
+							Hybrid threat detection, machine learning and intelligent digital
+							systems.
+						</p>
+					</div>
+				</div>
+			</section>
+
+			<!-- ACHIEVEMENTS -->
+
+			<section class="stats container" aria-label="Achievements">
+				<div class="stat">
+					<strong class="counter" data-target="20">20</strong>
+					<span>Odin Projects</span>
+				</div>
+
+				<div class="stat">
+					<strong class="counter" data-target="334">334</strong>
+					<span>Automated Test Cases Written</span>
+				</div>
+
+				<div class="stat">
+					<strong class="counter" data-target="3">3</strong>
+					<span>Research Activities</span>
+				</div>
+
+				<div class="stat">
+					<strong class="counter" data-target="3">3</strong>
+					<span>Countries of Academic Experience</span>
+				</div>
+			</section>
+
+			<!-- EXPLORE -->
+
+			<section id="explore" class="section container">
+				<p class="eyebrow">01 / The Collections</p>
+
+				<h2>More than one dimension.</h2>
+
+				<p class="section-description">
+					A collection of my work, experiences, experiments and everything I've
+					learned along the way.
+				</p>
+
+				<div class="collection-grid">
+					<a href="pages/projects.html" class="collection-card">
+						<div class="card-top">
+							<span class="card-index">01 / BUILD</span>
+							<span class="arrow">↗</span>
+						</div>
+						<div class="collection-symbol">&lt;/&gt;</div>
+						<h3>Software Engineering</h3>
+						<p>
+							Web applications, programming, algorithms and interactive digital
+							experiences.
+						</p>
+						<span class="card-footer">Explore projects</span>
+					</a>
+
+					<a href="pages/cybersecurity.html" class="collection-card">
+						<div class="card-top">
+							<span class="card-index">02 / PROTECT</span>
+							<span class="arrow">↗</span>
+						</div>
+						<div class="collection-symbol">⌘</div>
+						<h3>Cybersecurity & AI</h3>
+						<p>
+							Threat detection, intelligent systems, security experiments and
+							machine learning.
+						</p>
+						<span class="card-footer">Explore security</span>
+					</a>
+
+					<a href="pages/research.html" class="collection-card">
+						<div class="card-top">
+							<span class="card-index">03 / DISCOVER</span>
+							<span class="arrow">↗</span>
+						</div>
+						<div class="collection-symbol">∑</div>
+						<h3>Research</h3>
+						<p>
+							Bachelor's thesis, system analysis, academic and industrial
+							research.
+						</p>
+						<span class="card-footer">Explore research</span>
+					</a>
+
+					<a href="pages/experience.html" class="collection-card">
+						<div class="card-top">
+							<span class="card-index">04 / EXPERIENCE</span>
+							<span class="arrow">↗</span>
+						</div>
+						<div class="collection-symbol">◎</div>
+						<h3>Professional Experience</h3>
+						<p>
+							Digital platform operations, Wolt, Bolt Food and international
+							traineeship experience.
+						</p>
+						<span class="card-footer">Explore experience</span>
+					</a>
+
+					<a href="pages/opensource.html" class="collection-card">
+						<div class="card-top">
+							<span class="card-index">05 / CONTRIBUTE</span>
+							<span class="arrow">↗</span>
+						</div>
+						<div class="collection-symbol">W.</div>
+						<h3>Open Source</h3>
+						<p>
+							WordPress contributions, localisation, photography and community
+							collaboration.
+						</p>
+						<span class="card-footer">Explore contributions</span>
+					</a>
+
+					<a href="pages/learning.html" class="collection-card">
+						<div class="card-top">
+							<span class="card-index">06 / LEARN</span>
+							<span class="arrow">↗</span>
+						</div>
+						<div class="collection-symbol">∞</div>
+						<h3>Learning & Certifications</h3>
+						<p>
+							Independent learning through Odin, IBM, Microsoft, Meta and
+							Google.
+						</p>
+						<span class="card-footer">Explore learning</span>
+					</a>
+				</div>
+			</section>
+
+			<!-- FEATURED RESEARCH -->
+
+			<section class="section container">
+				<p class="eyebrow">02 / Research Spotlight</p>
+				<h2>Beyond the classroom.</h2>
+
+				<article class="research-feature">
+					<div class="research-content">
+						<p class="eyebrow">Bachelor's Thesis · In Progress</p>
+
+						<h3>
+							Hybrid Log Anomaly Detection Combining SIEM Rules and Machine
+							Learning
+						</h3>
+
+						<p>
+							Investigating how traditional rule-based detection and machine
+							learning can work together to improve cybersecurity threat
+							detection.
+						</p>
+
+						<div class="tags">
+							<span>Python</span>
+							<span>SIEM</span>
+							<span>Machine Learning</span>
+							<span>Isolation Forest</span>
+							<span>HDFS</span>
+						</div>
+
+						<div class="actions">
+							<a href="pages/research.html" class="btn btn-primary">
+								Explore Research ↗
+							</a>
+
+							<a
+								href="https://github.com/UpekaR/hybrid-log-anomaly-detection"
+								class="btn btn-secondary"
+								target="_blank"
+								rel="noopener noreferrer"
+							>
+								Repository ↗
+							</a>
+						</div>
+					</div>
+
+					<div class="research-diagram">
+						<span class="diagram-label">HYBRID DETECTION SYSTEM</span>
+
+						<div class="diagram-node">System Logs</div>
+						<div class="diagram-arrow">↓</div>
+						<div class="diagram-node">Preprocessing</div>
+						<div class="diagram-arrow">↓</div>
+
+						<div class="diagram-branches">
+							<div class="diagram-node">SIEM Rules</div>
+							<div class="diagram-node">Machine Learning</div>
+						</div>
+
+						<div class="diagram-arrow">↓</div>
+						<div class="diagram-node diagram-result">Hybrid Detection</div>
+						<div class="diagram-arrow">↓</div>
+						<div class="diagram-node">Alert Viewer</div>
+					</div>
+				</article>
+			</section>
+
+			<!-- INTERNATIONAL EXPERIENCE -->
+
+			<section class="section container">
+				<p class="eyebrow">03 / Beyond Borders</p>
+				<h2>Learning without boundaries.</h2>
+
+				<div class="experience-grid">
+					<article class="experience-card">
+						<p class="location-label">🇮🇹 LECCE, ITALY</p>
+						<h3>AVR Lab</h3>
+						<p class="date">2022 — 2023</p>
+						<p>
+							International traineeship involving industrial research related to
+							augmented, virtual and mixed reality technologies in the medical
+							field.
+						</p>
+						<a href="pages/experience.html" class="text-link">
+							Discover my experience ↗
+						</a>
+					</article>
+
+					<article class="experience-card">
+						<p class="location-label">🇱🇻 RIGA, LATVIA</p>
+						<h3>Digital Platform Operations</h3>
+						<p class="date">Ezītis Miglā</p>
+						<p>
+							Practical business experience through digital menus, Wolt and Bolt
+							Food operations, promotional campaigns and product management.
+						</p>
+						<a href="pages/experience.html" class="text-link">
+							Explore professional work ↗
+						</a>
+					</article>
+
+					<article class="experience-card">
+						<p class="location-label">🌐 GLOBAL COMMUNITY</p>
+						<h3>WordPress</h3>
+						<p class="date">Open-source contributions</p>
+						<p>
+							Connecting with a global community through photography, Sinhala
+							localisation, educational resources and collaboration.
+						</p>
+						<a
+							href="https://upekarathnayaka.tech/my-wordpress-journey/"
+							class="text-link"
+							target="_blank"
+							rel="noopener noreferrer"
+						>
+							My WordPress journey ↗
+						</a>
+					</article>
+				</div>
+			</section>
+
+			<!-- ACADEMIC ARCHIVE -->
+
+			<section class="section container">
+				<div class="archive-panel">
+					<div>
+						<p class="eyebrow">04 / Academic Archive</p>
+
+						<h2>Learning.<br />Documented.</h2>
+
+						<p>
+							An organised collection of my academic assignments, practical
+							exercises, technical presentations, recordings and learning
+							evidence.
+						</p>
+					</div>
+
+					<div class="archive-links">
+						<a href="exercises/exercises.html">
+							<span>Coding Exercises</span>
+							<span>↗</span>
+						</a>
+
+						<a href="pages/presentations.html">
+							<span>Presentations & Recordings</span>
+							<span>↗</span>
+						</a>
+
+						<a href="pages/learning.html">
+							<span>Courses & Certificates</span>
+							<span>↗</span>
+						</a>
+
+						<a href="pages/academic.html">
+							<span>University Coursework</span>
+							<span>↗</span>
+						</a>
+					</div>
+				</div>
+			</section>
+
+			<!-- JOURNAL -->
+
+			<section class="section container">
+				<p class="eyebrow">05 / The Journal</p>
+				<h2>Thoughts beyond the code.</h2>
+
+				<p class="section-description">
+					A space for reflections, learning experiences and the stories behind
+					what I build.
+				</p>
+
+				<article class="journal-card">
+					<div>
+						<p class="eyebrow">September 7, 2026 · WordPress</p>
+						<h3>Building My Portfolio</h3>
+						<p>
+							Reflecting on the process of creating my personal digital space.
+						</p>
+					</div>
+
+					<a
+						href="https://upekarathnayaka.tech/2026/09/07/building-my-portfolio/"
+						class="btn btn-secondary"
+						target="_blank"
+						rel="noopener noreferrer"
 					>
+						Read Article ↗
+					</a>
+				</article>
+
+				<a href="pages/blog.html" class="text-link journal-more">
+					Explore the journal ↗
+				</a>
+			</section>
+
+			<!-- CONTACT -->
+
+			<section class="section container">
+				<div class="contact-panel">
+					<p class="eyebrow">06 / Let's Connect</p>
+
+					<h2>Good things start<br />with a conversation.</h2>
+
+					<p>
+						Interested in technology, research, collaboration or simply
+						exchanging ideas?
+					</p>
+
+					<div class="actions">
+						<a href="pages/contact.html" class="btn btn-primary">
+							Get in Touch ↗
+						</a>
+
+						<a
+							href="https://upekarathnayaka.tech/"
+							class="btn btn-secondary"
+							target="_blank"
+							rel="noopener noreferrer"
+						>
+							Personal Website ↗
+						</a>
+					</div>
 				</div>
-			</div>
-		</section>
-
-		<!-- About -->
-		<section id="about" class="section reveal">
-			<p class="section-label">About</p>
-			<h2>A little about me</h2>
-
-			<div class="content-box">
-				<p>
-					I am a Computer Science student based in Latvia, originally from Sri
-					Lanka. My work combines cybersecurity, web development, and academic
-					research.
-				</p>
-
-				<p>
-					I enjoy building practical systems that are useful, understandable,
-					and connected to real-world problems.
-				</p>
-			</div>
-		</section>
-
-		<!-- Skills -->
-		<section id="skills" class="section reveal">
-			<p class="section-label">Skills</p>
-			<h2>Technologies I work with</h2>
-
-			<div class="skills-grid">
-				<div>HTML</div>
-				<div>CSS</div>
-				<div>JavaScript</div>
-				<div>React</div>
-				<div>Python</div>
-				<div>C++</div>
-				<div>PHP</div>
-				<div>Cybersecurity</div>
-				<div>GitHub</div>
-				<div>WordPress</div>
-			</div>
-		</section>
-
-		<!-- Projects -->
-		<section id="projects" class="section reveal">
-			<p class="section-label">Projects</p>
-			<h2>Featured work</h2>
-
-			<div class="project-grid">
-				<article class="project-card">
-					<span>Cybersecurity</span>
-					<h3>TrustTilt+</h3>
-					<p>
-						A browser security extension that analyzes website risk and helps
-						users understand suspicious URLs.
-					</p>
-					<small>JavaScript • Browser Extension • Security</small>
-				</article>
-
-				<article class="project-card">
-					<span>Thesis</span>
-					<h3>Hybrid AI SIEM</h3>
-					<p>
-						A cybersecurity thesis project combining rule-based detection with
-						machine learning-based log anomaly detection.
-					</p>
-					<small>Python • Machine Learning • SIEM</small>
-				</article>
-
-				<article class="project-card">
-					<span>Frontend</span>
-					<h3>Portfolio Website</h3>
-					<p>
-						A responsive portfolio built with HTML, CSS, and JavaScript,
-						including theme switching and form validation.
-					</p>
-					<small>HTML • CSS • JavaScript</small>
-				</article>
-			</div>
-		</section>
-
-		<!-- Research -->
-		<section id="research" class="section reveal">
-			<p class="section-label">Research</p>
-			<h2>Academic research</h2>
-
-			<div class="content-box">
-				<h3>Synergetic Systems Algorithmization</h3>
-				<p>
-					Student co-research work focused on system effectiveness, ROI-based
-					diagnostic models, and structured analysis of organizational systems.
-				</p>
-			</div>
-		</section>
-
-		<!-- Contact -->
-		<section id="contact" class="section reveal">
-			<p class="section-label">Contact</p>
-			<h2>Let’s connect</h2>
-
-			<form id="contactForm" class="contact-form">
-				<input type="text" id="name" placeholder="Your name" />
-				<input type="email" id="email" placeholder="Your email" />
-				<textarea id="message" placeholder="Your message"></textarea>
-
-				<button type="submit" class="btn btn-dark">Send Message</button>
-				<p id="formStatus"></p>
-			</form>
-		</section>
+			</section>
+		</main>
 
 		<footer class="footer">
-			<p>© 2026 Upeka Rathnayaka. Built with HTML, CSS and JavaScript.</p>
-		</footer>
+			<div class="container footer-content">
+				<div>
+					<a href="index.html" class="logo">upeka<span>.</span></a>
+					<p>Built with curiosity, coffee and code.</p>
+				</div>
 
-		<script src="script.js"></script>
+				<p>© <span id="currentYear">2026</span> Upeka Rathnayaka.</p>
+
+				<a href="#" class="text-link">Back to top ↑</a>
+			</div>
+		</footer>
 	</body>
 </html>

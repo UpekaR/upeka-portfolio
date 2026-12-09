@@ -1,0 +1,1094 @@
+/* ========================================
+   LEARNING & CERTIFICATIONS
+======================================== */
+
+.learning-page {
+    overflow: clip;
+}
+
+
+/* ========================================
+   HERO
+======================================== */
+
+.learning-hero {
+    display: grid;
+    grid-template-columns: 1.15fr 1fr;
+    align-items: center;
+    gap: clamp(35px, 6vw, 100px);
+    padding-block: clamp(65px, 8vw, 130px);
+}
+
+.learning-hero h1 {
+    font-size: clamp(44px, 5.2vw, 90px);
+    font-weight: 800;
+    line-height: 1.08;
+    letter-spacing: -0.055em;
+    margin-bottom: 26px;
+}
+
+.learning-hero h1 span {
+    color: var(--accent);
+}
+
+.learning-intro {
+    max-width: 720px;
+    color: var(--muted);
+    font-size: clamp(17px, 1.4vw, 22px);
+    line-height: 1.8;
+}
+
+
+/* ========================================
+   DARK HERO CARD
+======================================== */
+
+.learning-dark {
+    background: #242b3a;
+    color: #f7f8fb;
+    padding: clamp(28px, 4vw, 55px);
+    border-radius: 30px;
+}
+
+.learning-dark-label {
+    color: #b7c3d8;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.7px;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+}
+
+.learning-dark h2 {
+    color: #f7f8fb;
+    font-size: clamp(25px, 2.8vw, 43px);
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -1.5px;
+}
+
+.learning-stats {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 35px 24px;
+    margin-top: 40px;
+}
+
+.learning-stats>div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.learning-stats strong {
+    color: #ffffff;
+    font-size: clamp(34px, 4vw, 62px);
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -2px;
+}
+
+.learning-stats span {
+    color: #c1cadb;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.learning-dark-footer {
+    margin-top: 35px;
+    padding-top: 22px;
+    border-top: 1px solid #495162;
+    color: #b7c3d8;
+    font-size: 14px;
+}
+
+
+/* ========================================
+   COMMON LABELS & STATUS
+======================================== */
+
+.learning-label {
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+    line-height: 1.5;
+    text-transform: uppercase;
+}
+
+.learning-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    width: fit-content;
+    padding: 6px 12px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.learning-status::before {
+    content: "";
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    background: currentColor;
+}
+
+.learning-status.completed {
+    background: #e6f2e9;
+    color: #326b43;
+}
+
+.learning-status.ongoing {
+    background: #f3eddf;
+    color: #8a692c;
+}
+
+body.dark .learning-status.completed {
+    background: #20382a;
+    color: #a4d5b1;
+}
+
+body.dark .learning-status.ongoing {
+    background: #393124;
+    color: #dfc58e;
+}
+
+
+/* ========================================
+   PROFESSIONAL PROGRAMMES
+======================================== */
+
+.programme-list {
+    display: grid;
+    gap: 28px;
+    margin-top: 45px;
+}
+
+.programme-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 26px;
+    padding: clamp(24px, 3.5vw, 48px);
+    box-shadow: var(--shadow);
+}
+
+.programme-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+}
+
+.programme-heading {
+    flex: 1;
+    min-width: 0;
+}
+
+.programme-heading h3 {
+    color: var(--text);
+    font-size: clamp(24px, 2.4vw, 36px);
+    font-weight: 700;
+    line-height: 1.3;
+    letter-spacing: -0.8px;
+    margin-block: 10px 15px;
+}
+
+.programme-description {
+    max-width: 1000px;
+    margin-top: 25px;
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+.programme-card .tags {
+    margin-top: 20px;
+}
+
+
+/* ========================================
+   PROVIDER IDENTIFIERS
+======================================== */
+
+.provider-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 78px;
+    height: 78px;
+    flex-shrink: 0;
+    border-radius: 20px;
+    font-size: 48px;
+    font-weight: 700;
+}
+
+.meta-logo {
+    background: #edf4ff;
+    color: #0866ff;
+    font-size: 65px;
+    line-height: 1;
+}
+
+.microsoft-logo {
+    display: grid;
+    grid-template-columns: repeat(2, 20px);
+    grid-template-rows: repeat(2, 20px);
+    gap: 4px;
+    background: #f2f2f2;
+}
+
+.microsoft-logo span:nth-child(1) {
+    background: #f25022;
+}
+
+.microsoft-logo span:nth-child(2) {
+    background: #7fba00;
+}
+
+.microsoft-logo span:nth-child(3) {
+    background: #00a4ef;
+}
+
+.microsoft-logo span:nth-child(4) {
+    background: #ffb900;
+}
+
+.google-logo {
+    background: #edf2ff;
+    color: #4285f4;
+}
+
+
+/* ========================================
+   MAIN CERTIFICATES
+======================================== */
+
+.main-credential {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    margin-top: 32px;
+    padding: 24px;
+    background: var(--background);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+}
+
+.credential-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 58px;
+    height: 68px;
+    flex-shrink: 0;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    color: var(--text);
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.credential-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.credential-content h4 {
+    font-size: 19px;
+    font-weight: 700;
+    line-height: 1.4;
+    margin-block: 6px;
+}
+
+.credential-content>p:last-child {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.credential-pending {
+    padding: 7px 12px;
+    background: var(--soft);
+    border-radius: 30px;
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+
+/* ========================================
+   EXPANDABLE CERTIFICATE COLLECTIONS
+======================================== */
+
+.certificate-collection {
+    margin-top: 18px;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+.certificate-collection>summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 23px 25px;
+    list-style: none;
+    cursor: pointer;
+    background: var(--surface);
+    transition: background 0.2s ease;
+}
+
+.certificate-collection>summary::-webkit-details-marker {
+    display: none;
+}
+
+.certificate-collection>summary::marker {
+    content: "";
+}
+
+.certificate-collection>summary:hover {
+    background: var(--soft);
+}
+
+.certificate-collection>summary:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: -4px;
+}
+
+.certificate-collection>summary strong {
+    display: block;
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--text);
+}
+
+.certificate-collection>summary span {
+    display: block;
+    margin-top: 5px;
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.certificate-collection>summary::after {
+    content: "";
+    width: 9px;
+    height: 9px;
+    border-right: 2px solid var(--muted);
+    border-bottom: 2px solid var(--muted);
+    transform: translateY(-3px) rotate(45deg);
+    flex-shrink: 0;
+    transition: transform 0.2s ease;
+}
+
+.certificate-collection[open]>summary::after {
+    transform: translateY(3px) rotate(225deg);
+}
+
+.certificate-collection[open]>summary {
+    border-bottom: 1px solid var(--border);
+}
+
+.certificate-list {
+    padding: 5px 25px 20px;
+}
+
+.certificate-row {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding-block: 22px;
+    border-bottom: 1px solid var(--border);
+}
+
+.certificate-number {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--muted);
+    min-width: 22px;
+}
+
+.certificate-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.certificate-info h4 {
+    color: var(--text);
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.certificate-info p {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+.certificate-state {
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+.collection-note {
+    padding-top: 20px;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.programme-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px 28px;
+    margin-top: 28px;
+}
+
+
+/* ========================================
+   IBM AI LEARNING
+======================================== */
+
+.ibm-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    background: #172d4a;
+    color: #ffffff;
+    border-radius: 26px;
+    padding: clamp(28px, 4vw, 55px);
+    margin-top: 40px;
+}
+
+.ibm-banner h3 {
+    color: #ffffff;
+    font-size: clamp(27px, 3vw, 44px);
+    line-height: 1.2;
+    letter-spacing: -1.3px;
+    margin-bottom: 16px;
+}
+
+.ibm-banner p:not(.learning-dark-label) {
+    max-width: 750px;
+    color: #c5d3e6;
+    line-height: 1.7;
+}
+
+.ibm-count {
+    min-width: 145px;
+    text-align: center;
+    padding: 15px;
+}
+
+.ibm-count strong {
+    display: block;
+    font-size: clamp(65px, 8vw, 115px);
+    line-height: 1;
+    font-weight: 800;
+    letter-spacing: -5px;
+}
+
+.ibm-count span {
+    display: block;
+    color: #c5d3e6;
+    font-size: 14px;
+    margin-top: 12px;
+}
+
+.course-category {
+    margin-top: 45px;
+}
+
+.category-heading {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 18px;
+}
+
+.category-heading>span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+    background: var(--soft);
+    border-radius: 50%;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--muted);
+}
+
+.category-heading h3 {
+    font-size: clamp(20px, 2vw, 28px);
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    line-height: 1.4;
+}
+
+.ibm-course-list {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.ibm-course {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    padding: 25px 30px;
+    border-bottom: 1px solid var(--border);
+    transition: background 0.2s ease;
+}
+
+.ibm-course:last-child {
+    border-bottom: none;
+}
+
+.ibm-course:hover {
+    background: var(--background);
+}
+
+.ibm-course h4 {
+    font-size: clamp(16px, 1.4vw, 20px);
+    font-weight: 600;
+    line-height: 1.5;
+    margin-top: 6px;
+}
+
+.ibm-course a {
+    flex-shrink: 0;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 30px;
+    padding: 9px 16px;
+    text-decoration: none;
+    transition: background 0.2s ease;
+}
+
+.ibm-course a:hover {
+    background: var(--soft);
+}
+
+.learning-note {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    background: var(--soft);
+    border-radius: 22px;
+    padding: 30px;
+    margin-top: 35px;
+}
+
+.learning-note h3 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.learning-note p {
+    color: var(--muted);
+    max-width: 800px;
+}
+
+.learning-note .btn {
+    flex-shrink: 0;
+}
+
+
+/* ========================================
+   INDEPENDENT LEARNING
+======================================== */
+
+.independent-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 40px;
+}
+
+.independent-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    padding: clamp(25px, 3vw, 40px);
+    box-shadow: var(--shadow);
+}
+
+.independent-card h3 {
+    font-size: clamp(23px, 2.3vw, 32px);
+    font-weight: 700;
+    line-height: 1.3;
+    letter-spacing: -0.8px;
+}
+
+.independent-card>p:not(.learning-label) {
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+.independent-card .tags {
+    margin-top: 0;
+}
+
+.independent-stats {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    width: 100%;
+    padding-block: 22px;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.independent-stats strong {
+    display: block;
+    font-size: 42px;
+    line-height: 1.1;
+    letter-spacing: -2px;
+    font-weight: 800;
+}
+
+.independent-stats span {
+    display: block;
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: 8px;
+}
+
+.independent-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 25px;
+    margin-top: auto;
+}
+
+.independent-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    width: 100%;
+    padding-top: 18px;
+    border-top: 1px solid var(--border);
+    margin-top: auto;
+    font-size: 13px;
+    color: var(--muted);
+}
+
+
+/* ========================================
+   KNOWLEDGE AREAS
+======================================== */
+
+.knowledge-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 40px;
+}
+
+.knowledge-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    padding: 30px;
+}
+
+.knowledge-number {
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.knowledge-card h3 {
+    font-size: 23px;
+    line-height: 1.3;
+    letter-spacing: -0.5px;
+    margin-top: 15px;
+}
+
+.knowledge-card .tags {
+    margin-top: 22px;
+}
+
+
+/* ========================================
+   RELATED EVIDENCE
+======================================== */
+
+.learning-related {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 35px;
+}
+
+.learning-related-card {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 30px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    color: var(--text);
+    text-decoration: none;
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.learning-related-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow);
+}
+
+.learning-related-card>span {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: var(--muted);
+}
+
+.learning-related-card h3 {
+    font-size: 24px;
+    line-height: 1.3;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.learning-related-card p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.learning-related-card strong {
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: auto;
+    padding-top: 10px;
+}
+
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 1100px) {
+
+    .learning-hero {
+        gap: 35px;
+    }
+
+    .learning-hero h1 {
+        font-size: clamp(40px, 5vw, 65px);
+    }
+
+    .learning-stats {
+        gap: 25px 20px;
+    }
+
+    .knowledge-grid,
+    .learning-related {
+        gap: 15px;
+    }
+
+    .knowledge-card,
+    .learning-related-card {
+        padding: 23px;
+    }
+
+}
+
+@media (max-width: 900px) {
+
+    .learning-hero {
+        grid-template-columns: 1fr;
+        padding-block: 60px;
+    }
+
+    .learning-hero h1 {
+        font-size: clamp(45px, 7vw, 75px);
+    }
+
+    .learning-dark {
+        padding: 35px;
+    }
+
+    .knowledge-grid,
+    .learning-related {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .learning-note {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}
+
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 600px) {
+
+    .learning-hero {
+        padding-block: 45px;
+        gap: 30px;
+    }
+
+    .learning-hero h1 {
+        font-size: clamp(38px, 10vw, 55px);
+        letter-spacing: -2px;
+        margin-bottom: 20px;
+    }
+
+    .learning-intro {
+        font-size: 16px;
+    }
+
+    .learning-dark {
+        padding: 25px;
+        border-radius: 22px;
+    }
+
+    .learning-stats {
+        gap: 25px 16px;
+        margin-top: 28px;
+    }
+
+    .learning-stats strong {
+        font-size: 40px;
+    }
+
+    .learning-stats span {
+        font-size: 12px;
+    }
+
+    .programme-card {
+        padding: 20px;
+        border-radius: 20px;
+    }
+
+    .programme-header {
+        gap: 15px;
+    }
+
+    .provider-logo {
+        width: 48px;
+        height: 48px;
+        border-radius: 12px;
+        font-size: 30px;
+    }
+
+    .meta-logo {
+        font-size: 43px;
+    }
+
+    .microsoft-logo {
+        grid-template-columns: repeat(2, 13px);
+        grid-template-rows: repeat(2, 13px);
+        gap: 3px;
+    }
+
+    .programme-heading h3 {
+        font-size: 21px;
+        letter-spacing: -0.5px;
+    }
+
+    .learning-label {
+        font-size: 10px;
+    }
+
+    .programme-description {
+        font-size: 15px;
+    }
+
+    .main-credential {
+        flex-wrap: wrap;
+        gap: 14px;
+        padding: 17px;
+    }
+
+    .credential-icon {
+        width: 40px;
+        height: 50px;
+        font-size: 14px;
+    }
+
+    .credential-content h4 {
+        font-size: 16px;
+    }
+
+    .credential-content>p:last-child {
+        font-size: 12px;
+    }
+
+    .credential-pending {
+        margin-left: 54px;
+    }
+
+    .certificate-collection>summary {
+        padding: 17px;
+        gap: 12px;
+    }
+
+    .certificate-collection>summary strong {
+        font-size: 14px;
+    }
+
+    .certificate-collection>summary span {
+        font-size: 11px;
+    }
+
+    .certificate-list {
+        padding: 0 15px 15px;
+    }
+
+    .certificate-row {
+        flex-wrap: wrap;
+        align-items: flex-start;
+        gap: 8px 10px;
+        padding-block: 18px;
+    }
+
+    .certificate-number {
+        min-width: 18px;
+        font-size: 11px;
+        padding-top: 3px;
+    }
+
+    .certificate-info {
+        flex-basis: calc(100% - 30px);
+    }
+
+    .certificate-info h4 {
+        font-size: 14px;
+    }
+
+    .certificate-info p {
+        font-size: 11px;
+    }
+
+    .certificate-row .certificate-state {
+        margin-left: 28px;
+        font-size: 11px;
+    }
+
+    .programme-links {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .ibm-banner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        padding: 25px;
+        border-radius: 22px;
+    }
+
+    .ibm-count {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        padding: 0;
+        text-align: left;
+    }
+
+    .ibm-count strong {
+        font-size: 65px;
+    }
+
+    .ibm-count span {
+        margin-top: 0;
+    }
+
+    .category-heading h3 {
+        font-size: 19px;
+    }
+
+    .ibm-course {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        padding: 20px;
+    }
+
+    .ibm-course a {
+        font-size: 12px;
+        padding: 7px 14px;
+    }
+
+    .learning-note {
+        padding: 23px;
+    }
+
+    .learning-note .btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    .independent-grid,
+    .knowledge-grid,
+    .learning-related {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .independent-card,
+    .knowledge-card,
+    .learning-related-card {
+        padding: 24px;
+        border-radius: 20px;
+    }
+
+    .independent-stats strong {
+        font-size: 36px;
+    }
+
+}
+
+
+/* ========================================
+   REDUCED MOTION
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .certificate-collection>summary,
+    .certificate-collection>summary::after,
+    .learning-related-card,
+    .ibm-course,
+    .ibm-course a {
+        transition: none;
+    }
+
+    .learning-related-card:hover {
+        transform: none;
+    }
+
+}

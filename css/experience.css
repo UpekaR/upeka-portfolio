@@ -1,0 +1,1053 @@
+/* ========================================
+   EXPERIENCE PAGE
+======================================== */
+
+.experience-page {
+    overflow-wrap: break-word;
+}
+
+.experience-page h1,
+.experience-page h2,
+.experience-page h3,
+.experience-page h4 {
+    color: var(--text);
+}
+
+.experience-page p {
+    line-height: 1.8;
+}
+
+.nav-links a[aria-current="page"] {
+    color: var(--text);
+    font-weight: 700;
+}
+
+
+/* ========================================
+   HERO
+======================================== */
+
+.exp-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+    align-items: center;
+    gap: clamp(40px, 6vw, 100px);
+    padding-block: clamp(60px, 7vw, 110px);
+}
+
+.exp-hero-content {
+    min-width: 0;
+}
+
+.exp-hero h1 {
+    font-size: clamp(48px, 5.5vw, 100px);
+    line-height: 1.08;
+    letter-spacing: -0.06em;
+    font-weight: 800;
+    margin-bottom: 30px;
+}
+
+.exp-hero h1 span {
+    color: var(--accent);
+}
+
+.exp-lead {
+    font-size: clamp(22px, 2vw, 30px);
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 20px;
+}
+
+.exp-intro {
+    max-width: 800px;
+    color: var(--muted);
+    font-size: clamp(17px, 1.3vw, 21px);
+}
+
+.exp-small-label {
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+
+/* ========================================
+   WORLD CARD
+======================================== */
+
+.exp-world {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: clamp(25px, 3vw, 45px);
+    box-shadow: var(--shadow);
+}
+
+.exp-world>.exp-small-label {
+    margin-bottom: 25px;
+}
+
+.world-location {
+    display: grid;
+    grid-template-columns: 55px minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 18px;
+    padding-block: 25px;
+}
+
+.world-location:not(:last-child) {
+    border-bottom: 1px solid var(--border);
+}
+
+.world-flag {
+    font-size: 34px;
+}
+
+.world-location h3 {
+    font-size: clamp(19px, 1.6vw, 25px);
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.world-location p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.world-number {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--accent);
+}
+
+
+/* ========================================
+   EXPERIENCE NAVIGATION
+======================================== */
+
+.exp-navigation {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.exp-navigation a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 25px;
+    font-size: clamp(13px, 1.2vw, 17px);
+    font-weight: 600;
+    transition: background 0.2s ease;
+}
+
+.exp-navigation a:not(:last-child) {
+    border-right: 1px solid var(--border);
+}
+
+.exp-navigation a:hover {
+    background: var(--soft);
+}
+
+.exp-navigation a span:first-child {
+    color: var(--accent);
+    font-size: 12px;
+}
+
+.exp-navigation a span:last-child {
+    font-size: 21px;
+}
+
+
+/* ========================================
+   SECTION HEADINGS
+======================================== */
+
+.exp-section {
+    padding-block: clamp(50px, 6vw, 95px);
+    scroll-margin-top: 20px;
+}
+
+.exp-section h2 {
+    font-size: clamp(34px, 4vw, 62px);
+    line-height: 1.15;
+    letter-spacing: -0.045em;
+    margin-bottom: 20px;
+}
+
+.exp-section-description {
+    max-width: 850px;
+    color: var(--muted);
+    font-size: clamp(16px, 1.4vw, 21px);
+    margin-bottom: 40px;
+}
+
+
+/* ========================================
+   MAIN EXPERIENCE CARDS
+======================================== */
+
+.exp-feature {
+    display: grid;
+    grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+    gap: 40px;
+    padding: clamp(25px, 4vw, 60px);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--surface);
+    box-shadow: var(--shadow);
+}
+
+.exp-feature-main {
+    min-width: 0;
+}
+
+.exp-brand {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 75px;
+    height: 75px;
+    border-radius: 20px;
+    margin-bottom: 30px;
+}
+
+.wordpress-brand {
+    background: #21759b;
+    color: #ffffff;
+    border-radius: 50%;
+}
+
+.wordpress-brand span {
+    font-family: Georgia, serif;
+    font-size: 48px;
+    font-weight: 700;
+}
+
+.country-brand {
+    background: var(--soft);
+    font-size: 42px;
+}
+
+.exp-feature-main>h3 {
+    font-size: clamp(38px, 4vw, 60px);
+    line-height: 1.15;
+    letter-spacing: -0.05em;
+    margin-block: 12px 15px;
+}
+
+.exp-role {
+    font-size: clamp(19px, 1.7vw, 26px);
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.exp-meta {
+    color: var(--muted);
+    font-size: 14px;
+    margin-block: 8px 20px;
+}
+
+.exp-body {
+    font-size: clamp(16px, 1.3vw, 20px);
+    color: var(--muted);
+    margin-top: 18px;
+}
+
+.experience-page .tags {
+    margin-top: 28px;
+}
+
+.experience-page .tags span {
+    font-size: 13px;
+}
+
+
+/* ========================================
+   MENTORSHIP
+======================================== */
+
+.exp-mentor,
+.exp-platforms,
+.exp-heritage {
+    min-width: 0;
+    background: var(--background);
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    padding: clamp(25px, 3vw, 40px);
+}
+
+.mentor-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 75px;
+    height: 75px;
+    background: var(--soft);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 50%;
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: -1px;
+    margin-block: 30px 20px;
+}
+
+.exp-mentor h3 {
+    font-size: clamp(24px, 2vw, 32px);
+    line-height: 1.3;
+    letter-spacing: -1px;
+}
+
+.exp-mentor p:not(.exp-small-label),
+.exp-heritage p:not(.exp-small-label) {
+    color: var(--muted);
+    font-size: 16px;
+}
+
+.mentor-divider {
+    height: 1px;
+    background: var(--border);
+    margin-block: 25px;
+}
+
+.mentor-divider+.exp-small-label {
+    margin-bottom: 12px;
+}
+
+
+/* ========================================
+   CONTRIBUTION CARDS
+======================================== */
+
+.exp-contribution-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.exp-mini-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    min-height: 280px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    padding: clamp(22px, 2.3vw, 32px);
+    transition: transform 0.25s ease,
+        border-color 0.25s ease;
+}
+
+.exp-mini-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--accent);
+}
+
+.exp-card-number {
+    font-size: 11px;
+    letter-spacing: 1.2px;
+    font-weight: 700;
+    color: var(--accent);
+}
+
+.exp-symbol {
+    display: block;
+    font-size: 38px;
+    font-weight: 700;
+    letter-spacing: -2px;
+    line-height: 1.2;
+    margin-block: 25px;
+}
+
+.exp-mini-card h3 {
+    font-size: clamp(20px, 1.7vw, 26px);
+    line-height: 1.3;
+    letter-spacing: -0.7px;
+    margin-bottom: 12px;
+}
+
+.exp-mini-card p {
+    color: var(--muted);
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.exp-highlight {
+    font-size: 13px;
+    margin-top: auto;
+    padding-top: 12px;
+    border-top: 1px solid var(--border);
+}
+
+
+/* ========================================
+   SUPPORTING EVIDENCE
+======================================== */
+
+.exp-evidence {
+    margin-top: 50px;
+}
+
+.exp-evidence-heading {
+    margin-bottom: 25px;
+}
+
+.exp-evidence-heading h3 {
+    font-size: clamp(25px, 2.5vw, 36px);
+    line-height: 1.3;
+    letter-spacing: -1px;
+    margin-bottom: 8px;
+}
+
+.exp-evidence-heading p {
+    color: var(--muted);
+    font-size: 16px;
+}
+
+.exp-evidence-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.exp-evidence-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 28px;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    background: var(--surface);
+}
+
+.evidence-icon {
+    display: block;
+    font-size: 32px;
+    margin-bottom: 20px;
+    line-height: 1;
+}
+
+.exp-evidence-card h4 {
+    font-size: 19px;
+    line-height: 1.4;
+    margin-bottom: 8px;
+}
+
+.exp-evidence-card p {
+    font-size: 14px;
+    color: var(--muted);
+    margin-bottom: 20px;
+}
+
+.evidence-pending {
+    display: block;
+    margin-top: auto;
+    padding-top: 14px;
+    border-top: 1px solid var(--border);
+    font-size: 12px;
+    color: var(--muted);
+}
+
+
+/* ========================================
+   DIGITAL PLATFORMS
+======================================== */
+
+.exp-platforms>.exp-small-label {
+    margin-bottom: 20px;
+}
+
+.platform-item {
+    display: grid;
+    grid-template-columns: 60px minmax(0, 1fr);
+    align-items: center;
+    gap: 18px;
+    padding-block: 22px;
+}
+
+.platform-item:not(:last-child) {
+    border-bottom: 1px solid var(--border);
+}
+
+.platform-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    border-radius: 16px;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.wolt-logo {
+    background: #009de0;
+}
+
+.bolt-logo {
+    background: #18794e;
+}
+
+.canva-logo {
+    background: #6254d9;
+}
+
+.excel-logo {
+    background: #217346;
+}
+
+.platform-item h4 {
+    font-size: 19px;
+    letter-spacing: -0.4px;
+    margin-bottom: 4px;
+}
+
+.platform-item p {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+
+/* ========================================
+   COMMERCIAL WORK GALLERY
+======================================== */
+
+.exp-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.exp-gallery-card {
+    min-width: 0;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    overflow: hidden;
+}
+
+.exp-gallery-placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    aspect-ratio: 4 / 3;
+    background: var(--soft);
+    color: var(--muted);
+    border-bottom: 1px solid var(--border);
+}
+
+.exp-gallery-placeholder span {
+    font-size: 42px;
+    line-height: 1;
+    margin-bottom: 15px;
+}
+
+.exp-gallery-placeholder p {
+    font-size: 13px;
+}
+
+.exp-gallery-card img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.exp-gallery-content {
+    padding: 25px;
+}
+
+.exp-gallery-content h4 {
+    font-size: 23px;
+    line-height: 1.3;
+    letter-spacing: -0.7px;
+    margin-block: 12px;
+}
+
+.exp-gallery-content p:last-child {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+
+/* ========================================
+   FAMILY BUSINESS
+======================================== */
+
+.exp-heritage>strong {
+    display: block;
+    font-size: clamp(90px, 10vw, 150px);
+    line-height: 1;
+    font-weight: 800;
+    letter-spacing: -0.08em;
+    margin-block: 25px 15px;
+}
+
+.exp-heritage h3 {
+    font-size: clamp(25px, 2.5vw, 36px);
+    line-height: 1.2;
+    letter-spacing: -1px;
+    margin-bottom: 15px;
+}
+
+.exp-planned {
+    display: inline-flex;
+    align-self: flex-start;
+    margin-top: auto;
+    padding: 6px 12px;
+    border: 1px solid var(--border);
+    border-radius: 30px;
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 600;
+}
+
+
+/* ========================================
+   TRANSFERABLE SKILLS
+======================================== */
+
+.exp-skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    border-top: 1px solid var(--border);
+    border-left: 1px solid var(--border);
+}
+
+.exp-skill {
+    padding: clamp(25px, 3vw, 40px);
+    border-right: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.exp-skill>span {
+    display: block;
+    color: var(--accent);
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.exp-skill h3 {
+    font-size: clamp(20px, 1.8vw, 26px);
+    line-height: 1.3;
+    letter-spacing: -0.7px;
+    margin-bottom: 12px;
+}
+
+.exp-skill p {
+    color: var(--muted);
+    font-size: 15px;
+}
+
+
+/* ========================================
+   CONTINUE EXPLORING
+======================================== */
+
+.exp-next-panel {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: 50px;
+    background: var(--text);
+    color: var(--background);
+    border-radius: var(--radius);
+    padding: clamp(30px, 5vw, 75px);
+}
+
+.exp-next-panel h2 {
+    color: var(--background);
+}
+
+.exp-next-panel .eyebrow {
+    color: inherit;
+    opacity: 0.7;
+}
+
+.exp-next-panel p:not(.eyebrow) {
+    opacity: 0.75;
+    max-width: 550px;
+}
+
+.exp-next-links {
+    display: flex;
+    flex-direction: column;
+}
+
+.exp-next-links a {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding-block: 20px;
+    border-bottom: 1px solid currentColor;
+    font-size: clamp(15px, 1.4vw, 20px);
+    font-weight: 500;
+    transition: opacity 0.2s ease;
+}
+
+.exp-next-links a:hover {
+    opacity: 0.7;
+}
+
+
+/* ========================================
+   LARGE DESKTOP
+======================================== */
+
+@media (min-width: 1200px) {
+
+    .exp-small-label {
+        font-size: 14px;
+    }
+
+    .exp-meta {
+        font-size: 17px;
+    }
+
+    .world-location p {
+        font-size: 17px;
+    }
+
+    .exp-mini-card {
+        min-height: 320px;
+    }
+
+    .exp-mini-card p,
+    .exp-skill p,
+    .exp-evidence-heading p,
+    .exp-mentor p:not(.exp-small-label),
+    .exp-heritage p:not(.exp-small-label) {
+        font-size: 18px;
+    }
+
+    .exp-evidence-card h4 {
+        font-size: 22px;
+    }
+
+    .exp-evidence-card p,
+    .exp-gallery-content p:last-child {
+        font-size: 17px;
+    }
+
+    .platform-item p {
+        font-size: 16px;
+    }
+
+    .exp-card-number {
+        font-size: 13px;
+    }
+
+    .experience-page .tags span {
+        font-size: 15px;
+    }
+
+}
+
+
+/* ========================================
+   TABLET / SMALL DESKTOP
+======================================== */
+
+@media (max-width: 1100px) {
+
+    .exp-hero {
+        gap: 35px;
+    }
+
+    .exp-feature {
+        gap: 25px;
+    }
+
+    .exp-contribution-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .exp-mini-card {
+        min-height: 250px;
+    }
+
+    .exp-navigation a {
+        padding: 20px 15px;
+    }
+
+}
+
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (max-width: 900px) {
+
+    .exp-hero {
+        grid-template-columns: minmax(0, 1fr);
+        padding-block: 55px;
+    }
+
+    .exp-hero h1 {
+        font-size: clamp(50px, 8vw, 80px);
+    }
+
+    .exp-feature {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .exp-navigation {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .exp-navigation a:nth-child(2) {
+        border-right: 0;
+    }
+
+    .exp-navigation a:nth-child(-n+2) {
+        border-bottom: 1px solid var(--border);
+    }
+
+    .exp-evidence-grid,
+    .exp-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .exp-skills-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .exp-next-panel {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 30px;
+    }
+
+}
+
+
+/* ========================================
+   MOBILE
+======================================== */
+
+@media (max-width: 600px) {
+
+    .exp-hero {
+        padding-block: 40px;
+        gap: 30px;
+    }
+
+    .exp-hero h1 {
+        font-size: clamp(40px, 10vw, 60px);
+        margin-bottom: 20px;
+    }
+
+    .exp-hero h1 br {
+        display: none;
+    }
+
+    .exp-lead {
+        font-size: 21px;
+    }
+
+    .exp-intro {
+        font-size: 16px;
+    }
+
+    .exp-world {
+        padding: 22px;
+    }
+
+    .world-location {
+        grid-template-columns: 38px minmax(0, 1fr) auto;
+        gap: 12px;
+        padding-block: 20px;
+    }
+
+    .world-flag {
+        font-size: 27px;
+    }
+
+    .world-location h3 {
+        font-size: 18px;
+    }
+
+    .world-location p {
+        font-size: 12px;
+    }
+
+    .exp-navigation a {
+        font-size: 12px;
+        gap: 8px;
+        padding: 15px 10px;
+    }
+
+    .exp-navigation a span:first-child {
+        font-size: 10px;
+    }
+
+    .exp-navigation a span:last-child {
+        font-size: 16px;
+    }
+
+    .exp-section {
+        padding-block: 40px;
+    }
+
+    .exp-section h2 {
+        font-size: 34px;
+    }
+
+    .exp-section-description {
+        margin-bottom: 25px;
+    }
+
+    .exp-feature {
+        padding: 22px;
+        gap: 25px;
+    }
+
+    .exp-feature-main>h3 {
+        font-size: 38px;
+    }
+
+    .exp-role {
+        font-size: 20px;
+    }
+
+    .exp-brand {
+        width: 65px;
+        height: 65px;
+        margin-bottom: 22px;
+    }
+
+    .wordpress-brand span {
+        font-size: 42px;
+    }
+
+    .country-brand {
+        font-size: 35px;
+    }
+
+    .exp-mentor,
+    .exp-platforms,
+    .exp-heritage {
+        padding: 22px;
+    }
+
+    .exp-contribution-grid,
+    .exp-evidence-grid,
+    .exp-gallery,
+    .exp-skills-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .exp-mini-card {
+        min-height: 0;
+        padding: 24px;
+    }
+
+    .exp-symbol {
+        margin-block: 20px;
+    }
+
+    .exp-evidence {
+        margin-top: 35px;
+    }
+
+    .exp-evidence-card {
+        padding: 24px;
+    }
+
+    .platform-item {
+        grid-template-columns: 48px minmax(0, 1fr);
+        gap: 12px;
+    }
+
+    .platform-logo {
+        width: 48px;
+        height: 48px;
+        font-size: 17px;
+        border-radius: 12px;
+    }
+
+    .platform-item h4 {
+        font-size: 17px;
+    }
+
+    .exp-heritage>strong {
+        font-size: 110px;
+    }
+
+    .exp-next-panel {
+        padding: 30px 24px;
+    }
+
+    .exp-next-panel h2 {
+        font-size: 32px;
+    }
+
+    .exp-next-panel h2 br {
+        display: none;
+    }
+
+}
+
+
+/* ========================================
+   SMALL MOBILE
+======================================== */
+
+@media (max-width: 375px) {
+
+    .exp-hero h1 {
+        font-size: 38px;
+    }
+
+    .exp-section h2 {
+        font-size: 29px;
+    }
+
+    .exp-feature {
+        padding: 18px;
+    }
+
+    .exp-mentor,
+    .exp-platforms,
+    .exp-heritage {
+        padding: 18px;
+    }
+
+    .exp-navigation a {
+        font-size: 11px;
+    }
+
+    .exp-navigation a span:first-child {
+        display: none;
+    }
+
+}
+
+
+/* ========================================
+   ACCESSIBILITY
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .exp-mini-card,
+    .exp-navigation a,
+    .exp-next-links a {
+        transition: none;
+    }
+
+    .exp-mini-card:hover {
+        transform: none;
+    }
+
+}

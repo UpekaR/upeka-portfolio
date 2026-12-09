@@ -1,0 +1,650 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+		<title>JavaScript Demonstration | Upeka Rathnayaka</title>
+
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+
+		<link
+			href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+			rel="stylesheet"
+		/>
+
+		<link rel="stylesheet" href="../css/style.css" />
+		<link rel="stylesheet" href="../css/exercise-demo.css" />
+
+		<script src="../js/script.js" defer></script>
+		<script src="../js/javascript-demo.js" defer></script>
+	</head>
+
+	<body>
+		<!-- NAVIGATION -->
+
+		<header class="header">
+			<nav class="demo-nav container">
+				<a href="../index.html" class="logo"> upeka<span>.</span> </a>
+
+				<div class="demo-nav-links">
+					<a href="../index.html">Home</a>
+
+					<a href="exercises.html">Exercises</a>
+
+					<button
+						id="themeToggle"
+						class="icon-btn"
+						aria-label="Switch colour theme"
+					>
+						☾
+					</button>
+				</div>
+			</nav>
+		</header>
+
+		<main class="demo-page container">
+			<!-- BREADCRUMB -->
+
+			<div class="demo-breadcrumb">
+				<a href="../index.html">Home</a>
+
+				<span>/</span>
+
+				<a href="exercises.html">Coding Exercises</a>
+
+				<span>/</span>
+
+				<span>JavaScript</span>
+			</div>
+
+			<!-- HERO -->
+
+			<section class="demo-hero">
+				<p class="eyebrow">
+					<span class="status-dot"></span>
+					WEB TECHNOLOGIES / JS-01
+				</p>
+
+				<h1>JavaScript Concepts<br />Made Simple<span>.</span></h1>
+
+				<p class="demo-intro">
+					Exploring fundamental JavaScript concepts through simple explanations,
+					real-life examples and interactive programming demonstrations. Because
+					learning to code doesn't have to be boring.
+				</p>
+
+				<div class="tags">
+					<span>JavaScript</span>
+					<span>Control Flow</span>
+					<span>Loops</span>
+					<span>Conditional Statements</span>
+					<span>Coursework</span>
+				</div>
+			</section>
+
+			<!-- QUICK NAVIGATION -->
+
+			<nav class="js-concept-nav" aria-label="JavaScript concepts">
+				<a href="#if-else">01 / If Else</a>
+
+				<a href="#for-loop">02 / For Loop</a>
+
+				<a href="#while-loop">03 / While Loop</a>
+
+				<a href="#do-while">04 / Do While</a>
+
+				<a href="#break">05 / Break</a>
+
+				<a href="#continue">06 / Continue</a>
+			</nav>
+
+			<div class="js-concepts">
+				<!-- 01 / IF ELSE -->
+
+				<article class="demo-panel js-concept" id="if-else">
+					<div class="demo-panel-heading">
+						<p class="eyebrow">01 / CONDITIONAL STATEMENTS</p>
+
+						<h2>If Else Statement</h2>
+
+						<p>Making decisions through conditions.</p>
+					</div>
+
+					<div class="js-demo-grid">
+						<div class="js-explanation">
+							<p>
+								The <strong>if else</strong> statement is used when a program
+								needs to make a decision.
+							</p>
+
+							<div class="js-real-life">
+								<p class="js-small-label">REAL-LIFE EXAMPLE</p>
+
+								<p>
+									☕ If there is coffee → continue studying.
+									<br />
+									Else → emotional damage.
+								</p>
+							</div>
+
+							<p>
+								If the condition is true, one block of code runs. Otherwise
+								another block runs.
+							</p>
+
+							<div class="js-controls">
+								<label class="demo-option">
+									<input type="checkbox" id="coffeeAvailable" checked />
+
+									<span>Coffee available</span>
+								</label>
+
+								<button type="button" class="btn btn-primary" data-run="ifElse">
+									▶ Run example
+								</button>
+							</div>
+
+							<div class="js-output">
+								<p class="js-small-label">OUTPUT</p>
+
+								<pre id="ifElseResult" aria-live="polite">
+Run the example...</pre
+								>
+							</div>
+						</div>
+
+						<figure class="js-screenshot">
+							<a href="IfElse.jpg" target="_blank" rel="noopener noreferrer">
+								<img
+									src="IfElse.jpg"
+									alt="Original If Else coursework example"
+									loading="lazy"
+								/>
+							</a>
+
+							<figcaption>
+								Original coursework example · Click to enlarge
+							</figcaption>
+						</figure>
+					</div>
+				</article>
+
+				<!-- 02 / FOR LOOP -->
+
+				<article class="demo-panel js-concept" id="for-loop">
+					<div class="demo-panel-heading">
+						<p class="eyebrow">02 / ITERATION</p>
+
+						<h2>For Loop</h2>
+
+						<p>Repeating instructions a fixed number of times.</p>
+					</div>
+
+					<div class="js-demo-grid">
+						<div class="js-explanation">
+							<p>
+								A <strong>for loop</strong> is used when something needs to
+								repeat a fixed number of times.
+							</p>
+
+							<div class="js-real-life">
+								<p class="js-small-label">REAL-LIFE EXAMPLE</p>
+
+								<p>
+									📚 Reading the same lecture slides again and again before
+									understanding anything.
+								</p>
+							</div>
+
+							<p>The loop continues until the condition becomes false.</p>
+
+							<div class="js-controls">
+								<div class="demo-field">
+									<label for="revisionRounds">
+										Number of revision rounds
+									</label>
+
+									<input
+										type="number"
+										id="revisionRounds"
+										min="1"
+										max="10"
+										value="5"
+									/>
+								</div>
+
+								<button
+									type="button"
+									class="btn btn-primary"
+									data-run="forLoop"
+								>
+									▶ Run example
+								</button>
+							</div>
+
+							<div class="js-output">
+								<p class="js-small-label">OUTPUT</p>
+
+								<pre id="forLoopResult" aria-live="polite">
+Run the example...</pre
+								>
+							</div>
+						</div>
+
+						<figure class="js-screenshot">
+							<a href="ForLoop.jpg" target="_blank" rel="noopener noreferrer">
+								<img
+									src="ForLoop.jpg"
+									alt="Original For Loop coursework example"
+									loading="lazy"
+								/>
+							</a>
+
+							<figcaption>
+								Original coursework example · Click to enlarge
+							</figcaption>
+						</figure>
+					</div>
+				</article>
+
+				<!-- 03 / WHILE LOOP -->
+
+				<article class="demo-panel js-concept" id="while-loop">
+					<div class="demo-panel-heading">
+						<p class="eyebrow">03 / CONDITIONAL ITERATION</p>
+
+						<h2>While Loop</h2>
+
+						<p>Repeating instructions while a condition is true.</p>
+					</div>
+
+					<div class="js-demo-grid">
+						<div class="js-explanation">
+							<p>
+								A <strong>while loop</strong> keeps running while the condition
+								is true.
+							</p>
+
+							<div class="js-real-life">
+								<p class="js-small-label">REAL-LIFE EXAMPLE</p>
+
+								<p>💻 Continue coding while motivation still exists.</p>
+							</div>
+
+							<p>
+								Once the condition becomes false, the loop automatically stops.
+							</p>
+
+							<div class="js-controls">
+								<div class="demo-field">
+									<label for="energyLevel"> Starting energy level </label>
+
+									<input
+										type="number"
+										id="energyLevel"
+										min="0"
+										max="10"
+										value="5"
+									/>
+								</div>
+
+								<button
+									type="button"
+									class="btn btn-primary"
+									data-run="whileLoop"
+								>
+									▶ Run example
+								</button>
+							</div>
+
+							<div class="js-output">
+								<p class="js-small-label">OUTPUT</p>
+
+								<pre id="whileLoopResult" aria-live="polite">
+Run the example...</pre
+								>
+							</div>
+						</div>
+
+						<figure class="js-screenshot">
+							<a href="While.jpg" target="_blank" rel="noopener noreferrer">
+								<img
+									src="While.jpg"
+									alt="Original While Loop coursework example"
+									loading="lazy"
+								/>
+							</a>
+
+							<figcaption>
+								Original coursework example · Click to enlarge
+							</figcaption>
+						</figure>
+					</div>
+				</article>
+
+				<!-- 04 / DO WHILE -->
+
+				<article class="demo-panel js-concept" id="do-while">
+					<div class="demo-panel-heading">
+						<p class="eyebrow">04 / POST-CONDITION LOOP</p>
+
+						<h2>Do While Loop</h2>
+
+						<p>Executing the code before checking the condition.</p>
+					</div>
+
+					<div class="js-demo-grid">
+						<div class="js-explanation">
+							<p>
+								A <strong>do while loop</strong> is similar to a while loop, but
+								it always runs at least once.
+							</p>
+
+							<div class="js-real-life">
+								<p class="js-small-label">REAL-LIFE EXAMPLE</p>
+
+								<p>
+									📝 At least attempt the assignment once before giving up
+									completely.
+								</p>
+							</div>
+
+							<p>The code runs first, then the condition gets checked.</p>
+
+							<div class="js-controls">
+								<div class="demo-field">
+									<label for="maxAttempts"> Maximum assignment attempts </label>
+
+									<input
+										type="number"
+										id="maxAttempts"
+										min="0"
+										max="10"
+										value="3"
+									/>
+
+									<small>
+										Try entering zero. The loop will still execute once.
+									</small>
+								</div>
+
+								<button
+									type="button"
+									class="btn btn-primary"
+									data-run="doWhile"
+								>
+									▶ Run example
+								</button>
+							</div>
+
+							<div class="js-output">
+								<p class="js-small-label">OUTPUT</p>
+
+								<pre id="doWhileResult" aria-live="polite">
+Run the example...</pre
+								>
+							</div>
+						</div>
+
+						<figure class="js-screenshot">
+							<a href="DoWhile.jpg" target="_blank" rel="noopener noreferrer">
+								<img
+									src="DoWhile.jpg"
+									alt="Original Do While coursework example"
+									loading="lazy"
+								/>
+							</a>
+
+							<figcaption>
+								Original coursework example · Click to enlarge
+							</figcaption>
+						</figure>
+					</div>
+				</article>
+
+				<!-- 05 / BREAK -->
+
+				<article class="demo-panel js-concept" id="break">
+					<div class="demo-panel-heading">
+						<p class="eyebrow">05 / LOOP CONTROL</p>
+
+						<h2>Break Statement</h2>
+
+						<p>Stopping a loop immediately.</p>
+					</div>
+
+					<div class="js-demo-grid">
+						<div class="js-explanation">
+							<p>
+								The <strong>break</strong> statement is used to stop a loop
+								immediately.
+							</p>
+
+							<div class="js-real-life">
+								<p class="js-small-label">REAL-LIFE EXAMPLE</p>
+
+								<p>
+									🐛 Closing the laptop after debugging for hours and realizing
+									the missing semicolon caused everything.
+								</p>
+							</div>
+
+							<p>Once break is used, the loop completely ends.</p>
+
+							<div class="js-controls">
+								<div class="demo-field">
+									<label for="breakAt"> Stop the loop at </label>
+
+									<input
+										type="number"
+										id="breakAt"
+										min="1"
+										max="10"
+										value="6"
+									/>
+								</div>
+
+								<button
+									type="button"
+									class="btn btn-primary"
+									data-run="breakLoop"
+								>
+									▶ Run example
+								</button>
+							</div>
+
+							<div class="js-output">
+								<p class="js-small-label">OUTPUT</p>
+
+								<pre id="breakResult" aria-live="polite">
+Run the example...</pre
+								>
+							</div>
+						</div>
+
+						<figure class="js-screenshot">
+							<a href="Break.jpg" target="_blank" rel="noopener noreferrer">
+								<img
+									src="Break.jpg"
+									alt="Original Break Statement coursework example"
+									loading="lazy"
+								/>
+							</a>
+
+							<figcaption>
+								Original coursework example · Click to enlarge
+							</figcaption>
+						</figure>
+					</div>
+				</article>
+
+				<!-- 06 / CONTINUE -->
+
+				<article class="demo-panel js-concept" id="continue">
+					<div class="demo-panel-heading">
+						<p class="eyebrow">06 / LOOP CONTROL</p>
+
+						<h2>Continue Statement</h2>
+
+						<p>Skipping an iteration without ending the loop.</p>
+					</div>
+
+					<div class="js-demo-grid">
+						<div class="js-explanation">
+							<p>
+								The <strong>continue</strong> statement skips the current loop
+								step and moves to the next one.
+							</p>
+
+							<div class="js-real-life">
+								<p class="js-small-label">REAL-LIFE EXAMPLE</p>
+
+								<p>
+									😌 Ignoring unnecessary drama and continuing life normally.
+								</p>
+							</div>
+
+							<p>
+								The loop itself does not stop completely. It only skips one
+								iteration.
+							</p>
+
+							<div class="js-controls">
+								<div class="demo-field">
+									<label for="skipAt"> Skip this number </label>
+
+									<input type="number" id="skipAt" min="1" max="10" value="5" />
+								</div>
+
+								<button
+									type="button"
+									class="btn btn-primary"
+									data-run="continueLoop"
+								>
+									▶ Run example
+								</button>
+							</div>
+
+							<div class="js-output">
+								<p class="js-small-label">OUTPUT</p>
+
+								<pre id="continueResult" aria-live="polite">
+Run the example...</pre
+								>
+							</div>
+						</div>
+
+						<figure class="js-screenshot">
+							<a href="Continue.jpg" target="_blank" rel="noopener noreferrer">
+								<img
+									src="Continue.jpg"
+									alt="Original Continue Statement coursework example"
+									loading="lazy"
+								/>
+							</a>
+
+							<figcaption>
+								Original coursework example · Click to enlarge
+							</figcaption>
+						</figure>
+					</div>
+				</article>
+			</div>
+
+			<!-- CONCEPT SUMMARY -->
+
+			<section class="demo-panel js-summary">
+				<div class="demo-panel-heading">
+					<p class="eyebrow">QUICK REFERENCE</p>
+
+					<h2>Six concepts. One foundation.</h2>
+
+					<p>
+						Understanding control flow is an essential part of learning any
+						programming language.
+					</p>
+				</div>
+
+				<div class="demo-table-wrapper">
+					<table class="demo-table">
+						<thead>
+							<tr>
+								<th>Concept</th>
+								<th>Purpose</th>
+								<th>Key Behaviour</th>
+							</tr>
+						</thead>
+
+						<tbody>
+							<tr>
+								<td>If Else</td>
+								<td>Decision making</td>
+								<td>Executes a selected code block</td>
+							</tr>
+
+							<tr>
+								<td>For</td>
+								<td>Iteration</td>
+								<td>Useful for counted repetition</td>
+							</tr>
+
+							<tr>
+								<td>While</td>
+								<td>Conditional repetition</td>
+								<td>Checks the condition first</td>
+							</tr>
+
+							<tr>
+								<td>Do While</td>
+								<td>Conditional repetition</td>
+								<td>Executes at least once</td>
+							</tr>
+
+							<tr>
+								<td>Break</td>
+								<td>Loop control</td>
+								<td>Terminates the loop</td>
+							</tr>
+
+							<tr>
+								<td>Continue</td>
+								<td>Loop control</td>
+								<td>Skips the current iteration</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+			</section>
+
+			<!-- EXERCISE NAVIGATION -->
+
+			<div class="demo-bottom-nav">
+				<a href="exercises.html" class="btn btn-secondary"> ← All exercises </a>
+
+				<a href="../pages/projects.html" class="btn btn-primary">
+					Explore JavaScript projects →
+				</a>
+			</div>
+		</main>
+
+		<!-- FOOTER -->
+
+		<footer class="footer">
+			<div class="container footer-content">
+				<div>
+					<a href="../index.html" class="logo"> upeka<span>.</span> </a>
+
+					<p>Built with curiosity, coffee and code.</p>
+				</div>
+
+				<p>
+					© <span id="currentYear">2026</span>
+					Upeka Rathnayaka.
+				</p>
+
+				<a href="#" class="text-link">Back to top ↑</a>
+			</div>
+		</footer>
+	</body>
+</html>

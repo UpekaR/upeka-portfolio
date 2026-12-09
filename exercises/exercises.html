@@ -1,0 +1,584 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+		<meta
+			name="description"
+			content="Upeka Rathnayaka's coding exercises, practical programming coursework and technical experiments."
+		/>
+
+		<title>Coding Exercises | Upeka Rathnayaka</title>
+
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+		<link
+			href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+			rel="stylesheet"
+		/>
+
+		<link rel="stylesheet" href="../css/style.css" />
+		<link rel="stylesheet" href="../css/exercises.css" />
+
+		<script src="../js/script.js" defer></script>
+		<script src="../js/exercises.js" defer></script>
+	</head>
+
+	<body>
+		<!-- NAVIGATION -->
+
+		<header class="header">
+			<nav class="nav container">
+				<a href="../index.html" class="logo">upeka<span>.</span></a>
+
+				<ul class="nav-links" id="navLinks">
+					<li><a href="../pages/about.html">About</a></li>
+
+					<li><a href="../pages/experience.html">Experience</a></li>
+
+					<li class="nav-dropdown">
+						<details>
+							<summary>Portfolio</summary>
+
+							<ul class="dropdown-menu">
+								<li>
+									<a href="../pages/projects.html">
+										<strong>Software Engineering</strong>
+										<span>Applications & programming</span>
+									</a>
+								</li>
+
+								<li>
+									<a href="../pages/cybersecurity.html">
+										<strong>Cybersecurity & AI</strong>
+										<span>Security & intelligent systems</span>
+									</a>
+								</li>
+
+								<li>
+									<a href="../pages/research.html">
+										<strong>Research & Thesis</strong>
+										<span>Academic research & innovation</span>
+									</a>
+								</li>
+
+								<li>
+									<a href="../pages/opensource.html">
+										<strong>Open Source</strong>
+										<span>WordPress & contributions</span>
+									</a>
+								</li>
+							</ul>
+						</details>
+					</li>
+
+					<li><a href="../pages/learning.html">Learning</a></li>
+
+					<li class="nav-dropdown">
+						<details>
+							<summary>Academic</summary>
+
+							<ul class="dropdown-menu">
+								<li>
+									<a href="../pages/academic.html">
+										<strong>University Coursework</strong>
+										<span>Academic assignments & evidence</span>
+									</a>
+								</li>
+
+								<li>
+									<a href="exercises.html" aria-current="page">
+										<strong>Coding Exercises</strong>
+										<span>Practical programming work</span>
+									</a>
+								</li>
+
+								<li>
+									<a href="../pages/presentations.html">
+										<strong>Presentations & Recordings</strong>
+										<span>Technical presentations & videos</span>
+									</a>
+								</li>
+							</ul>
+						</details>
+					</li>
+
+					<li><a href="../pages/blog.html">Journal</a></li>
+
+					<li><a href="../pages/contact.html">Contact</a></li>
+				</ul>
+
+				<div class="nav-actions">
+					<button
+						id="themeToggle"
+						class="icon-btn"
+						aria-label="Switch colour theme"
+					>
+						☾
+					</button>
+
+					<button
+						id="menuBtn"
+						class="icon-btn menu-btn"
+						aria-label="Toggle navigation"
+						aria-controls="navLinks"
+						aria-expanded="false"
+					>
+						☰
+					</button>
+				</div>
+			</nav>
+		</header>
+
+		<main class="ex-library">
+			<!-- HERO -->
+
+			<section class="ex-hero container">
+				<div>
+					<p class="eyebrow">
+						<span class="status-dot"></span>
+						CODING EXERCISES
+					</p>
+
+					<h1>
+						Learning<br />
+						by doing<span>.</span>
+					</h1>
+
+					<p class="ex-intro">
+						A collection of practical programming exercises, university
+						coursework, coding challenges and technical experiments developed
+						throughout my software engineering journey.
+					</p>
+
+					<div class="actions">
+						<a href="#exercise-library" class="btn btn-primary">
+							Explore exercises ↓
+						</a>
+
+						<a href="../pages/academic.html" class="btn btn-secondary">
+							Academic archive
+						</a>
+					</div>
+				</div>
+
+				<aside class="ex-terminal">
+					<div class="ex-terminal-bar">
+						<div class="ex-terminal-dots">
+							<span></span>
+							<span></span>
+							<span></span>
+						</div>
+
+						<span>learning.cpp</span>
+					</div>
+
+					<div class="ex-terminal-content">
+						<pre><code><span class="ex-comment">// The learning process</span>
+
+<span class="ex-keyword">while</span> (curious) {
+    learn();
+    practice();
+    makeMistakes();
+    debug();
+    improve();
+}
+
+<span class="ex-comment">// Repeat indefinitely.</span></code></pre>
+
+						<div class="ex-terminal-stat">
+							<strong>200+</strong>
+
+							<span>Completed coding exercises</span>
+						</div>
+
+						<p class="ex-terminal-note">Consistency over perfection.</p>
+					</div>
+				</aside>
+			</section>
+
+			<!-- LEARNING AREAS -->
+
+			<section class="section container">
+				<p class="eyebrow">01 / PROGRAMMING DISCIPLINES</p>
+
+				<h2>One exercise at a time.</h2>
+
+				<p class="section-description">
+					Building technical foundations through practical implementation across
+					different programming languages and software engineering concepts.
+				</p>
+
+				<div class="ex-category-grid">
+					<article class="ex-category-card">
+						<span class="ex-symbol ex-html">HTML</span>
+
+						<h3>HTML & CSS</h3>
+
+						<p>
+							Semantic markup, forms, tables, multimedia and responsive layouts.
+						</p>
+
+						<a
+							href="#exercise-library"
+							class="text-link"
+							data-ex-category="html"
+						>
+							Explore exercises →
+						</a>
+					</article>
+
+					<article class="ex-category-card">
+						<span class="ex-symbol ex-js">JS</span>
+
+						<h3>JavaScript</h3>
+
+						<p>
+							Control flow, functions, objects, events and interactive
+							applications.
+						</p>
+
+						<a
+							href="#exercise-library"
+							class="text-link"
+							data-ex-category="javascript"
+						>
+							Explore exercises →
+						</a>
+					</article>
+
+					<article class="ex-category-card">
+						<span class="ex-symbol ex-cpp">C++</span>
+
+						<h3>C++ Programming</h3>
+
+						<p>
+							Programming fundamentals, pointers, functions and practical
+							problem-solving.
+						</p>
+
+						<a
+							href="#exercise-library"
+							class="text-link"
+							data-ex-category="cpp"
+						>
+							Explore exercises →
+						</a>
+					</article>
+
+					<article class="ex-category-card">
+						<span class="ex-symbol ex-python">PY</span>
+
+						<h3>Python</h3>
+
+						<p>
+							Programming fundamentals, data handling and software development
+							concepts.
+						</p>
+
+						<a
+							href="#exercise-library"
+							class="text-link"
+							data-ex-category="python"
+						>
+							Explore collection →
+						</a>
+					</article>
+
+					<article class="ex-category-card">
+						<span class="ex-symbol ex-oop">OOP</span>
+
+						<h3>Object-Oriented Programming</h3>
+
+						<p>Classes, objects, inheritance, abstraction and encapsulation.</p>
+
+						<a
+							href="#exercise-library"
+							class="text-link"
+							data-ex-category="oop"
+						>
+							Explore collection →
+						</a>
+					</article>
+
+					<article class="ex-category-card">
+						<span class="ex-symbol ex-dsa">DSA</span>
+
+						<h3>Algorithms & Data Structures</h3>
+
+						<p>
+							Recursion, linked lists, hash maps, trees and computational
+							problem-solving.
+						</p>
+
+						<a
+							href="#exercise-library"
+							class="text-link"
+							data-ex-category="dsa"
+						>
+							Explore exercises →
+						</a>
+					</article>
+				</div>
+			</section>
+
+			<!-- EXERCISE LIBRARY -->
+
+			<section class="section container" id="exercise-library">
+				<p class="eyebrow">02 / EXERCISE LIBRARY</p>
+
+				<h2>Explore the code.</h2>
+
+				<p class="section-description">
+					Browse individual coursework demonstrations and collections of
+					practical programming work. Additional exercises will be added to this
+					archive.
+				</p>
+
+				<div class="ex-toolbar">
+					<div class="ex-search">
+						<label for="exerciseSearch"> Search exercises </label>
+
+						<input
+							type="search"
+							id="exerciseSearch"
+							placeholder="Search HTML, loops, C++, forms..."
+						/>
+					</div>
+
+					<p id="exerciseCount" class="ex-result-count" aria-live="polite"></p>
+				</div>
+
+				<div class="ex-filters" aria-label="Exercise categories">
+					<button
+						type="button"
+						class="ex-filter active"
+						data-filter="all"
+						aria-pressed="true"
+					>
+						All
+					</button>
+
+					<button
+						type="button"
+						class="ex-filter"
+						data-filter="html"
+						aria-pressed="false"
+					>
+						HTML & CSS
+					</button>
+
+					<button
+						type="button"
+						class="ex-filter"
+						data-filter="javascript"
+						aria-pressed="false"
+					>
+						JavaScript
+					</button>
+				</div>
+				<div id="exerciseGrid" class="ex-grid"></div>
+
+				<div id="exerciseEmpty" class="ex-empty" hidden>
+					<h3>No matching exercises.</h3>
+
+					<p>Try another keyword or choose a different category.</p>
+
+					<button type="button" id="resetExercises" class="btn btn-secondary">
+						Reset filters
+					</button>
+				</div>
+
+				<noscript>
+					<p>Enable JavaScript to use search and filtering.</p>
+
+					<ul>
+						<li><a href="multimedia.html">Multimedia</a></li>
+						<li><a href="lists.html">HTML Lists</a></li>
+						<li><a href="tables.html">HTML Tables</a></li>
+						<li><a href="form.html">HTML Forms</a></li>
+						<li><a href="frames.html">Frames</a></li>
+						<li><a href="mcq.html">Multiple-choice questions</a></li>
+						<li><a href="js.html">JavaScript</a></li>
+					</ul>
+				</noscript>
+			</section>
+
+			<!-- PRACTICAL PROGRAMMING COLLECTIONS -->
+
+			<section class="section container">
+				<p class="eyebrow">03 / EXTENDED COLLECTIONS</p>
+
+				<h2>Beyond individual exercises.</h2>
+
+				<p class="section-description">
+					Larger collections of programming practice, structured coursework and
+					project-based learning.
+				</p>
+
+				<div class="ex-repository-grid">
+					<article class="ex-repository-card">
+						<p class="ex-label">MICROSOFT C++</p>
+
+						<strong class="ex-big-number">24</strong>
+
+						<h3>Practical programming labs</h3>
+
+						<p>
+							C++ exercises covering programming fundamentals, functions,
+							pointers, object-oriented concepts and testing.
+						</p>
+
+						<div class="tags">
+							<span>C++</span>
+							<span>OOP</span>
+							<span>Laboratory Work</span>
+						</div>
+
+						<a
+							href="https://github.com/UpekaR/microsoft-cpp-programming"
+							target="_blank"
+							rel="noopener noreferrer"
+							class="text-link"
+						>
+							View GitHub repository ↗
+						</a>
+					</article>
+
+					<article class="ex-repository-card">
+						<p class="ex-label">THE ODIN PROJECT</p>
+
+						<strong class="ex-big-number">20</strong>
+
+						<h3>Project-based learning</h3>
+
+						<p>
+							Practical applications, JavaScript programming, algorithms, data
+							structures and software testing.
+						</p>
+
+						<div class="tags">
+							<span>JavaScript</span>
+							<span>Algorithms</span>
+							<span>Web Development</span>
+						</div>
+
+						<a
+							href="https://github.com/UpekaR/the-odin-project"
+							target="_blank"
+							rel="noopener noreferrer"
+							class="text-link"
+						>
+							View GitHub repository ↗
+						</a>
+					</article>
+
+					<article class="ex-repository-card">
+						<p class="ex-label">SOFTWARE TESTING</p>
+
+						<strong class="ex-big-number">334</strong>
+
+						<h3>Automated test cases written</h3>
+
+						<p>
+							Exploring software reliability, edge cases, expected behaviour and
+							test-driven development.
+						</p>
+
+						<div class="tags">
+							<span>Jest</span>
+							<span>Unit Testing</span>
+							<span>TDD</span>
+						</div>
+
+						<a href="../pages/projects.html" class="text-link">
+							Explore tested projects →
+						</a>
+					</article>
+				</div>
+			</section>
+
+			<!-- LEARNING APPROACH -->
+
+			<section class="section container">
+				<p class="eyebrow">04 / MY APPROACH</p>
+
+				<h2>How I practise.</h2>
+
+				<div class="ex-process">
+					<article>
+						<span>01</span>
+						<h3>Understand</h3>
+						<p>Break down the problem and identify the requirements.</p>
+					</article>
+
+					<article>
+						<span>02</span>
+						<h3>Implement</h3>
+						<p>Translate the solution into working source code.</p>
+					</article>
+
+					<article>
+						<span>03</span>
+						<h3>Debug & Test</h3>
+						<p>Identify errors and evaluate different inputs.</p>
+					</article>
+
+					<article>
+						<span>04</span>
+						<h3>Improve</h3>
+						<p>Refine the solution and explore better approaches.</p>
+					</article>
+				</div>
+			</section>
+
+			<!-- CLOSING -->
+
+			<section class="section container">
+				<div class="ex-closing">
+					<div>
+						<p class="eyebrow">FROM PRACTICE TO PROJECTS</p>
+
+						<h2>Small steps. Real progress.</h2>
+
+						<p>
+							Every exercise is another opportunity to understand a concept,
+							solve a problem and become a better developer.
+						</p>
+					</div>
+
+					<div class="actions">
+						<a href="../pages/projects.html" class="btn btn-primary">
+							Explore projects →
+						</a>
+
+						<a href="../pages/learning.html" class="btn btn-secondary">
+							Learning & certifications
+						</a>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<!-- FOOTER -->
+
+		<footer class="footer">
+			<div class="container footer-content">
+				<div>
+					<a href="../index.html" class="logo"> upeka<span>.</span> </a>
+
+					<p>Built with curiosity, coffee and code.</p>
+				</div>
+
+				<p>
+					© <span id="currentYear">2026</span>
+					Upeka Rathnayaka.
+				</p>
+
+				<a href="#" class="text-link">Back to top ↑</a>
+			</div>
+		</footer>
+	</body>
+</html>

@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+		<title>Tables Demonstration | Upeka Rathnayaka</title>
+
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+
+		<link
+			href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+			rel="stylesheet"
+		/>
+
+		<link rel="stylesheet" href="../css/style.css" />
+		<link rel="stylesheet" href="../css/exercise-demo.css" />
+
+		<script src="../js/script.js" defer></script>
+	</head>
+
+	<body>
+		<!-- NAVIGATION -->
+
+		<header class="header">
+			<nav class="demo-nav container">
+				<a href="../index.html" class="logo"> upeka<span>.</span> </a>
+
+				<div class="demo-nav-links">
+					<a href="../index.html">Home</a>
+
+					<a href="exercises.html">Exercises</a>
+
+					<button
+						id="themeToggle"
+						class="icon-btn"
+						aria-label="Switch colour theme"
+					>
+						☾
+					</button>
+				</div>
+			</nav>
+		</header>
+
+		<main class="demo-page container">
+			<!-- BREADCRUMB -->
+
+			<div class="demo-breadcrumb">
+				<a href="../index.html">Home</a>
+
+				<span>/</span>
+
+				<a href="exercises.html">Coding Exercises</a>
+
+				<span>/</span>
+
+				<span>Tables</span>
+			</div>
+
+			<!-- HERO -->
+
+			<section class="demo-hero">
+				<p class="eyebrow">
+					<span class="status-dot"></span>
+					WEB TECHNOLOGIES / HTML-03
+				</p>
+
+				<h1>Tables Demonstration<span>.</span></h1>
+
+				<p class="demo-intro">
+					This page demonstrates HTML tables and how structured information can
+					be organised using rows, columns and table headers.
+				</p>
+
+				<div class="tags">
+					<span>HTML</span>
+					<span>CSS</span>
+					<span>Tables</span>
+					<span>Structured Data</span>
+					<span>Coursework</span>
+				</div>
+			</section>
+
+			<!-- TABLE DEMONSTRATION -->
+
+			<section class="demo-panel">
+				<div class="demo-panel-heading">
+					<p class="eyebrow">01 / STRUCTURED INFORMATION</p>
+
+					<h2 id="survival-title">My Digital Survival System</h2>
+
+					<p>
+						This table shows some areas I currently focus on as a Computer
+						Science student and researcher.
+					</p>
+				</div>
+
+				<div
+					class="survival-table-wrapper"
+					role="region"
+					aria-labelledby="survival-title"
+					tabindex="0"
+				>
+					<table class="survival-table" aria-labelledby="survival-title">
+						<thead>
+							<tr>
+								<th scope="col">Area</th>
+
+								<th scope="col">Main Goal</th>
+
+								<th scope="col">Tools / Technologies</th>
+
+								<th scope="col">Current Status</th>
+							</tr>
+						</thead>
+
+						<tbody>
+							<!-- CYBERSECURITY -->
+
+							<tr>
+								<th scope="row">Cybersecurity</th>
+
+								<td>Build intelligent threat detection systems</td>
+
+								<td>Python, SIEM, Machine Learning</td>
+
+								<td>
+									<span class="table-status status-progress">
+										Research in Progress
+									</span>
+								</td>
+							</tr>
+
+							<!-- WEB DEVELOPMENT -->
+
+							<tr>
+								<th scope="row">Web Development</th>
+
+								<td>Create responsive modern websites</td>
+
+								<td>HTML, CSS, JavaScript</td>
+
+								<td>
+									<span class="table-status status-active">
+										Actively Practicing
+									</span>
+								</td>
+							</tr>
+
+							<!-- OPEN SOURCE -->
+
+							<tr>
+								<th scope="row">Open Source</th>
+
+								<td>Contribute to WordPress community projects</td>
+
+								<td>WordPress, GitHub</td>
+
+								<td>
+									<span class="table-status status-active"> Ongoing </span>
+								</td>
+							</tr>
+
+							<!-- RESEARCH -->
+
+							<tr>
+								<th scope="row">Research</th>
+
+								<td>Publish technical and academic work</td>
+
+								<td>Academic Writing, Data Analysis</td>
+
+								<td>
+									<span class="table-status status-research">
+										Conference Participation
+									</span>
+								</td>
+							</tr>
+
+							<!-- PERSONAL GROWTH -->
+
+							<tr>
+								<th scope="row">Personal Growth</th>
+
+								<td>Balance study, work, and long-term goals</td>
+
+								<td>Discipline, Time Management</td>
+
+								<td>
+									<span class="table-status status-loading">
+										Still Loading...
+									</span>
+								</td>
+							</tr>
+						</tbody>
+					</table>
+				</div>
+
+				<p class="table-demo-note">
+					An HTML table demonstration using table headers, rows, cells and CSS
+					styling.
+				</p>
+			</section>
+
+			<!-- EXERCISE NAVIGATION -->
+
+			<div class="demo-bottom-nav">
+				<a href="lists.html" class="btn btn-secondary"> ← Previous: Lists </a>
+
+				<a href="exercises.html" class="btn btn-secondary"> All exercises </a>
+
+				<a href="form.html" class="btn btn-primary">
+					Next: Forms Demonstration →
+				</a>
+			</div>
+		</main>
+
+		<!-- FOOTER -->
+
+		<footer class="footer">
+			<div class="container footer-content">
+				<div>
+					<a href="../index.html" class="logo"> upeka<span>.</span> </a>
+
+					<p>Built with curiosity, coffee and code.</p>
+				</div>
+
+				<p>
+					© <span id="currentYear">2026</span>
+					Upeka Rathnayaka.
+				</p>
+
+				<a href="#" class="text-link">Back to top ↑</a>
+			</div>
+		</footer>
+	</body>
+</html>
