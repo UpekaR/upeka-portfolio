@@ -2,6 +2,10 @@
 
 > Curious by nature. A builder by choice.
 
+## Live Portfolio
+
+🌐 **[Explore my Technical Portfolio](https://upekar.github.io/upeka-portfolio/)**
+
 A responsive technical portfolio documenting my journey through software engineering, cybersecurity, artificial intelligence, academic research and open-source development.
 
 Built from scratch using HTML, CSS and JavaScript, with a dynamic WordPress REST API integration.
