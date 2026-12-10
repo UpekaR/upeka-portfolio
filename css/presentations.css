@@ -138,7 +138,7 @@
 
 .presentation-collections {
     display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 18px;
     margin-top: 40px;
 }
@@ -1148,3 +1148,7 @@ a.presentation-action:hover {
     }
 
 }
+.cover-cybersecurity { background: #243e45; }
+.cover-future { background: #55545b; }
+.presentation-status.pending { color: var(--muted); }
+.presentation-card-body h3 { overflow-wrap: anywhere; }
