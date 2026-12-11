@@ -779,3 +779,18 @@
 
 /* Balanced portrait on larger screens */
 @media (min-width: 901px) { .about-page .about-portrait { max-width: 380px; } }
+
+
+/* Refined profile portrait */
+.about-page .about-portrait { max-width: 300px; }
+.about-page .about-portrait img {
+    
+    filter: grayscale(100%);
+    transition: filter 0.4s ease;
+}
+@media (hover: hover) {
+    .about-page .about-portrait img:hover { filter: grayscale(0%); }
+}
+@media (prefers-reduced-motion: reduce) {
+    .about-page .about-portrait img { transition: none; }
+}

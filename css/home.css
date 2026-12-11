@@ -827,3 +827,17 @@
 }
 
 @media (min-width: 1200px) { .profile-photo { width: min(100%, 380px); } }
+
+
+/* Refined profile portrait */
+.profile-photo {
+    width: min(100%, 280px);
+    filter: grayscale(100%);
+    transition: filter 0.4s ease;
+}
+@media (hover: hover) {
+    .profile-photo:hover { filter: grayscale(0%); }
+}
+@media (prefers-reduced-motion: reduce) {
+    .profile-photo { transition: none; }
+}

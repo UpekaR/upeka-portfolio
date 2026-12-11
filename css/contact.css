@@ -375,3 +375,16 @@
         transform: none;
     }
 }
+
+/* Refined profile portrait */
+.contact-avatar {
+    
+    filter: grayscale(100%);
+    transition: filter 0.4s ease;
+}
+@media (hover: hover) {
+    .contact-avatar:hover { filter: grayscale(0%); }
+}
+@media (prefers-reduced-motion: reduce) {
+    .contact-avatar { transition: none; }
+}
