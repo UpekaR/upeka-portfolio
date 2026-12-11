@@ -44,7 +44,7 @@ const presentations = [
     "coverTitle": "AI in Customer Service",
     "description": "Applications of AI in customer support.",
     "year": 2026,
-    "pdf": "",
+    "pdf": "../assets/presentations/ibm/04-ai-customer-service.pdf",
     "video": "",
     "thumbnail": ""
   },
@@ -140,7 +140,7 @@ const presentations = [
     "coverTitle": "Final Reflection",
     "description": "Reflection on the IBM AI learning journey.",
     "year": 2026,
-    "pdf": "",
+    "pdf": "../assets/presentations/ibm/12-final-reflection.pdf",
     "video": "",
     "thumbnail": ""
   },
