@@ -15,16 +15,16 @@
     display: grid;
     grid-template-columns: 1.15fr 1fr;
     align-items: center;
-    gap: clamp(35px, 6vw, 100px);
-    padding-block: clamp(65px, 8vw, 130px);
+    gap: clamp(28px, 4.8vw, 80px);
+    padding-block: clamp(52px, 6.4vw, 104px);
 }
 
 .learning-hero h1 {
-    font-size: clamp(44px, 5.2vw, 90px);
+    font-size: clamp(33px, 3.85vw, 67px);
     font-weight: 800;
     line-height: 1.08;
     letter-spacing: -0.055em;
-    margin-bottom: 26px;
+    margin-bottom: 20.8px;
 }
 
 .learning-hero h1 span {
@@ -34,7 +34,7 @@
 .learning-intro {
     max-width: 720px;
     color: var(--muted);
-    font-size: clamp(17px, 1.4vw, 22px);
+    font-size: clamp(16px, 1.19vw, 19px);
     line-height: 1.8;
 }
 
@@ -46,7 +46,7 @@
 .learning-dark {
     background: #242b3a;
     color: #f7f8fb;
-    padding: clamp(28px, 4vw, 55px);
+    padding: clamp(22.4px, 3.2vw, 44px);
     border-radius: 30px;
 }
 
@@ -61,7 +61,7 @@
 
 .learning-dark h2 {
     color: #f7f8fb;
-    font-size: clamp(25px, 2.8vw, 43px);
+    font-size: clamp(20px, 2.24vw, 34px);
     font-weight: 700;
     line-height: 1.2;
     letter-spacing: -1.5px;
@@ -70,8 +70,8 @@
 .learning-stats {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 35px 24px;
-    margin-top: 40px;
+    gap: 28px 19.2px;
+    margin-top: 32px;
 }
 
 .learning-stats>div {
@@ -82,7 +82,7 @@
 
 .learning-stats strong {
     color: #ffffff;
-    font-size: clamp(34px, 4vw, 62px);
+    font-size: clamp(27px, 3.20vw, 50px);
     font-weight: 800;
     line-height: 1;
     letter-spacing: -2px;
@@ -95,7 +95,7 @@
 }
 
 .learning-dark-footer {
-    margin-top: 35px;
+    margin-top: 28px;
     padding-top: 22px;
     border-top: 1px solid #495162;
     color: #b7c3d8;
@@ -164,22 +164,22 @@ body.dark .learning-status.ongoing {
 
 .programme-list {
     display: grid;
-    gap: 28px;
-    margin-top: 45px;
+    gap: 22.4px;
+    margin-top: 36px;
 }
 
 .programme-card {
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: 26px;
-    padding: clamp(24px, 3.5vw, 48px);
+    padding: clamp(19.2px, 2.8vw, 38.4px);
     box-shadow: var(--shadow);
 }
 
 .programme-header {
     display: flex;
     align-items: flex-start;
-    gap: 24px;
+    gap: 19.2px;
 }
 
 .programme-heading {
@@ -189,7 +189,7 @@ body.dark .learning-status.ongoing {
 
 .programme-heading h3 {
     color: var(--text);
-    font-size: clamp(24px, 2.4vw, 36px);
+    font-size: clamp(21px, 2.06vw, 31px);
     font-weight: 700;
     line-height: 1.3;
     letter-spacing: -0.8px;
@@ -198,7 +198,7 @@ body.dark .learning-status.ongoing {
 
 .programme-description {
     max-width: 1000px;
-    margin-top: 25px;
+    margin-top: 20px;
     color: var(--muted);
     line-height: 1.8;
 }
@@ -220,14 +220,14 @@ body.dark .learning-status.ongoing {
     height: 78px;
     flex-shrink: 0;
     border-radius: 20px;
-    font-size: 48px;
+    font-size: 38px;
     font-weight: 700;
 }
 
 .meta-logo {
     background: #edf4ff;
     color: #0866ff;
-    font-size: 65px;
+    font-size: 49px;
     line-height: 1;
 }
 
@@ -269,8 +269,8 @@ body.dark .learning-status.ongoing {
     display: flex;
     align-items: center;
     gap: 22px;
-    margin-top: 32px;
-    padding: 24px;
+    margin-top: 25.6px;
+    padding: 19.2px;
     background: var(--background);
     border: 1px solid var(--border);
     border-radius: 18px;
@@ -297,7 +297,7 @@ body.dark .learning-status.ongoing {
 }
 
 .credential-content h4 {
-    font-size: 19px;
+    font-size: 17px;
     font-weight: 700;
     line-height: 1.4;
     margin-block: 6px;
@@ -336,7 +336,7 @@ body.dark .learning-status.ongoing {
     align-items: center;
     justify-content: space-between;
     gap: 20px;
-    padding: 23px 25px;
+    padding: 23px 20px;
     list-style: none;
     cursor: pointer;
     background: var(--surface);
@@ -394,7 +394,7 @@ body.dark .learning-status.ongoing {
 }
 
 .certificate-list {
-    padding: 5px 25px 20px;
+    padding: 5px 20px 20px;
 }
 
 .certificate-row {
@@ -447,8 +447,8 @@ body.dark .learning-status.ongoing {
 .programme-links {
     display: flex;
     flex-wrap: wrap;
-    gap: 15px 28px;
-    margin-top: 28px;
+    gap: 15px 22.4px;
+    margin-top: 22.4px;
 }
 
 
@@ -460,17 +460,17 @@ body.dark .learning-status.ongoing {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 35px;
+    gap: 28px;
     background: #172d4a;
     color: #ffffff;
     border-radius: 26px;
-    padding: clamp(28px, 4vw, 55px);
-    margin-top: 40px;
+    padding: clamp(22.4px, 3.2vw, 44px);
+    margin-top: 32px;
 }
 
 .ibm-banner h3 {
     color: #ffffff;
-    font-size: clamp(27px, 3vw, 44px);
+    font-size: clamp(22px, 2.40vw, 35px);
     line-height: 1.2;
     letter-spacing: -1.3px;
     margin-bottom: 16px;
@@ -490,7 +490,7 @@ body.dark .learning-status.ongoing {
 
 .ibm-count strong {
     display: block;
-    font-size: clamp(65px, 8vw, 115px);
+    font-size: clamp(52px, 6.40vw, 92px);
     line-height: 1;
     font-weight: 800;
     letter-spacing: -5px;
@@ -504,7 +504,7 @@ body.dark .learning-status.ongoing {
 }
 
 .course-category {
-    margin-top: 45px;
+    margin-top: 36px;
 }
 
 .category-heading {
@@ -529,7 +529,7 @@ body.dark .learning-status.ongoing {
 }
 
 .category-heading h3 {
-    font-size: clamp(20px, 2vw, 28px);
+    font-size: clamp(17px, 1.72vw, 24px);
     font-weight: 700;
     letter-spacing: -0.5px;
     line-height: 1.4;
@@ -546,8 +546,8 @@ body.dark .learning-status.ongoing {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 25px;
-    padding: 25px 30px;
+    gap: 20px;
+    padding: 20px 24px;
     border-bottom: 1px solid var(--border);
     transition: background 0.2s ease;
 }
@@ -561,7 +561,7 @@ body.dark .learning-status.ongoing {
 }
 
 .ibm-course h4 {
-    font-size: clamp(16px, 1.4vw, 20px);
+    font-size: clamp(16px, 1.19vw, 17px);
     font-weight: 600;
     line-height: 1.5;
     margin-top: 6px;
@@ -587,15 +587,15 @@ body.dark .learning-status.ongoing {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 30px;
+    gap: 24px;
     background: var(--soft);
     border-radius: 22px;
-    padding: 30px;
-    margin-top: 35px;
+    padding: 24px;
+    margin-top: 28px;
 }
 
 .learning-note h3 {
-    font-size: 24px;
+    font-size: 21px;
     font-weight: 700;
     margin-bottom: 8px;
 }
@@ -617,8 +617,8 @@ body.dark .learning-status.ongoing {
 .independent-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 24px;
-    margin-top: 40px;
+    gap: 19.2px;
+    margin-top: 32px;
 }
 
 .independent-card {
@@ -629,12 +629,12 @@ body.dark .learning-status.ongoing {
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: 24px;
-    padding: clamp(25px, 3vw, 40px);
+    padding: clamp(20px, 2.4vw, 32px);
     box-shadow: var(--shadow);
 }
 
 .independent-card h3 {
-    font-size: clamp(23px, 2.3vw, 32px);
+    font-size: clamp(20px, 1.98vw, 28px);
     font-weight: 700;
     line-height: 1.3;
     letter-spacing: -0.8px;
@@ -652,7 +652,7 @@ body.dark .learning-status.ongoing {
 .independent-stats {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 24px;
+    gap: 19.2px;
     width: 100%;
     padding-block: 22px;
     border-top: 1px solid var(--border);
@@ -661,7 +661,7 @@ body.dark .learning-status.ongoing {
 
 .independent-stats strong {
     display: block;
-    font-size: 42px;
+    font-size: 34px;
     line-height: 1.1;
     letter-spacing: -2px;
     font-weight: 800;
@@ -677,7 +677,7 @@ body.dark .learning-status.ongoing {
 .independent-links {
     display: flex;
     flex-wrap: wrap;
-    gap: 12px 25px;
+    gap: 12px 20px;
     margin-top: auto;
 }
 
@@ -703,15 +703,15 @@ body.dark .learning-status.ongoing {
 .knowledge-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 24px;
-    margin-top: 40px;
+    gap: 19.2px;
+    margin-top: 32px;
 }
 
 .knowledge-card {
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: 22px;
-    padding: 30px;
+    padding: 24px;
 }
 
 .knowledge-number {
@@ -721,7 +721,7 @@ body.dark .learning-status.ongoing {
 }
 
 .knowledge-card h3 {
-    font-size: 23px;
+    font-size: 20px;
     line-height: 1.3;
     letter-spacing: -0.5px;
     margin-top: 15px;
@@ -739,15 +739,15 @@ body.dark .learning-status.ongoing {
 .learning-related {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 24px;
-    margin-top: 35px;
+    gap: 19.2px;
+    margin-top: 28px;
 }
 
 .learning-related-card {
     display: flex;
     flex-direction: column;
     gap: 15px;
-    padding: 30px;
+    padding: 24px;
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: 22px;
@@ -771,7 +771,7 @@ body.dark .learning-status.ongoing {
 }
 
 .learning-related-card h3 {
-    font-size: 24px;
+    font-size: 21px;
     line-height: 1.3;
     font-weight: 700;
     letter-spacing: -0.5px;
@@ -798,15 +798,15 @@ body.dark .learning-status.ongoing {
 @media (max-width: 1100px) {
 
     .learning-hero {
-        gap: 35px;
+        gap: 28px;
     }
 
     .learning-hero h1 {
-        font-size: clamp(40px, 5vw, 65px);
+        font-size: clamp(32px, 4.00vw, 52px);
     }
 
     .learning-stats {
-        gap: 25px 20px;
+        gap: 20px 20px;
     }
 
     .knowledge-grid,
@@ -825,15 +825,15 @@ body.dark .learning-status.ongoing {
 
     .learning-hero {
         grid-template-columns: 1fr;
-        padding-block: 60px;
+        padding-block: 48px;
     }
 
     .learning-hero h1 {
-        font-size: clamp(45px, 7vw, 75px);
+        font-size: clamp(33px, 5.18vw, 56px);
     }
 
     .learning-dark {
-        padding: 35px;
+        padding: 28px;
     }
 
     .knowledge-grid,
@@ -856,12 +856,12 @@ body.dark .learning-status.ongoing {
 @media (max-width: 600px) {
 
     .learning-hero {
-        padding-block: 45px;
-        gap: 30px;
+        padding-block: 36px;
+        gap: 24px;
     }
 
     .learning-hero h1 {
-        font-size: clamp(38px, 10vw, 55px);
+        font-size: clamp(30px, 8.00vw, 44px);
         letter-spacing: -2px;
         margin-bottom: 20px;
     }
@@ -871,17 +871,17 @@ body.dark .learning-status.ongoing {
     }
 
     .learning-dark {
-        padding: 25px;
+        padding: 20px;
         border-radius: 22px;
     }
 
     .learning-stats {
-        gap: 25px 16px;
-        margin-top: 28px;
+        gap: 20px 16px;
+        margin-top: 22.4px;
     }
 
     .learning-stats strong {
-        font-size: 40px;
+        font-size: 32px;
     }
 
     .learning-stats span {
@@ -901,11 +901,11 @@ body.dark .learning-status.ongoing {
         width: 48px;
         height: 48px;
         border-radius: 12px;
-        font-size: 30px;
+        font-size: 26px;
     }
 
     .meta-logo {
-        font-size: 43px;
+        font-size: 34px;
     }
 
     .microsoft-logo {
@@ -915,7 +915,7 @@ body.dark .learning-status.ongoing {
     }
 
     .programme-heading h3 {
-        font-size: 21px;
+        font-size: 19px;
         letter-spacing: -0.5px;
     }
 
@@ -1007,7 +1007,7 @@ body.dark .learning-status.ongoing {
         flex-direction: column;
         align-items: flex-start;
         gap: 20px;
-        padding: 25px;
+        padding: 20px;
         border-radius: 22px;
     }
 
@@ -1020,7 +1020,7 @@ body.dark .learning-status.ongoing {
     }
 
     .ibm-count strong {
-        font-size: 65px;
+        font-size: 49px;
     }
 
     .ibm-count span {
@@ -1028,7 +1028,7 @@ body.dark .learning-status.ongoing {
     }
 
     .category-heading h3 {
-        font-size: 19px;
+        font-size: 17px;
     }
 
     .ibm-course {
@@ -1062,12 +1062,12 @@ body.dark .learning-status.ongoing {
     .independent-card,
     .knowledge-card,
     .learning-related-card {
-        padding: 24px;
+        padding: 19.2px;
         border-radius: 20px;
     }
 
     .independent-stats strong {
-        font-size: 36px;
+        font-size: 29px;
     }
 
 }

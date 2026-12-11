@@ -1,23 +1,23 @@
 /* Journal layout */
 
 .journal {
-    padding-block: 70px 100px;
+    padding-block: 56px 80px;
 }
 
 .journal-hero {
     display: grid;
     grid-template-columns: 1.2fr 1fr;
     align-items: center;
-    gap: clamp(35px, 6vw, 100px);
-    padding-block: 30px 70px;
+    gap: clamp(28px, 4.8vw, 80px);
+    padding-block: 24px 56px;
 }
 
 .journal-hero h1 {
-    font-size: clamp(48px, 6vw, 100px);
+    font-size: clamp(36px, 4.44vw, 74px);
     line-height: 1.05;
     letter-spacing: -0.06em;
     font-weight: 800;
-    margin-bottom: 25px;
+    margin-bottom: 20px;
 }
 
 .journal-hero h1 span {
@@ -35,7 +35,7 @@
 /* WordPress connection card */
 
 .journal-connect {
-    padding: clamp(28px, 4vw, 55px);
+    padding: clamp(22.4px, 3.2vw, 44px);
     background: #293a33;
     color: #fff;
     border-radius: 28px;
@@ -81,7 +81,7 @@
 }
 
 .journal-kicker {
-    margin-top: 40px;
+    margin-top: 32px;
     color: #b6cbbd;
     font-size: 11px;
     font-weight: 700;
@@ -90,7 +90,7 @@
 
 .journal-connect h2 {
     margin: 15px 0 20px;
-    font-size: clamp(30px, 3.5vw, 52px);
+    font-size: clamp(24px, 2.80vw, 42px);
     line-height: 1.15;
     letter-spacing: -1.5px;
 }
@@ -104,7 +104,7 @@
 .journal-api {
     flex-wrap: wrap;
     justify-content: flex-start;
-    margin-block: 28px;
+    margin-block: 22.4px;
     font-size: 12px;
     color: #c8d8ce;
 }
@@ -118,14 +118,14 @@
 
 .journal-stats {
     justify-content: flex-start;
-    gap: 45px;
-    padding-top: 25px;
+    gap: 36px;
+    padding-top: 20px;
     border-top: 1px solid #ffffff25;
 }
 
 .journal-stats strong {
     display: block;
-    font-size: 38px;
+    font-size: 30px;
     line-height: 1.3;
 }
 
@@ -137,13 +137,13 @@
 /* Sections */
 
 .journal-section {
-    padding-block: 60px;
+    padding-block: 48px;
     border-top: 1px solid var(--border);
 }
 
 .journal-section>h2,
 .journal-closing h2 {
-    font-size: clamp(32px, 4vw, 58px);
+    font-size: clamp(26px, 3.20vw, 46px);
     letter-spacing: -0.04em;
     line-height: 1.2;
     margin-bottom: 20px;
@@ -155,7 +155,7 @@
     display: grid;
     grid-template-columns: 1fr 1fr;
     overflow: hidden;
-    margin-top: 35px;
+    margin-top: 28px;
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: 26px;
@@ -168,11 +168,11 @@
 
 .featured-post .post-body {
     justify-content: center;
-    padding: clamp(25px, 4vw, 55px);
+    padding: clamp(20px, 3.2vw, 44px);
 }
 
 .featured-post h3 {
-    font-size: clamp(28px, 3vw, 42px);
+    font-size: clamp(22px, 2.40vw, 34px);
 }
 
 /* Search and filters */
@@ -181,7 +181,7 @@
     display: flex;
     flex-wrap: wrap;
     gap: 15px;
-    margin-block: 30px 20px;
+    margin-block: 24px 20px;
 }
 
 .journal-toolbar input {
@@ -226,7 +226,7 @@
 }
 
 .journal-status {
-    margin-block: 25px;
+    margin-block: 20px;
     color: var(--muted);
     font-size: 13px;
 }
@@ -236,7 +236,7 @@
 .journal-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 25px;
+    gap: 20px;
 }
 
 .post-card {
@@ -274,7 +274,7 @@
 }
 
 .post-cover-label {
-    padding: 30px;
+    padding: 24px;
     text-align: center;
 }
 
@@ -297,7 +297,7 @@
     align-items: flex-start;
     flex: 1;
     gap: 16px;
-    padding: 28px;
+    padding: 22.4px;
 }
 
 .post-meta {
@@ -317,7 +317,7 @@
 }
 
 .post-body h3 {
-    font-size: 23px;
+    font-size: 20px;
     line-height: 1.35;
     letter-spacing: -0.6px;
     overflow-wrap: anywhere;
@@ -335,14 +335,14 @@
 }
 
 .journal-empty {
-    padding: 60px 20px;
+    padding: 48px 20px;
     text-align: center;
     color: var(--muted);
 }
 
 .journal-empty h3 {
     color: var(--text);
-    font-size: 26px;
+    font-size: 23px;
 }
 
 .journal-empty button {
@@ -352,8 +352,8 @@
 /* Closing */
 
 .journal-closing {
-    padding: clamp(30px, 5vw, 65px);
-    margin-top: 30px;
+    padding: clamp(24px, 4vw, 52px);
+    margin-top: 24px;
     background: var(--soft);
     border-radius: 26px;
 }
@@ -394,11 +394,11 @@
 
 @media (max-width: 600px) {
     .journal {
-        padding-block: 30px 60px;
+        padding-block: 24px 48px;
     }
 
     .journal-hero {
-        padding-block: 20px 45px;
+        padding-block: 20px 36px;
     }
 
     .journal-grid {
@@ -406,7 +406,7 @@
     }
 
     .journal-section {
-        padding-block: 40px;
+        padding-block: 32px;
     }
 
     .journal-toolbar {
@@ -418,7 +418,7 @@
     }
 
     .journal-stats {
-        gap: 25px;
+        gap: 20px;
     }
 
     .journal-api {

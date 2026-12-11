@@ -13,16 +13,16 @@
     display: grid;
     grid-template-columns: 1.1fr 1fr;
     align-items: center;
-    gap: clamp(35px, 6vw, 100px);
-    padding-block: clamp(65px, 8vw, 130px);
+    gap: clamp(28px, 4.8vw, 80px);
+    padding-block: clamp(52px, 6.4vw, 104px);
 }
 
 .ex-hero h1 {
-    font-size: clamp(48px, 6.5vw, 105px);
+    font-size: clamp(36px, 4.81vw, 78px);
     font-weight: 800;
     line-height: 1.06;
     letter-spacing: -0.055em;
-    margin-bottom: 26px;
+    margin-bottom: 20.8px;
 }
 
 .ex-hero h1 span {
@@ -32,7 +32,7 @@
 .ex-intro {
     max-width: 720px;
     color: var(--muted);
-    font-size: clamp(17px, 1.4vw, 22px);
+    font-size: clamp(16px, 1.19vw, 19px);
     line-height: 1.8;
 }
 
@@ -53,7 +53,7 @@
     display: flex;
     align-items: center;
     gap: 20px;
-    padding: 18px 24px;
+    padding: 18px 19.2px;
     background: #24352f;
     border-bottom: 1px solid #35483c;
     color: #b6c8bc;
@@ -84,14 +84,14 @@
 }
 
 .ex-terminal-content {
-    padding: clamp(25px, 4vw, 48px);
+    padding: clamp(20px, 3.2vw, 38.4px);
 }
 
 .ex-terminal pre {
     margin: 0;
     overflow-x: auto;
     font-family: Consolas, monospace;
-    font-size: clamp(13px, 1.4vw, 19px);
+    font-size: clamp(13px, 1.40vw, 19px);
     line-height: 1.9;
     color: #e1ece4;
 }
@@ -112,14 +112,14 @@
     display: flex;
     flex-direction: column;
     gap: 10px;
-    margin-top: 35px;
-    padding-top: 28px;
+    margin-top: 28px;
+    padding-top: 22.4px;
     border-top: 1px solid #405448;
 }
 
 .ex-terminal-stat strong {
     color: #ffffff;
-    font-size: clamp(55px, 7vw, 100px);
+    font-size: clamp(41px, 5.18vw, 74px);
     font-weight: 800;
     line-height: 1;
     letter-spacing: -5px;
@@ -143,7 +143,7 @@
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 22px;
-    margin-top: 40px;
+    margin-top: 32px;
 }
 
 .ex-category-card {
@@ -152,7 +152,7 @@
     align-items: flex-start;
     gap: 18px;
     min-width: 0;
-    padding: clamp(25px, 3vw, 38px);
+    padding: clamp(20px, 2.4vw, 30.4px);
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: 22px;
@@ -173,7 +173,7 @@
     height: 60px;
     padding-inline: 12px;
     border-radius: 16px;
-    font-size: 19px;
+    font-size: 17px;
     font-weight: 800;
     letter-spacing: -0.5px;
 }
@@ -209,7 +209,7 @@
 }
 
 .ex-category-card h3 {
-    font-size: clamp(22px, 2.2vw, 30px);
+    font-size: clamp(19px, 1.89vw, 26px);
     font-weight: 700;
     line-height: 1.3;
     letter-spacing: -0.6px;
@@ -233,8 +233,8 @@
     display: flex;
     align-items: flex-end;
     justify-content: space-between;
-    gap: 25px;
-    margin-top: 40px;
+    gap: 20px;
+    margin-top: 32px;
 }
 
 .ex-search {
@@ -283,7 +283,7 @@
     display: flex;
     flex-wrap: wrap;
     gap: 10px;
-    margin-block: 25px 35px;
+    margin-block: 20px 28px;
 }
 
 .ex-filter {
@@ -314,7 +314,7 @@
 .ex-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 24px;
+    gap: 19.2px;
 }
 
 .ex-card {
@@ -340,7 +340,7 @@
     justify-content: space-between;
     gap: 20px;
     min-height: 170px;
-    padding: 25px;
+    padding: 20px;
     color: #ffffff;
 }
 
@@ -380,7 +380,7 @@
 
 .ex-cover-code {
     font-family: Consolas, monospace;
-    font-size: clamp(24px, 2.6vw, 36px);
+    font-size: clamp(21px, 2.24vw, 31px);
     font-weight: 700;
     line-height: 1.3;
     overflow-wrap: anywhere;
@@ -398,7 +398,7 @@
     flex: 1;
     align-items: flex-start;
     gap: 15px;
-    padding: clamp(22px, 2.5vw, 30px);
+    padding: clamp(22px, 2vw, 24px);
 }
 
 .ex-label {
@@ -410,7 +410,7 @@
 }
 
 .ex-card-body h3 {
-    font-size: clamp(21px, 2vw, 28px);
+    font-size: clamp(18px, 1.72vw, 24px);
     font-weight: 700;
     line-height: 1.3;
     letter-spacing: -0.6px;
@@ -494,7 +494,7 @@ a.ex-action:hover {
 }
 
 .ex-empty {
-    padding: 60px 25px;
+    padding: 48px 20px;
     background: var(--surface);
     border: 1px dashed var(--border);
     border-radius: 22px;
@@ -506,7 +506,7 @@ a.ex-action:hover {
 }
 
 .ex-empty h3 {
-    font-size: 25px;
+    font-size: 22px;
     margin-bottom: 12px;
 }
 
@@ -521,8 +521,8 @@ a.ex-action:hover {
 .ex-repository-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 24px;
-    margin-top: 40px;
+    gap: 19.2px;
+    margin-top: 32px;
 }
 
 .ex-repository-card {
@@ -530,21 +530,21 @@ a.ex-action:hover {
     flex-direction: column;
     align-items: flex-start;
     gap: 18px;
-    padding: clamp(25px, 3vw, 40px);
+    padding: clamp(20px, 2.4vw, 32px);
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: 24px;
 }
 
 .ex-big-number {
-    font-size: clamp(55px, 6vw, 90px);
+    font-size: clamp(41px, 4.44vw, 67px);
     font-weight: 800;
     line-height: 1;
     letter-spacing: -4px;
 }
 
 .ex-repository-card h3 {
-    font-size: clamp(23px, 2.3vw, 32px);
+    font-size: clamp(20px, 1.98vw, 28px);
     font-weight: 700;
     line-height: 1.3;
     letter-spacing: -0.7px;
@@ -572,11 +572,11 @@ a.ex-action:hover {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 20px;
-    margin-top: 40px;
+    margin-top: 32px;
 }
 
 .ex-process article {
-    padding: 28px;
+    padding: 22.4px;
     border-top: 2px solid var(--border);
 }
 
@@ -587,7 +587,7 @@ a.ex-action:hover {
 }
 
 .ex-process h3 {
-    font-size: 24px;
+    font-size: 21px;
     margin-block: 20px 12px;
 }
 
@@ -604,14 +604,14 @@ a.ex-action:hover {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 40px;
-    padding: clamp(30px, 5vw, 65px);
+    gap: 32px;
+    padding: clamp(24px, 4vw, 52px);
     background: var(--soft);
     border-radius: 28px;
 }
 
 .ex-closing h2 {
-    font-size: clamp(30px, 3.5vw, 50px);
+    font-size: clamp(24px, 2.80vw, 40px);
     line-height: 1.2;
     letter-spacing: -1.5px;
     margin-bottom: 20px;
@@ -648,11 +648,11 @@ a.ex-action:hover {
 
     .ex-hero {
         grid-template-columns: 1fr;
-        padding-block: 60px;
+        padding-block: 48px;
     }
 
     .ex-hero h1 {
-        font-size: clamp(48px, 8vw, 85px);
+        font-size: clamp(36px, 5.92vw, 63px);
     }
 
     .ex-closing {
@@ -673,12 +673,12 @@ a.ex-action:hover {
 @media (max-width: 600px) {
 
     .ex-hero {
-        padding-block: 45px;
-        gap: 30px;
+        padding-block: 36px;
+        gap: 24px;
     }
 
     .ex-hero h1 {
-        font-size: clamp(42px, 11vw, 60px);
+        font-size: clamp(34px, 8.80vw, 48px);
         letter-spacing: -2px;
         margin-bottom: 20px;
     }
@@ -692,7 +692,7 @@ a.ex-action:hover {
     }
 
     .ex-terminal-content {
-        padding: 24px;
+        padding: 19.2px;
     }
 
     .ex-terminal pre {
@@ -700,7 +700,7 @@ a.ex-action:hover {
     }
 
     .ex-terminal-stat strong {
-        font-size: 70px;
+        font-size: 52px;
     }
 
     .ex-terminal-stat span {
@@ -716,7 +716,7 @@ a.ex-action:hover {
 
     .ex-category-card,
     .ex-repository-card {
-        padding: 24px;
+        padding: 19.2px;
         border-radius: 20px;
     }
 
@@ -733,7 +733,7 @@ a.ex-action:hover {
 
     .ex-filters {
         gap: 8px;
-        margin-block: 20px 25px;
+        margin-block: 20px 20px;
     }
 
     .ex-filter {
@@ -742,11 +742,11 @@ a.ex-action:hover {
     }
 
     .ex-card-body {
-        padding: 24px;
+        padding: 19.2px;
     }
 
     .ex-cover-code {
-        font-size: 28px;
+        font-size: 25px;
     }
 
     .ex-process {
@@ -763,13 +763,13 @@ a.ex-action:hover {
     }
 
     .ex-closing {
-        padding: 25px;
-        gap: 25px;
+        padding: 20px;
+        gap: 20px;
         border-radius: 22px;
     }
 
     .ex-closing h2 {
-        font-size: 30px;
+        font-size: 26px;
     }
 
     .ex-closing .actions {
