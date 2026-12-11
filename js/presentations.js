@@ -80,7 +80,7 @@ const presentations = [
     "coverTitle": "Emerging Technology",
     "description": "Exploring emerging technologies.",
     "year": 2026,
-    "pdf": "",
+    "pdf": "../assets/presentations/ibm/07-emerging-tech.pdf",
     "video": "",
     "thumbnail": ""
   },
