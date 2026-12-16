@@ -491,6 +491,11 @@ a.presentation-action:hover {
     background: var(--soft);
 }
 
+.presentation-action-icon {
+    font-size: 9px;
+    line-height: 1;
+}
+
 .presentation-action.unavailable {
     color: var(--muted);
     opacity: 0.65;

@@ -153,7 +153,7 @@ const presentations = [
     "description": "A review of web development coursework.",
     "year": 2026,
     "pdf": "../assets/presentations/meta/web-development.pdf",
-    "video": "",
+    "video": "https://youtu.be/C4V2uTQCTFQ",
     "thumbnail": ""
   },
   {
@@ -165,7 +165,7 @@ const presentations = [
     "description": "A review of C++ programming coursework and labs.",
     "year": 2026,
     "pdf": "../assets/presentations/microsoft/cpp-programming.pdf",
-    "video": "",
+    "video": "https://youtu.be/kiTZsMOOib4",
     "thumbnail": ""
   },
   {
@@ -177,7 +177,7 @@ const presentations = [
     "description": "A reflection on project-based web development learning.",
     "year": 2026,
     "pdf": "../assets/presentations/odin/the-odin-project.pdf",
-    "video": "",
+    "video": "https://youtu.be/hdopOYbY7yE",
     "thumbnail": ""
   },
   {
@@ -189,19 +189,22 @@ const presentations = [
     "description": "Classes, objects and core object-oriented programming principles.",
     "year": 2026,
     "pdf": "../assets/presentations/university/oop-concepts.pdf",
-    "video": "",
+    "video": "https://youtu.be/XQDjWMMzMXQ",
     "thumbnail": ""
   },
   {
     "id": 17,
     "category": "academic",
     "provider": "University",
-    "title": "OOP Mini Project",
-    "coverTitle": "Mini Project",
-    "description": "A practical object-oriented programming project.",
+    "title": "MoveOut — Digital Identity Migration & Account Security",
+    "coverTitle": "MoveOut",
+    "description": "A preventive cybersecurity project that maps where an email address is used, scores account risk and plans a safe migration before access is lost.",
     "year": 2026,
     "pdf": "../assets/presentations/university/mini-project.pdf",
-    "video": "",
+    "video": "https://youtu.be/fE5ywCMVFyI",
+    "videoLabel": "Watch Presentation & Demo",
+    "github": "https://github.com/UpekaR/moveout",
+    "demo": "https://moveout-demo.onrender.com",
     "thumbnail": ""
   },
   {
@@ -255,9 +258,11 @@ function element(tag, className, text) {
     if (text !== undefined) node.textContent = text;
     return node;
 }
-function action(url, label, pending) {
+function action(url, label, pending, icon) {
     if (!url) return element("span", "presentation-action unavailable", pending);
     const link = element("a", "presentation-action", label);
+    if (icon) link.prepend(element("span", "presentation-action-icon", icon));
+    link.setAttribute("aria-label", label.replace(" ↗", "") + " (opens in a new tab)");
     link.href = url;
     link.target = "_blank";
     link.rel = "noopener noreferrer";
@@ -280,10 +285,12 @@ function card(p) {
         image.src = p.thumbnail;
     }
     const body = element("div", "presentation-card-body");
-    const status = p.pdf ? "Slides available" : p.category === "future" ? "Reserved" : "Coming soon";
+    const status = p.pdf && p.video ? "Slides & recording available" : p.pdf ? "Slides available" : p.category === "future" ? "Reserved" : "Coming soon";
     body.append(element("p", "presentation-card-label", p.provider + (p.category === "future" ? "" : " · " + p.year)), element("h3", "", p.title), element("p", "presentation-card-description", p.description), element("span", "presentation-status " + (p.pdf ? "available" : "pending"), status));
     const actions = element("div", "presentation-card-actions");
-    actions.append(action(p.pdf, "View PDF ↗", "Slides coming soon"), action(p.video, "Watch on YouTube ↗", p.year === 2025 ? "Recording not added" : "Recording coming soon"));
+    actions.append(action(p.pdf, "View PDF ↗", "Slides coming soon"), action(p.video, (p.videoLabel || "Watch Presentation") + " ↗", p.year === 2025 ? "Recording not added" : "Recording coming soon", "▶"));
+    if (p.github) actions.append(action(p.github, "GitHub ↗"));
+    if (p.demo) actions.append(action(p.demo, "Live Demo ↗"));
     body.append(actions);
     article.append(body);
     return article;
