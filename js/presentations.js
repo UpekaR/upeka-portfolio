@@ -1,4 +1,6 @@
 // Presentation library. Add PDF and YouTube URLs here when ready.
+// IBM 05–12 recordings are temporary Google Drive links (YouTube daily upload limit).
+// To switch one to YouTube, replace its "video" URL; search for "drive.google.com" to find them.
 const presentations = [
   {
     "id": 1,
@@ -9,7 +11,7 @@ const presentations = [
     "description": "AI concepts and foundational principles.",
     "year": 2026,
     "pdf": "../assets/presentations/ibm/01-ai-foundations.pdf",
-    "video": "",
+    "video": "https://youtu.be/9pxDHBRFCJw",
     "thumbnail": ""
   },
   {
@@ -21,7 +23,7 @@ const presentations = [
     "description": "Language processing and computer vision.",
     "year": 2026,
     "pdf": "../assets/presentations/ibm/02-language-and-vision.pdf",
-    "video": "",
+    "video": "https://youtu.be/xmb7WSvk_RY",
     "thumbnail": ""
   },
   {
@@ -33,7 +35,7 @@ const presentations = [
     "description": "Understanding AI and its responsible use.",
     "year": 2026,
     "pdf": "../assets/presentations/ibm/03-ai-literacy.pdf",
-    "video": "",
+    "video": "https://youtu.be/gaTc9T37pyQ",
     "thumbnail": ""
   },
   {
@@ -45,7 +47,7 @@ const presentations = [
     "description": "Applications of AI in customer support.",
     "year": 2026,
     "pdf": "../assets/presentations/ibm/04-ai-customer-service.pdf",
-    "video": "",
+    "video": "https://youtu.be/fnL_TRWEZyA",
     "thumbnail": ""
   },
   {
@@ -57,7 +59,7 @@ const presentations = [
     "description": "Core artificial intelligence concepts.",
     "year": 2026,
     "pdf": "../assets/presentations/ibm/05-ai-fundamentals.pdf",
-    "video": "",
+    "video": "https://drive.google.com/file/d/19BmhAYuIaRqtP-IaxTwcfvVasg9q6T08/view?usp=sharing",
     "thumbnail": ""
   },
   {
@@ -69,7 +71,7 @@ const presentations = [
     "description": "Writing effective prompts for AI models.",
     "year": 2026,
     "pdf": "../assets/presentations/ibm/06-prompt-engineering.pdf",
-    "video": "",
+    "video": "https://drive.google.com/file/d/151dnuTyhVgsn4FtPMOrGFZjpLINs70AA/view?usp=sharing",
     "thumbnail": ""
   },
   {
@@ -81,7 +83,7 @@ const presentations = [
     "description": "Exploring emerging technologies.",
     "year": 2026,
     "pdf": "../assets/presentations/ibm/07-emerging-tech.pdf",
-    "video": "",
+    "video": "https://drive.google.com/file/d/1wjIkrIwMFAjlgb_XhJFSMcSYRzcR9GQg/view?usp=sharing",
     "thumbnail": ""
   },
   {
@@ -93,7 +95,7 @@ const presentations = [
     "description": "Working with data using language models.",
     "year": 2026,
     "pdf": "../assets/presentations/ibm/08-generative-ai-essentials.pdf",
-    "video": "",
+    "video": "https://drive.google.com/file/d/1hBXvnGq7qoI9MePUElCG96h4K8BWoezO/view?usp=sharing",
     "thumbnail": ""
   },
   {
@@ -105,7 +107,7 @@ const presentations = [
     "description": "An introduction to generative AI.",
     "year": 2026,
     "pdf": "../assets/presentations/ibm/09-generative-ai.pdf",
-    "video": "",
+    "video": "https://drive.google.com/file/d/1qRSXiSmH3DbqqvqZFZo1pZ5zhoSJFzyC/view?usp=sharing",
     "thumbnail": ""
   },
   {
@@ -117,7 +119,7 @@ const presentations = [
     "description": "Exploring AI agents and their applications.",
     "year": 2026,
     "pdf": "../assets/presentations/ibm/10-agentic-ai.pdf",
-    "video": "",
+    "video": "https://drive.google.com/file/d/1JaqRy1lC-80k0gYUZ2eRAWHeSuPwh_U5/view?usp=sharing",
     "thumbnail": ""
   },
   {
@@ -129,7 +131,7 @@ const presentations = [
     "description": "Combining retrieval with language model generation.",
     "year": 2026,
     "pdf": "../assets/presentations/ibm/11-rag.pdf",
-    "video": "",
+    "video": "https://drive.google.com/file/d/1MRVkAB6etZshCY09POtp2IEGLlS0YGA8/view?usp=sharing",
     "thumbnail": ""
   },
   {
@@ -141,7 +143,7 @@ const presentations = [
     "description": "Reflection on the IBM AI learning journey.",
     "year": 2026,
     "pdf": "../assets/presentations/ibm/12-final-reflection.pdf",
-    "video": "",
+    "video": "https://drive.google.com/file/d/1OJ9-0jdsRbc6Kax_YC8EpCAbxHPfBYaI/view?usp=sharing",
     "thumbnail": ""
   },
   {
