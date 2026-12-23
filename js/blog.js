@@ -7,33 +7,33 @@ const fallbackPosts = [
     {
         title: "Reflection: Halfway Check-In",
         date: "2026-10-21",
-        categories: ["WordPress"],
-        excerpt: "Reflecting on my progress, challenges and lessons learned during the WordPress Credits Program.",
+        categories: ["WordPress Journey"],
+        excerpt: "When I first started my WordPress contribution journey, I had very little experience working within an open-source community. I knew WordPress as a platform for building websites, but understanding how…",
         link: `${wordpress}/2026/10/21/wordpress-credits-program-halfway-reflection/`,
         image: ""
     },
     {
-        title: "Building My Portfolio",
+        title: "Reflection: Building My Personal Website",
         date: "2026-09-07",
-        categories: ["Personal Journey"],
-        excerpt: "Documenting my experience of building a personal portfolio.",
+        categories: ["WordPress Journey"],
+        excerpt: "When I started my WordPress journey, one of the first things I wanted to do was create a space of my own where I could present who I am, what…",
         link: `${wordpress}/2026/09/07/building-my-portfolio/`,
         image: ""
     },
     {
-        title: "My First WordPress Contribution",
+        title: "Reflection: Choosing My Team and Project",
         date: "2026-09-07",
-        categories: ["WordPress"],
-        excerpt: "Taking my first steps into the WordPress open-source community.",
-        link: `${wordpress}/2026/09/07/my-first-wordpress-contribution/`,
+        categories: ["WordPress Journey"],
+        excerpt: "When I first joined the WordPress Credits Program as a final-year computer science undergraduate, contributing to open source was quite new to me. I had used WordPress before, but being…",
+        link: `${wordpress}/2026/09/07/choosing-my-team-and-project/`,
         image: ""
     },
     {
-        title: "Choosing My Team and Project",
+        title: "Reflection: My First Contribution",
         date: "2026-09-07",
-        categories: ["WordPress"],
-        excerpt: "Exploring contribution opportunities and choosing my direction within WordPress.",
-        link: `${wordpress}/2026/09/07/choosing-my-team-and-project/`,
+        categories: ["WordPress Journey"],
+        excerpt: "After spending time exploring the different ways I could contribute to WordPress, I wanted to move from learning about contribution to actually making one. My first contribution came through the WordPress Photo Directory.",
+        link: `${wordpress}/2026/09/07/my-first-wordpress-contribution/`,
         image: ""
     }
 ];
@@ -67,13 +67,175 @@ function cleanText(html = "") {
         .trim();
 }
 
-function shorten(text, limit = 170) {
-    if (text.length <= limit) return text;
+// Tidy spacing that WordPress page builders leave around links and punctuation.
 
-    const shortened = text.slice(0, limit);
-    const lastSpace = shortened.lastIndexOf(" ");
+function tidy(text = "") {
+    return text
+        .replace(/\[(?:&hellip;|…|\.\.\.)\]/g, "")
+        .replace(/\s+/g, " ")
+        .replace(/\s+([.,;:!?])/g, "$1")
+        .trim();
+}
 
-    return shortened.slice(0, lastSpace > 0 ? lastSpace : limit) + "...";
+const wordCount = text => text.split(/\s+/).filter(Boolean).length;
+
+const comparable = text => text.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+
+const DATE_PATTERN = new RegExp(
+    "^\\W*(\\d{1,2}(st|nd|rd|th)?\\s+)?(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*" +
+    "(\\s+\\d{1,2}(st|nd|rd|th)?)?,?\\s+\\d{4}\\W*$|^\\W*\\d{1,4}[/.-]\\d{1,2}[/.-]\\d{1,4}\\W*$",
+    "i"
+);
+
+// Recognise headings, bylines, dates and other non-prose lines.
+
+function isMetadata(text, context) {
+    const value = comparable(text);
+
+    if (!value) return true;
+    if (/^[^\p{L}\p{N}"'“‘(]/u.test(text)) return true; // ✎ author, ◷ date, ★ etc.
+    if (DATE_PATTERN.test(text)) return true;
+    if (context.ignore.some(item => item && (value === item || item.includes(value)))) return true;
+    if (/^(by|posted|written|published|updated)\b/i.test(text) && wordCount(text) <= 8) return true;
+    if (text === text.toUpperCase() && /\p{L}/u.test(text) && wordCount(text) <= 8) return true; // kickers
+    if (wordCount(text) < 4) return true;
+
+    return false;
+}
+
+// Keep whole sentences where possible, aiming for 25–35 words.
+
+function toExcerpt(text, min = 25, max = 35, target = 30) {
+    const sentences = text.match(/[^.!?]+[.!?]+["'”’)]*|[^.!?]+$/g) || [text];
+    const picked = [];
+    let count = 0;
+
+    for (const sentence of sentences) {
+        const words = wordCount(sentence);
+
+        if (count + words <= max) {
+            picked.push(sentence.trim());
+            count += words;
+            if (count >= min) return picked.join(" ");
+            continue;
+        }
+
+        const needed = Math.max(target - count, 0);
+        if (needed > 0) {
+            picked.push(sentence.trim().split(/\s+/).slice(0, needed).join(" "));
+        }
+
+        return picked.join(" ").replace(/[\s,;:–—-]+$/, "") + "…";
+    }
+
+    return picked.join(" ");
+}
+
+// Build a clean excerpt from the article body, skipping the
+// decorative header that Elementor places before the real content.
+
+function buildExcerpt(post, title, author) {
+    const context = {
+        ignore: [comparable(title), comparable(author)]
+    };
+
+    // Titles are often prefixed ("Reflection: …"); ignore the bare name too.
+    if (title.includes(":")) {
+        context.ignore.push(comparable(title.split(":").slice(1).join(":")));
+    }
+
+    const doc = new DOMParser().parseFromString(post.content?.rendered || "", "text/html");
+
+    doc.querySelectorAll("script, style, noscript, figure, figcaption, nav, form, h1, h2, h3, h4, h5, h6").forEach(node => {
+        node.remove();
+    });
+
+    const paragraphs = [];
+
+    doc.querySelectorAll("p, li").forEach(node => {
+        if (node.querySelector("p, li")) return;
+
+        const text = tidy(node.textContent);
+
+        if (!isMetadata(text, context)) paragraphs.push(text);
+    });
+
+    let text = paragraphs.join(" ");
+
+    // Fall back to WordPress's own excerpt, stripped of the repeated header.
+    if (wordCount(text) < 12) {
+        text = tidy(cleanText(post.excerpt?.rendered));
+
+        const lastMeta = text.match(/^.*?◷\s*\d{1,2}\s+\p{L}+\s+\d{4}\s*/u);
+        if (lastMeta) text = text.slice(lastMeta[0].length);
+    }
+
+    return text
+        ? toExcerpt(text)
+        : "Read the full article on my WordPress website.";
+}
+
+// Use real WordPress categories, but replace the default
+// "Uncategorized" with the article's own section label.
+
+const GENERIC_CATEGORIES = ["uncategorized", "uncategorised", "general", "blog"];
+
+const BRAND_CASE = {
+    wordpress: "WordPress",
+    github: "GitHub",
+    ai: "AI",
+    ui: "UI",
+    ux: "UX"
+};
+
+function titleCase(text) {
+    return text
+        .toLowerCase()
+        .split(/\s+/)
+        .map(word => BRAND_CASE[word] || word.charAt(0).toUpperCase() + word.slice(1))
+        .join(" ");
+}
+
+function findKicker(post) {
+    const doc = new DOMParser().parseFromString(post.content?.rendered || "", "text/html");
+    const first = doc.querySelector("h1, h2, h3, h4, h5, h6, p");
+    const text = (first?.textContent || "").replace(/\s+/g, " ").trim();
+
+    // e.g. "WORDPRESS JOURNEY . REFLECTION" → "WordPress Journey"
+    if (!text || text !== text.toUpperCase() || wordCount(text) > 8) return "";
+
+    return titleCase(text.split(/\s*[.·•|:]\s+|\s+[/–—-]\s+/)[0]);
+}
+
+function resolveCategories(post, terms) {
+    const meaningful = terms.filter(name => !GENERIC_CATEGORIES.includes(name.toLowerCase()));
+
+    if (meaningful.length) return meaningful;
+
+    const kicker = findKicker(post);
+    if (kicker) return [kicker];
+
+    const text = `${post.title?.rendered || ""} ${post.content?.rendered || ""}`;
+    return /wordpress/i.test(text) ? ["WordPress Journey"] : ["Journal"];
+}
+
+// Prefer an appropriately sized featured image rather than the full upload.
+
+function featuredImage(post) {
+    const media = post._embedded?.["wp:featuredmedia"]?.[0];
+    const sizes = media?.media_details?.sizes || {};
+
+    const url =
+        sizes.medium_large?.source_url ||
+        sizes.large?.source_url ||
+        sizes["post-thumbnail"]?.source_url ||
+        media?.source_url ||
+        post.jetpack_featured_media_url;
+
+    return {
+        image: safeURL(url),
+        imageAlt: cleanText(media?.alt_text || "")
+    };
 }
 
 function safeURL(value) {
@@ -110,23 +272,16 @@ function preparePost(post) {
         .filter(term => term.taxonomy === "category")
         .map(term => cleanText(term.name));
 
-    const image = embedded["wp:featuredmedia"]?.[0];
+    const title = cleanText(post.title?.rendered) || "Untitled article";
+    const author = cleanText(embedded.author?.[0]?.name || "");
 
     return {
-        title: cleanText(post.title?.rendered) || "Untitled article",
+        title,
         date: post.date,
-        excerpt: shorten(
-            cleanText(post.excerpt?.rendered) ||
-            cleanText(post.content?.rendered) ||
-            "Read the full article on my WordPress website."
-        ),
-        categories: categories.length ? categories : ["Journal"],
+        excerpt: buildExcerpt(post, title, author),
+        categories: resolveCategories(post, categories),
         link: safeURL(post.link),
-        image: safeURL(
-            image?.media_details?.sizes?.large?.source_url ||
-            image?.source_url
-        ),
-        imageAlt: image?.alt_text || ""
+        ...featuredImage(post)
     };
 }
 
@@ -162,12 +317,18 @@ function createCard(post, isFeatured = false) {
 
         image.alt = post.imageAlt || "";
         image.loading = isFeatured ? "eager" : "lazy";
+        image.decoding = "async";
+        image.width = 1200;
+        image.height = 675;
 
-        image.addEventListener("error", () => image.remove(), {
-            once: true
-        });
+        // Keep the journal cover if the image cannot be loaded.
+        image.addEventListener("error", () => {
+            image.remove();
+            cover.classList.remove("has-image");
+        }, { once: true });
 
         image.src = post.image;
+        cover.classList.add("has-image");
         cover.append(image);
     }
 
@@ -281,7 +442,7 @@ async function fetchPage(page) {
         orderby: "date",
         order: "desc",
         status: "publish",
-        _embed: "wp:featuredmedia,wp:term"
+        _embed: "wp:featuredmedia,wp:term,author"
     });
 
     const response = await fetch(`${apiURL}?${params}`, {
