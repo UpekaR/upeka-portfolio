@@ -226,38 +226,27 @@ body.dark .learning-status.ongoing {
 
 .meta-logo {
     background: #edf4ff;
-    color: #0866ff;
-    font-size: 49px;
-    line-height: 1;
+}
+
+/* Brand SVG logos: one shared box, original colours and proportions */
+.provider-logo img {
+    display: block;
+    width: 56px;
+    height: 44px;
+    object-fit: contain;
+}
+
+.ibm-logo {
+    background: #eef3fb;
+    margin-bottom: 20px;
 }
 
 .microsoft-logo {
-    display: grid;
-    grid-template-columns: repeat(2, 20px);
-    grid-template-rows: repeat(2, 20px);
-    gap: 4px;
     background: #f2f2f2;
-}
-
-.microsoft-logo span:nth-child(1) {
-    background: #f25022;
-}
-
-.microsoft-logo span:nth-child(2) {
-    background: #7fba00;
-}
-
-.microsoft-logo span:nth-child(3) {
-    background: #00a4ef;
-}
-
-.microsoft-logo span:nth-child(4) {
-    background: #ffb900;
 }
 
 .google-logo {
     background: #edf2ff;
-    color: #4285f4;
 }
 
 
@@ -1197,14 +1186,13 @@ body.dark .certificate-row.is-earned .certificate-number {
         font-size: 26px;
     }
 
-    .meta-logo {
-        font-size: 34px;
+    .provider-logo img {
+        width: 36px;
+        height: 28px;
     }
 
-    .microsoft-logo {
-        grid-template-columns: repeat(2, 13px);
-        grid-template-rows: repeat(2, 13px);
-        gap: 3px;
+    .ibm-logo {
+        margin-bottom: 16px;
     }
 
     .programme-heading h3 {
@@ -1230,6 +1218,11 @@ body.dark .certificate-row.is-earned .certificate-number {
         width: 40px;
         height: 50px;
         font-size: 14px;
+    }
+
+    /* Fill the row beside the icon so the status pill wraps below */
+    .credential-content {
+        flex: 1 1 calc(100% - 54px);
     }
 
     .credential-content h4 {
