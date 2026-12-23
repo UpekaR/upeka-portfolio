@@ -1,743 +1,298 @@
-
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description"
-        content="Explore Upeka Rathnayaka's software engineering projects, web applications, algorithms and programming experiments.">
-
-    <title>Projects | Upeka Rathnayaka</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
-        rel="stylesheet">
-
-    <link rel="stylesheet" href="../css/style.css">
-    <link rel="stylesheet" href="../css/projects.css">
-
-    <script src="../js/script.js" defer></script>
-    <script src="../js/projects.js" defer></script>
-</head>
-
-<body>
-
-    <header class="header">
-        <nav class="nav container">
-
-            <a href="../index.html" class="logo">upeka<span>.</span></a>
-
-            <ul class="nav-links" id="navLinks">
-                <li><a href="about.html">About</a></li>
-                <li><a href="experience.html">Experience</a></li>
-                <li><a href="projects.html" aria-current="page">Projects</a></li>
-                <li><a href="research.html">Research</a></li>
-                <li><a href="learning.html">Learning</a></li>
-                <li><a href="academic.html">Academic</a></li>
-                <li><a href="blog.html">Journal</a></li>
-            </ul>
-
-            <div class="nav-actions">
-                <button id="themeToggle" class="icon-btn"
-                    aria-label="Switch colour theme">☾</button>
-
-                <button id="menuBtn" class="icon-btn menu-btn"
-                    aria-label="Toggle navigation"
-                    aria-controls="navLinks"
-                    aria-expanded="false">☰</button>
-            </div>
-
-        </nav>
-    </header>
-
-    <main class="projects-page">
-
-        <!-- Hero -->
-
-        <section class="projects-hero container">
-
-            <div>
-                <p class="eyebrow">
-                    <span class="status-dot"></span>
-                    Software Engineering Portfolio
-                </p>
-
-                <h1>Ideas into<br>reality<span>.</span></h1>
-
-                <p class="projects-lead">
-                    Think. Build. Break. Learn. Repeat.
-                </p>
-
-                <p class="projects-description">
-                    A collection of applications, programming experiments,
-                    algorithms and digital experiences built through
-                    curiosity, independent learning and a love of
-                    solving problems.
-                </p>
-
-                <div class="actions">
-                    <a href="#collection" class="btn btn-primary">
-                        Explore Projects ↗
-                    </a>
-
-                    <a href="https://github.com/UpekaR"
-                        target="_blank" rel="noopener noreferrer"
-                        class="btn btn-secondary">
-                        GitHub Profile ↗
-                    </a>
-                </div>
-            </div>
-
-            <div class="code-window">
-
-                <div class="code-toolbar">
-                    <div class="window-dots">
-                        <span></span>
-                        <span></span>
-                        <span></span>
-                    </div>
-                    <span>developer.js</span>
-                </div>
-
-                <pre><code><span class="code-comment">// Always a work in progress.</span>
-
-<span class="code-keyword">const</span> developer = {
-    name: <span class="code-string">"Upeka"</span>,
-    curiosity: <span class="code-value">Infinity</span>,
-    mindset: <span class="code-string">"Keep building"</span>,
-    interests: [
-        <span class="code-string">"Software Engineering"</span>,
-        <span class="code-string">"Cybersecurity"</span>,
-        <span class="code-string">"Artificial Intelligence"</span>
-    ]
-};
-
-<span class="code-keyword">while</span> (developer.curiosity) {
-    learn();
-    build();
-    improve();
-}</code></pre>
-
-                <div class="code-status">
-                    <span>● Ready to build</span>
-                    <span>JavaScript</span>
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- Statistics -->
-
-        <section class="project-stats container">
-
-            <div>
-                <strong>20</strong>
-                <span>Odin Projects</span>
-            </div>
-
-            <div>
-                <strong>334</strong>
-                <span>Automated Test Cases Written</span>
-            </div>
-
-            <div>
-                <strong>04</strong>
-                <span>Curriculum Sections Explored</span>
-            </div>
-
-            <div>
-                <strong>∞</strong>
-                <span>Things Left to Learn</span>
-            </div>
-
-        </section>
-
-        <!-- Featured Projects -->
-
-        <section class="project-section container">
-
-            <p class="eyebrow">01 / Selected Work</p>
-
-            <h2>Built with purpose.</h2>
-
-            <p class="project-section-description">
-                Selected applications that represent different aspects
-                of my software engineering journey.
-            </p>
-
-            <div class="featured-project-grid">
-
-                <!-- FleetCommand -->
-
-                <article class="featured-project">
-
-                    <div class="project-preview fleet-preview">
-                        <span class="preview-label">01 / GAME DEVELOPMENT</span>
-                        <span class="preview-symbol">⌘</span>
-                        <strong>FleetCommand.</strong>
-                        <span>Strategy · Logic · Testing</span>
-                    </div>
-
-                    <div class="featured-content">
-
-                        <p class="project-category">INTERACTIVE APPLICATION</p>
-
-                        <h3>FleetCommand</h3>
-
-                        <p>
-                            A Battleship game featuring intelligent computer
-                            opponents, multiple difficulty levels, drag-and-drop
-                            ship placement and local multiplayer.
-                        </p>
-
-                        <div class="project-metrics">
-                            <div>
-                                <strong>128</strong>
-                                <span>Test cases</span>
-                            </div>
-                            <div>
-                                <strong>90.35%</strong>
-                                <span>Statement coverage</span>
-                            </div>
-                        </div>
-
-                        <div class="tags">
-                            <span>JavaScript</span>
-                            <span>Jest</span>
-                            <span>Webpack</span>
-                            <span>Web Audio</span>
-                        </div>
-
-                        <div class="project-links">
-                            <a href="https://github.com/UpekaR/the-odin-project/tree/main/03-JavaScript/battleship"
-                                target="_blank" rel="noopener noreferrer">
-                                Source Code ↗
-                            </a>
-                        </div>
-
-                    </div>
-
-                </article>
-
-                <!-- Atmos -->
-
-                <article class="featured-project">
-
-                    <div class="project-preview atmos-preview">
-                        <span class="preview-label">02 / API INTEGRATION</span>
-                        <span class="preview-symbol">☀</span>
-                        <strong>Atmos.</strong>
-                        <span>Weather · Data · Design</span>
-                    </div>
-
-                    <div class="featured-content">
-
-                        <p class="project-category">WEB APPLICATION</p>
-
-                        <h3>Atmos.</h3>
-
-                        <p>
-                            A weather application exploring asynchronous
-                            JavaScript, external APIs, dynamic data
-                            presentation and responsive interfaces.
-                        </p>
-
-                        <div class="tags">
-                            <span>JavaScript</span>
-                            <span>REST API</span>
-                            <span>Async/Await</span>
-                            <span>CSS</span>
-                        </div>
-
-                        <div class="project-links">
-                            <a href="https://upekar.github.io/the-odin-project/03-JavaScript/weather-app/dist/"
-                                target="_blank" rel="noopener noreferrer">
-                                Live Demo ↗
-                            </a>
-
-                            <a href="https://github.com/UpekaR/the-odin-project/tree/main/03-JavaScript/weather-app"
-                                target="_blank" rel="noopener noreferrer">
-                                Source Code ↗
-                            </a>
-                        </div>
-
-                    </div>
-
-                </article>
-
-                <!-- LifeOS -->
-
-                <article class="featured-project">
-
-                    <div class="project-preview life-preview">
-                        <span class="preview-label">03 / INTERFACE DESIGN</span>
-                        <span class="preview-symbol">▦</span>
-                        <strong>LifeOS.</strong>
-                        <span>Dashboard · Layout · Organisation</span>
-                    </div>
-
-                    <div class="featured-content">
-
-                        <p class="project-category">DASHBOARD INTERFACE</p>
-
-                        <h3>LifeOS</h3>
-
-                        <p>
-                            A dashboard interface built around structured
-                            information, modern CSS layouts and an
-                            organised user experience.
-                        </p>
-
-                        <div class="tags">
-                            <span>HTML</span>
-                            <span>CSS Grid</span>
-                            <span>Flexbox</span>
-                            <span>UI Design</span>
-                        </div>
-
-                        <div class="project-links">
-                            <a href="https://github.com/UpekaR/the-odin-project/tree/main/02-intermediate-html-css/admin-dashboard"
-                                target="_blank" rel="noopener noreferrer">
-                                Source Code ↗
-                            </a>
-                        </div>
-
-                    </div>
-
-                </article>
-
-                <!-- Midnight Focus -->
-
-                <article class="featured-project">
-
-                    <div class="project-preview focus-preview">
-                        <span class="preview-label">04 / PRODUCTIVITY</span>
-                        <span class="preview-symbol">☾</span>
-                        <strong>Midnight Focus.</strong>
-                        <span>Productivity · Organisation · Logic</span>
-                    </div>
-
-                    <div class="featured-content">
-
-                        <p class="project-category">PRODUCTIVITY APPLICATION</p>
-
-                        <h3>Midnight Focus</h3>
-
-                        <p>
-                            A task management application designed around
-                            productivity, modular JavaScript and
-                            organised application logic.
-                        </p>
-
-                        <div class="tags">
-                            <span>JavaScript</span>
-                            <span>Webpack</span>
-                            <span>DOM</span>
-                            <span>CSS</span>
-                        </div>
-
-                        <div class="project-links">
-                            <a href="https://github.com/UpekaR/the-odin-project/tree/main/03-JavaScript/todo-list"
-                                target="_blank" rel="noopener noreferrer">
-                                Source Code ↗
-                            </a>
-                        </div>
-
-                    </div>
-
-                </article>
-
-            </div>
-
-        </section>
-
-        <!-- Complete Project Collection -->
-
-        <section id="collection" class="project-section container">
-
-            <p class="eyebrow">02 / The Project Collection</p>
-
-            <h2>One project at a time.</h2>
-
-            <p class="project-section-description">
-                My complete project collection from The Odin Project,
-                covering web development, JavaScript, algorithms,
-                data structures and software testing.
-            </p>
-
-            <div class="project-controls">
-
-                <div class="project-filters" aria-label="Filter projects">
-
-                    <button class="filter-btn active"
-                        data-filter="all" aria-pressed="true">
-                        All Projects
-                    </button>
-
-                    <button class="filter-btn"
-                        data-filter="foundations" aria-pressed="false">
-                        Foundations
-                    </button>
-
-                    <button class="filter-btn"
-                        data-filter="frontend" aria-pressed="false">
-                        HTML & CSS
-                    </button>
-
-                    <button class="filter-btn"
-                        data-filter="javascript" aria-pressed="false">
-                        JavaScript
-                    </button>
-
-                    <button class="filter-btn"
-                        data-filter="algorithms" aria-pressed="false">
-                        Algorithms
-                    </button>
-
-                    <button class="filter-btn"
-                        data-filter="testing" aria-pressed="false">
-                        Testing
-                    </button>
-
-                </div>
-
-                <div class="project-search">
-                    <label for="projectSearch" class="project-sr-only">
-                        Search projects
-                    </label>
-
-                    <input type="search" id="projectSearch"
-                        placeholder="Search projects...">
-                </div>
-
-            </div>
-
-            <p id="projectCount" class="project-count" aria-live="polite">
-                Showing 20 projects
-            </p>
-
-            <div id="projectGrid" class="project-grid"></div>
-
-            <noscript>
-                <p>
-                    Enable JavaScript to browse the interactive collection,
-                    or view all projects in my
-                    <a href="https://github.com/UpekaR/the-odin-project">
-                        GitHub repository.
-                    </a>
-                </p>
-            </noscript>
-
-            <div id="noProjects" class="no-projects" hidden>
-                <h3>No matching projects.</h3>
-                <p>Try a different search or category.</p>
-            </div>
-
-            <div class="actions">
-                <a href="https://github.com/UpekaR/the-odin-project"
-                    target="_blank" rel="noopener noreferrer"
-                    class="btn btn-primary">
-                    View Complete Repository ↗
-                </a>
-            </div>
-
-        </section>
-
-        <!-- Software Testing -->
-
-        <section class="project-section container">
-
-            <p class="eyebrow">03 / Engineering Practices</p>
-
-            <h2>More than making it work.</h2>
-
-            <p class="project-section-description">
-                Exploring reliability, maintainability and structured
-                problem solving through automated testing and
-                fundamental computer science concepts.
-            </p>
-
-            <div class="testing-panel">
-
-                <div class="testing-overview">
-
-                    <p class="project-category">AUTOMATED SOFTWARE TESTING</p>
-
-                    <strong class="testing-total">334</strong>
-
-                    <h3>Test cases written.</h3>
-
-                    <p>
-                        Practising test-driven development, unit testing,
-                        edge-case analysis and validation across
-                        JavaScript projects.
-                    </p>
-
-                    <div class="tags">
-                        <span>Jest</span>
-                        <span>Unit Testing</span>
-                        <span>TDD</span>
-                        <span>Code Coverage</span>
-                    </div>
-
-                </div>
-
-                <div class="testing-breakdown">
-
-                    <h3>Testing by project</h3>
-
-                    <div class="test-row">
-                        <span>Recursion</span>
-                        <strong>20</strong>
-                    </div>
-
-                    <div class="test-row">
-                        <span>Linked Lists</span>
-                        <strong>34</strong>
-                    </div>
-
-                    <div class="test-row">
-                        <span>Hash Map</span>
-                        <strong>48</strong>
-                    </div>
-
-                    <div class="test-row">
-                        <span>Binary Search Trees</span>
-                        <strong>40</strong>
-                    </div>
-
-                    <div class="test-row">
-                        <span>Knight Travails</span>
-                        <strong>28</strong>
-                    </div>
-
-                    <div class="test-row">
-                        <span>Testing Practice</span>
-                        <strong>36</strong>
-                    </div>
-
-                    <div class="test-row">
-                        <span>Battleship</span>
-                        <strong>128</strong>
-                    </div>
-
-                    <div class="test-row test-total">
-                        <span>Total test cases</span>
-                        <strong>334</strong>
-                    </div>
-
-                </div>
-
-            </div>
-
-            <div class="engineering-grid">
-
-                <article class="engineering-card">
-                    <span>01 / STRUCTURE</span>
-                    <h3>Data Structures</h3>
-                    <p>
-                        Linked lists, hash maps, binary search trees
-                        and structured data organisation.
-                    </p>
-                </article>
-
-                <article class="engineering-card">
-                    <span>02 / LOGIC</span>
-                    <h3>Algorithms</h3>
-                    <p>
-                        Recursion, sorting, graph traversal
-                        and algorithmic problem solving.
-                    </p>
-                </article>
-
-                <article class="engineering-card">
-                    <span>03 / QUALITY</span>
-                    <h3>Software Reliability</h3>
-                    <p>
-                        Automated testing, edge cases, debugging
-                        and code coverage analysis.
-                    </p>
-                </article>
-
-            </div>
-
-        </section>
-
-        <!-- C++ -->
-
-        <section class="project-section container">
-
-            <p class="eyebrow">04 / Beyond Web Development</p>
-
-            <h2>Exploring different paradigms.</h2>
-
-            <article class="cpp-panel">
-
-                <div class="cpp-content">
-
-                    <p class="project-category">MICROSOFT · COURSERA</p>
-
-                    <h3>C++ Programming</h3>
-
-                    <p>
-                        Developing foundational and object-oriented
-                        programming skills through practical C++
-                        laboratory exercises and independent study.
-                    </p>
-
-                    <div class="tags">
-                        <span>C++</span>
-                        <span>OOP</span>
-                        <span>Pointers</span>
-                        <span>Classes</span>
-                        <span>Exception Handling</span>
-                        <span>Testing</span>
-                    </div>
-
-                    <div class="actions">
-                        <a href="https://github.com/UpekaR/microsoft-cpp-programming"
-                            target="_blank" rel="noopener noreferrer"
-                            class="btn btn-primary">
-                            Explore C++ Repository ↗
-                        </a>
-
-                        <a href="learning.html" class="btn btn-secondary">
-                            Learning Journey ↗
-                        </a>
-                    </div>
-
-                </div>
-
-                <div class="cpp-stat">
-                    <span>C++</span>
-                    <strong>24</strong>
-                    <p>Practical laboratory exercises</p>
-                </div>
-
-            </article>
-
-        </section>
-
-        <!-- Technology Stack -->
-
-        <section class="project-section container">
-
-            <p class="eyebrow">05 / The Toolbox</p>
-
-            <h2>Tools behind the work.</h2>
-
-            <p class="project-section-description">
-                Languages, technologies and development tools
-                used throughout my learning and projects.
-            </p>
-
-            <div class="technology-grid">
-
-                <article class="technology-card">
-                    <span>LANGUAGES</span>
-                    <h3>Programming</h3>
-                    <div class="tags">
-                        <span>JavaScript</span>
-                        <span>Python</span>
-                        <span>C++</span>
-                        <span>HTML</span>
-                        <span>CSS</span>
-                    </div>
-                </article>
-
-                <article class="technology-card">
-                    <span>DEVELOPMENT</span>
-                    <h3>Web Technologies</h3>
-                    <div class="tags">
-                        <span>DOM</span>
-                        <span>REST APIs</span>
-                        <span>Webpack</span>
-                        <span>WordPress</span>
-                        <span>npm</span>
-                    </div>
-                </article>
-
-                <article class="technology-card">
-                    <span>WORKFLOW</span>
-                    <h3>Engineering Tools</h3>
-                    <div class="tags">
-                        <span>Git</span>
-                        <span>GitHub</span>
-                        <span>VS Code</span>
-                        <span>Jest</span>
-                        <span>GitHub Pages</span>
-                    </div>
-                </article>
-
-            </div>
-
-        </section>
-
-        <!-- Related Pages -->
-
-        <section class="project-section container">
-
-            <div class="project-next-panel">
-
-                <div>
-                    <p class="eyebrow">06 / Beyond Software Engineering</p>
-                    <h2>Curiosity doesn't<br>stop here.</h2>
-                    <p>
-                        Discover my work in cybersecurity, artificial
-                        intelligence, research and open source.
-                    </p>
-                </div>
-
-                <div class="project-next-links">
-
-                    <a href="cybersecurity.html">
-                        <span>Cybersecurity & AI</span>
-                        <span>↗</span>
-                    </a>
-
-                    <a href="research.html">
-                        <span>Research & Bachelor's Thesis</span>
-                        <span>↗</span>
-                    </a>
-
-                    <a href="opensource.html">
-                        <span>Open-Source Contributions</span>
-                        <span>↗</span>
-                    </a>
-
-                    <a href="presentations.html">
-                        <span>Technical Presentations</span>
-                        <span>↗</span>
-                    </a>
-
-                </div>
-
-            </div>
-
-        </section>
-
-    </main>
-
-    <footer class="footer">
-        <div class="container footer-content">
-
-            <div>
-                <a href="../index.html" class="logo">upeka<span>.</span></a>
-                <p>Built with curiosity, coffee and code.</p>
-            </div>
-
-            <p>© <span id="currentYear">2026</span> Upeka Rathnayaka.</p>
-
-            <a href="#" class="text-link">Back to top ↑</a>
-
-        </div>
-    </footer>
-
-</body>
-
-</html>
+// ========================================
+// THE ODIN PROJECT COLLECTION
+// Renders the project cards and powers the
+// category filters, search and project counter.
+// ========================================
+
+(() => {
+    const REPO = "https://github.com/UpekaR/the-odin-project/tree/main/";
+    const PAGES = "https://upekar.github.io/the-odin-project/";
+
+    // categories must match the data-filter values of the filter buttons
+    const projects = [
+        {
+            title: "Recipes Website",
+            section: "Foundations",
+            categories: ["foundations", "frontend"],
+            description: "A multi-page recipe website built with semantic HTML, links and images.",
+            tags: ["HTML", "Semantic HTML"],
+            path: "01-foundations/recipes/",
+            live: "01-foundations/recipes/"
+        },
+        {
+            title: "Landing Page — OpenPath",
+            section: "Foundations",
+            categories: ["foundations", "frontend"],
+            description: "A responsive landing page laid out with CSS Flexbox.",
+            tags: ["HTML", "CSS", "Flexbox"],
+            path: "01-foundations/landing-page/",
+            live: "01-foundations/landing-page/"
+        },
+        {
+            title: "Rock Paper Scissors",
+            section: "Foundations",
+            categories: ["foundations", "javascript"],
+            description: "A browser game against the computer, built around game logic and DOM events.",
+            tags: ["JavaScript", "DOM", "Events"],
+            path: "01-foundations/rock-paper-scissors/",
+            live: "01-foundations/rock-paper-scissors/"
+        },
+        {
+            title: "Etch-a-Sketch — PixelPad",
+            section: "Foundations",
+            categories: ["foundations", "javascript"],
+            description: "A drawing pad with a dynamically generated grid and interactive sketching.",
+            tags: ["JavaScript", "DOM", "Flexbox"],
+            path: "01-foundations/etch-a-sketch/",
+            live: "01-foundations/etch-a-sketch/"
+        },
+        {
+            title: "Calculator — Upeka's Calc",
+            section: "Foundations",
+            categories: ["foundations", "javascript"],
+            description: "An on-screen calculator handling arithmetic operations and user input.",
+            tags: ["JavaScript", "DOM", "CSS"],
+            path: "01-foundations/calculator/",
+            live: "01-foundations/calculator/"
+        },
+        {
+            title: "Sign-up Form — Ceylon Trails",
+            section: "Intermediate HTML & CSS",
+            categories: ["frontend"],
+            description: "A styled sign-up form exploring form elements and validation states.",
+            tags: ["HTML Forms", "CSS", "Validation"],
+            path: "02-intermediate-html-css/sign-up-form/",
+            live: "02-intermediate-html-css/sign-up-form/"
+        },
+        {
+            title: "Admin Dashboard — LifeOS",
+            section: "Intermediate HTML & CSS",
+            categories: ["frontend"],
+            description: "A dashboard interface built with modern CSS Grid and Flexbox layouts.",
+            tags: ["HTML", "CSS Grid", "Flexbox"],
+            path: "02-intermediate-html-css/admin-dashboard/",
+            live: "02-intermediate-html-css/admin-dashboard/"
+        },
+        {
+            title: "Library — Upeka's Reading Room",
+            section: "JavaScript",
+            categories: ["javascript"],
+            description: "A book library app built with objects, constructors and DOM rendering.",
+            tags: ["JavaScript", "OOP", "DOM"],
+            path: "03-JavaScript/library/",
+            live: "03-JavaScript/library/"
+        },
+        {
+            title: "Tic Tac Toe — XOXO",
+            section: "JavaScript",
+            categories: ["javascript"],
+            description: "A Tic Tac Toe game organised with factory functions and game-state management.",
+            tags: ["JavaScript", "Factory Functions", "DOM"],
+            path: "03-JavaScript/tic-tac-toe/",
+            live: "03-JavaScript/tic-tac-toe/"
+        },
+        {
+            title: "Restaurant Page — Ceylon & Spice",
+            section: "JavaScript",
+            categories: ["javascript"],
+            description: "A tabbed restaurant website generated with JavaScript modules and Webpack.",
+            tags: ["JavaScript", "Modules", "Webpack"],
+            path: "03-JavaScript/restaurant-page/",
+            live: "03-JavaScript/restaurant-page/dist/"
+        },
+        {
+            title: "Todo List — Midnight Focus",
+            section: "JavaScript",
+            categories: ["javascript"],
+            description: "A task manager with projects, modular application logic and local storage.",
+            tags: ["JavaScript", "Webpack", "LocalStorage"],
+            path: "03-JavaScript/todo-list/",
+            live: "03-JavaScript/todo-list/dist/"
+        },
+        {
+            title: "Weather App — Atmos.",
+            section: "JavaScript",
+            categories: ["javascript"],
+            description: "A weather application using asynchronous JavaScript and an external weather API.",
+            tags: ["JavaScript", "REST API", "Async/Await"],
+            path: "03-JavaScript/weather-app/",
+            live: "03-JavaScript/weather-app/dist/"
+        },
+        {
+            title: "Recursion",
+            section: "JavaScript",
+            categories: ["javascript", "algorithms", "testing"],
+            description: "Recursive solutions including Fibonacci and merge sort, verified with 20 test cases.",
+            tags: ["JavaScript", "Recursion", "Jest"],
+            path: "03-JavaScript/recursion/"
+        },
+        {
+            title: "Linked Lists",
+            section: "JavaScript",
+            categories: ["javascript", "algorithms", "testing"],
+            description: "A linked list implementation with node references and traversal, verified with 34 test cases.",
+            tags: ["JavaScript", "Data Structures", "Jest"],
+            path: "03-JavaScript/linked-lists/"
+        },
+        {
+            title: "HashMap",
+            section: "JavaScript",
+            categories: ["javascript", "algorithms", "testing"],
+            description: "A hash map with collision handling and dynamic resizing, verified with 48 test cases.",
+            tags: ["JavaScript", "Hashing", "Jest"],
+            path: "03-JavaScript/hash-map/"
+        },
+        {
+            title: "Binary Search Trees — TreeLab.",
+            section: "JavaScript",
+            categories: ["javascript", "algorithms", "testing"],
+            description: "A balanced binary search tree with traversal algorithms, verified with 40 test cases.",
+            tags: ["JavaScript", "Trees", "Jest"],
+            path: "03-JavaScript/binary-search-trees/",
+            live: "03-JavaScript/binary-search-trees/"
+        },
+        {
+            title: "Knights Travails — KnightQuest.",
+            section: "JavaScript",
+            categories: ["javascript", "algorithms", "testing"],
+            description: "Shortest knight paths found with breadth-first search, verified with 28 test cases.",
+            tags: ["JavaScript", "Graphs", "BFS"],
+            path: "03-JavaScript/knight-travails/",
+            live: "03-JavaScript/knight-travails/"
+        },
+        {
+            title: "Testing Practice",
+            section: "JavaScript",
+            categories: ["javascript", "testing"],
+            description: "Test-driven development exercises written with Jest, covering 36 test cases.",
+            tags: ["JavaScript", "Jest", "TDD"],
+            path: "03-JavaScript/testing-practice/"
+        },
+        {
+            title: "Battleship — FleetCommand.",
+            section: "JavaScript",
+            categories: ["javascript", "testing"],
+            description: "A Battleship game with computer opponents and drag-and-drop placement, verified with 128 test cases.",
+            tags: ["JavaScript", "Jest", "Webpack"],
+            path: "03-JavaScript/battleship/",
+            live: "03-JavaScript/battleship/"
+        },
+        {
+            title: "Homepage — Upeka's Portfolio",
+            section: "Advanced HTML & CSS",
+            categories: ["frontend"],
+            description: "This responsive technical portfolio, with light and dark themes and searchable collections.",
+            tags: ["HTML", "CSS", "Responsive Design"],
+            path: "04-advanced-HTML-CSS/homepage/",
+            liveUrl: "https://upekar.github.io/upeka-portfolio/"
+        }
+    ];
+
+    const grid = document.getElementById("projectGrid");
+    const count = document.getElementById("projectCount");
+    const empty = document.getElementById("noProjects");
+    const search = document.getElementById("projectSearch");
+    const buttons = document.querySelectorAll(".filter-btn");
+
+    if (!grid) return;
+
+    let activeFilter = "all";
+
+    function element(tag, className, text) {
+        const node = document.createElement(tag);
+        if (className) node.className = className;
+        if (text !== undefined) node.textContent = text;
+        return node;
+    }
+
+    function link(href, label) {
+        const anchor = element("a", "", label);
+        anchor.href = href;
+        anchor.target = "_blank";
+        anchor.rel = "noopener noreferrer";
+        return anchor;
+    }
+
+    function createCard(project, index) {
+        const card = element("article", "project-card");
+
+        const top = element("div", "project-card-top");
+        top.append(
+            element("span", "project-card-index",
+                `${String(index + 1).padStart(2, "0")} / ${project.section.toUpperCase()}`),
+            element("span", "project-status", "Completed")
+        );
+
+        const tags = element("div", "tags");
+        project.tags.forEach((tag) => tags.append(element("span", "", tag)));
+
+        const links = element("div", "project-links");
+        const liveUrl = project.liveUrl || (project.live && PAGES + project.live);
+        if (liveUrl) links.append(link(liveUrl, "Live Demo ↗"));
+        links.append(link(REPO + project.path, "Source Code ↗"));
+
+        card.append(
+            top,
+            element("h3", "", project.title),
+            element("p", "", project.description),
+            tags,
+            links
+        );
+
+        return card;
+    }
+
+    const cards = projects.map((project, index) => {
+        const card = createCard(project, index);
+        const searchText = [
+            project.title,
+            project.section,
+            project.description,
+            ...project.tags
+        ].join(" ").toLowerCase();
+
+        return { project, card, searchText };
+    });
+
+    grid.append(...cards.map((item) => item.card));
+
+    function update() {
+        const query = (search ? search.value : "").trim().toLowerCase();
+        let visible = 0;
+
+        cards.forEach(({ project, card, searchText }) => {
+            const matchesFilter =
+                activeFilter === "all" || project.categories.includes(activeFilter);
+            const matchesSearch = !query || searchText.includes(query);
+            const show = matchesFilter && matchesSearch;
+
+            card.hidden = !show;
+            if (show) visible += 1;
+        });
+
+        if (count) {
+            count.textContent =
+                `Showing ${visible} project${visible === 1 ? "" : "s"}`;
+        }
+
+        if (empty) empty.hidden = visible !== 0;
+    }
+
+    buttons.forEach((button) => {
+        button.addEventListener("click", () => {
+            activeFilter = button.dataset.filter || "all";
+
+            buttons.forEach((other) => {
+                const isActive = other === button;
+                other.classList.toggle("active", isActive);
+                other.setAttribute("aria-pressed", String(isActive));
+            });
+
+            update();
+        });
+    });
+
+    if (search) search.addEventListener("input", update);
+
+    update();
+})();
